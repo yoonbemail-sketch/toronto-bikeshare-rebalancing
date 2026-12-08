@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Toronto rebalancing map</title>
+<meta name="claude:search" content="An interactive map of where Toronto Bike Share's operator moves bikes, inferred from bike IDs in 2025 trip data. Neighbourhoods are shaded by net bikes gained or lost per night or per day; clicking one draws arrows to the areas its bikes come from and go to. A switch separates likely rebalancing from all moves, and a line chart shows the hour of day bikes are moved. Similar to an origin-destination flow map or a choropleth.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;600&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* VOICE work: a newspaper graphics-desk map, the finding as title
+   IDEA an operations atlas page: one city map, a reading of the selected area beside it
+   PICTURE neighbourhoods shaded by net bikes moved in or out; arrows from and to the selected area
+   COLOUR white ground, ink, blue = bikes brought in, orange = bikes taken out, grey midpoint
+   TYPE Spectral for titles and big figures, Inter for text
+   LAYOUT title and four figures across the top; map left with panel right; stacks title, map, panel on a phone */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d0e18);--ink:light-dark(#14110f,#ecebe8);--ink2:light-dark(#5b5853,#a3a19c);--rule:light-dark(#e4e2de,#2a2c38);--land:light-dark(#f3f2ef,#181a25);--edge:light-dark(#ffffff,#0d0e18);--mid:light-dark(#e6e5e2,#33353f);--gain:light-dark(#2a78d6,#4b8fe0);--loss:light-dark(#eb6834,#eb6834);--chip:light-dark(#f3f2ef,#1d1f2b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,3.5vw,48px) max(5vw,16px);max-width:1340px;margin:0 auto}
+h1,h2,h3{font-family:Spectral,Georgia,serif;font-weight:500;letter-spacing:-.02em;line-height:1.1;margin:0}
+h1{font-size:clamp(30px,4vw,46px);text-wrap:balance;max-width:24ch}
+h2{font-size:28px}
+h3{font-size:17px;font-family:Inter,sans-serif;font-weight:600;letter-spacing:0;margin:18px 0 6px}
+p{margin:.5em 0;max-width:68ch}
+.lede{color:var(--ink2);font-size:17px;margin-top:12px}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:12px 28px;margin-top:24px;border-top:2px solid var(--ink);padding-top:14px}
+.figs b{display:block;font:600 clamp(28px,3vw,36px)/1.1 Spectral,Georgia,serif;white-space:nowrap}
+.figs span{color:var(--ink2);font-size:14px;line-height:1.35;display:block}
+.bar{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin:0 0 12px}
+.seg{display:inline-flex;background:var(--chip);border-radius:8px;padding:3px}
+.seg button{font:500 15px Inter,sans-serif;color:var(--ink);background:none;border:0;border-radius:6px;min-height:40px;padding:0 14px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+button:focus-visible,select:focus-visible{outline:2px solid var(--gain);outline-offset:2px}
+.legend{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--ink2)}
+.legend i{display:inline-block;width:22px;height:12px;border-radius:2px}
+.main{display:grid;gap:24px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){.main{grid-template-columns:minmax(0,1fr) 330px}}
+.fig{position:relative;height:clamp(420px,64vh,700px);border:1px solid var(--rule);border-radius:6px;overflow:hidden;background:var(--bg)}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.fig .note{position:absolute;left:12px;bottom:10px;font-size:13px;color:var(--ink2);pointer-events:none;background:color-mix(in srgb,var(--bg) 80%,transparent);padding:2px 6px;border-radius:4px}
+svg text{paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+.nb{stroke:var(--edge);stroke-width:.8;cursor:pointer}
+.nb:hover{stroke:var(--ink);stroke-width:1.2}
+.nb.sel{stroke:var(--ink);stroke-width:2.2}
+.tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);font-size:13px;line-height:1.4;padding:6px 9px;border-radius:5px;max-width:260px;opacity:0;transition:opacity .1s;z-index:2}
+.panel select{font:16px Inter,sans-serif;width:100%;min-height:44px;padding:0 10px;border:1px solid var(--rule);border-radius:6px;background:var(--bg);color:var(--ink)}
+.panel .big{font:600 44px/1 Spectral,Georgia,serif;margin:16px 0 2px;white-space:nowrap}
+.panel .sub{color:var(--ink2);font-size:14px}
+.rows{display:grid;grid-template-columns:minmax(0,1fr) 3.2em;gap:3px 10px;font-size:14px;align-items:center}
+.rows .n{line-height:1.2}
+.rows .n i{display:block;height:6px;border-radius:0 3px 3px 0;margin-top:3px}
+.rows .v{text-align:right;font-variant-numeric:tabular-nums}
+.muted{color:var(--ink2);font-size:14px}
+.hours{display:grid;gap:24px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){.hours{grid-template-columns:minmax(0,1fr) 330px}}
+.hfig{position:relative;height:300px}
+.hfig>svg{position:absolute;inset:0;width:100%;height:100%}
+details{margin-top:18px;border-top:1px solid var(--rule);padding-top:10px}
+summary{cursor:pointer;font-weight:500;min-height:32px}
+.scroll{overflow-x:auto;max-height:480px}
+table{border-collapse:collapse;font-size:14px;width:100%}
+th,td{padding:5px 8px;border-bottom:1px solid var(--rule);text-align:right;white-space:nowrap}
+th:first-child,td:first-child{text-align:left;white-space:normal}
+th{font-weight:600;position:sticky;top:0;background:var(--bg)}
+ul{padding-left:1.1em;max-width:72ch}li{margin:.35em 0}
+.load{color:var(--ink2)}
+@media(max-width:600px){.figs b{font-size:26px}.panel .big{font-size:36px}th,td{padding:5px 4px}}
+@media(prefers-reduced-motion:reduce){.tip{transition:none}}
+</style>
+</head>
+<body>
+<header class="band">
+  <h1 id="title">About 320 bikes are moved each working night, and the net flow runs from the office core to the residential edge</h1>
+  <p class="lede">When a bike's next ride starts at a different station from where its last ride ended, the operator moved it in between. Toronto Bike Share trip data, May–October 2025 working days.</p>
+  <div class="figs" id="figs"><div><b>…</b><span>Loading data</span></div></div>
+</header>
+
+<main class="band" style="padding-top:0">
+  <div class="bar">
+    <div class="seg" role="group" aria-label="Which moves"><button id="m-r" aria-pressed="true">Likely rebalancing</button><button id="m-all" aria-pressed="false">All moves</button></div>
+    <div class="seg" role="group" aria-label="Period"><button id="v-overnight" aria-pressed="true">Overnight</button><button id="v-daytime" aria-pressed="false">Daytime</button></div>
+    <div class="seg" role="group" aria-label="Map extent"><button id="z-down" aria-pressed="true">Downtown</button><button id="z-city" aria-pressed="false">Whole city</button></div>
+    <div class="legend" id="legend"></div>
+  </div>
+  <div class="main">
+    <div class="fig" id="map"><svg id="msvg" role="img" aria-label="Map of Toronto neighbourhoods shaded by net bikes moved in or out"></svg><div class="tip" id="tip"></div><div class="note" id="mnote"></div></div>
+    <aside class="panel" id="panel">
+      <label class="muted" for="pick">Neighbourhood</label>
+      <select id="pick"></select>
+      <div id="detail"><p class="load" id="loadmsg">Loading map data…</p></div>
+    </aside>
+  </div>
+  <p class="muted" id="caveat" style="margin-top:16px;max-width:none"></p>
+  <details><summary>Table: bikes moved in and out of every neighbourhood</summary><div class="scroll"><table id="tbl"></table></div></details>
+</main>
+
+<section class="band">
+  <div class="hours">
+    <div>
+      <h2>Bikes are moved all day, with a clearing spike at 9am</h2>
+      <p class="muted" id="hnote"></p>
+      <div class="hfig" id="hours"><svg id="hsvg" role="img" aria-label="Line chart of bikes dropped and removed by the operator per hour"></svg><div class="tip" id="htip"></div></div>
+    </div>
+    <div>
+      <h3>How to read this</h3>
+      <ul class="muted" style="padding-left:1.1em">
+        <li><b style="color:var(--gain)">Blue</b> areas gain bikes from the operator; <b style="color:var(--loss)">orange</b> areas lose them. Shading is net: bikes dropped minus bikes taken away.</li>
+        <li><b>Overnight</b>: left after 6pm, next ridden on a working morning before 10am. <b>Daytime</b>: left and next ridden on the same working day.</li>
+        <li>Moves after more than 24 hours idle are left out in both views; they are more likely repairs or storage. <b>Likely rebalancing</b> also leaves out depot traffic and data gaps.</li>
+        <li>A bike that was moved but not ridden again in the window is missed, and two moves of one bike between rides count as one.</li>
+      </ul>
+      <h3>What the station counts add</h3>
+      <p class="muted" id="swap"></p>
+    </div>
+  </div>
+</section>
+
+<script>
+{
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const f1 = v => (Math.round(v * 10) / 10).toLocaleString('en-CA', {minimumFractionDigits: 1, maximumFractionDigits: 1});
+const sg = v => (v > 0.05 ? '+' : v < -0.05 ? '−' : '') + f1(Math.abs(v));
+const st = {view: 'overnight', mv: 'r', zoom: 'down', sel: 'Church-Wellesley', D: null};
+const key = () => st.view + (st.mv === 'r' ? '_r' : '');
+const unit = () => st.view === 'overnight' ? 'per night' : 'per day';
+const bins = () => (st.view === 'overnight' ? [1, 4, 10, 20] : [2, 8, 20, 40]);
+const mixPct = [22, 45, 70, 100];
+function fill(net) {
+  const a = Math.abs(net), b = bins();
+  if (a < b[0]) return 'var(--mid)';
+  let i = 0; while (i < 3 && a >= b[i + 1]) i++;
+  return `color-mix(in oklab, ${net > 0 ? 'var(--gain)' : 'var(--loss)'} ${mixPct[i]}%, var(--mid))`;
+}
+function nbVals(nb) { const r = st.D.nb[key()][nb]; return r ? {inn: r[0], out: r[1], within: r[2], net: r[0] - r[1]} : null; }
+
+async function load() {
+  const res = await fetch('rebalancing_data.json');
+  const reader = res.body.getReader(); const chunks = []; let got = 0;
+  for (;;) { const {done, value} = await reader.read(); if (done) break; chunks.push(value); got += value.length; $('loadmsg').textContent = `Loading map data… ${Math.round(got / 1024)} KB`; }
+  return JSON.parse(new TextDecoder().decode(await new Blob(chunks).arrayBuffer()));
+}
+
+function header() {
+  const D = st.D, F = D.facts, r = st.mv === 'r' ? '_r' : '';
+  $('title').textContent = `About ${Math.round(D.totals['overnight' + r] / 10) * 10} bikes are moved each working night, and the net flow runs from the office core to the residential edge`;
+  const items = [
+    [Math.round(D.totals['overnight' + r]).toLocaleString('en-CA'), (r ? 'likely rebalancing moves' : 'bikes moved') + ' per working night'],
+    [Math.round(D.totals['daytime' + r]).toLocaleString('en-CA'), 'more moved during each working day'],
+    [Math.round(D.crossShare['overnight' + r] * 100) + '%', 'of overnight moves cross neighbourhood lines'],
+    [f1(F.overnight_km_median) + ' km', `median overnight move in a straight line; 1 in 10 over ${f1(F.overnight_km_p90)} km`]];
+  $('figs').innerHTML = items.map(([b, s]) => `<div><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join('');
+  $('caveat').textContent = (st.mv === 'r'
+    ? `Likely rebalancing leaves out moves that start or end at Polson Pier or 25 Booth Ave, where repaired bikes come back into service (${Math.round(F.overnight_depot_share * 1000) / 10}% of overnight moves), and moves with a trip inside them that the data cleaning dropped (${Math.round(F.overnight_dropped_trip_share * 1000) / 10}%). `
+    : 'All moves: every time a bike turned up at a different station without a recorded ride, including depot traffic and data gaps. ')
+    + `Neither view can remove broken bikes taken for repair and put back within a day: bike IDs look the same as a rebalancing move. The station counts show this is not small (see below), so “taken away” includes repair collection.`;
+  $('swap').textContent = `At the 37 downtown stations the model plans for, station counts gain about ${Math.round(F.snapshot_net_rentable_per_night)} rentable bikes a night but lose about ${Math.round(-F.snapshot_net_docked_per_night)} physical ones: working bikes come in while broken ones go out for repair, a swap bike IDs alone cannot separate from rebalancing. ${Math.round(F.into_37_from_outside_share * 100)}% of the bikes dropped there come from outside those 37 stations.`;
+}
+
+function legend() {
+  const b = bins();
+  const sw = (c, t) => `<i style="background:${c}"></i>${t}`;
+  $('legend').innerHTML = `<span>Net ${unit()}:</span>` +
+    sw(fill(-b[3]), `−${b[3]}`) + sw(fill(-b[1]), '') + sw('var(--mid)', '0') + sw(fill(b[1]), '') + sw(fill(b[3]), `+${b[3]}`);
+}
+
+// ---- map ----
+let proj = null;
+function extent() {
+  const S = st.D.stations.filter(s => st.zoom === 'city' || s.core);
+  let x0 = Infinity, x1 = -Infinity, y0 = Infinity, y1 = -Infinity;
+  for (const s of S) { x0 = Math.min(x0, s.lon); x1 = Math.max(x1, s.lon); y0 = Math.min(y0, s.lat); y1 = Math.max(y1, s.lat); }
+  const px = (x1 - x0) * (st.zoom === 'city' ? .04 : .55), py = (y1 - y0) * (st.zoom === 'city' ? .04 : .55);
+  return [x0 - px, x1 + px, y0 - py, y1 + py];
+}
+function drawMap() {
+  const s = $('msvg'), W = s.clientWidth, H = s.clientHeight, D = st.D;
+  if (!D || !W) return;
+  const [x0, x1, y0, y1] = extent(), k = Math.cos(43.7 * Math.PI / 180);
+  const sc = Math.min(W / ((x1 - x0) * k), H / (y1 - y0));
+  const cx = (x0 + x1) / 2, cy = (y0 + y1) / 2;
+  proj = (lon, lat) => [W / 2 + (lon - cx) * k * sc, H / 2 - (lat - cy) * sc];
+  const P = (lon, lat) => proj(lon, lat).map(v => v.toFixed(1)).join(',');
+  let out = '';
+  for (const [nb, rings] of Object.entries(D.shapes)) {
+    const v = nbVals(nb), d = rings.map(r => 'M' + r.map(p => P(p[0], p[1])).join('L') + 'Z').join('');
+    out += `<path class="nb${nb === st.sel ? ' sel' : ''}" data-nb="${esc(nb)}" d="${d}" fill="${v ? fill(v.net) : 'var(--land)'}"/>`;
+  }
+  // re-draw the selected outline on top
+  if (st.sel && D.shapes[st.sel]) out += `<path class="nb sel" style="pointer-events:none" fill="none" d="${D.shapes[st.sel].map(r => 'M' + r.map(p => P(p[0], p[1])).join('L') + 'Z').join('')}"/>`;
+  // flows
+  const fl = D.flows[key()], C = D.cent;
+  let pick;
+  if (st.sel) {
+    const ins = fl.filter(f => f[1] === st.sel && f[0] !== st.sel).sort((a, b) => b[2] - a[2]).slice(0, 8);
+    const outs = fl.filter(f => f[0] === st.sel && f[1] !== st.sel).sort((a, b) => b[2] - a[2]).slice(0, 8);
+    pick = [...ins.map(f => [...f, 'gain']), ...outs.map(f => [...f, 'loss'])];
+  } else pick = fl.filter(f => f[0] !== f[1]).sort((a, b) => b[2] - a[2]).slice(0, 20).map(f => [...f, 'ink']);
+  const vmax = Math.max(...pick.map(f => f[2]), 1);
+  out += `<defs>${['gain', 'loss', 'ink'].map(c => `<marker id="ah-${c}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="var(--${c})"/></marker>`).join('')}</defs>`;
+  let labels = '';
+  for (const [a, b, v, c] of pick) {
+    if (!C[a] || !C[b]) continue;
+    const [ax, ay] = proj(...C[a]), [bx, by] = proj(...C[b]);
+    const mx = (ax + bx) / 2, my = (ay + by) / 2, dx = bx - ax, dy = by - ay;
+    const qx = mx - dy * .18, qy = my + dx * .18, w = 1.2 + 6 * v / vmax;
+    out += `<path d="M${ax.toFixed(1)},${ay.toFixed(1)}Q${qx.toFixed(1)},${qy.toFixed(1)} ${bx.toFixed(1)},${by.toFixed(1)}" fill="none" stroke="var(--${c})" stroke-width="${w.toFixed(1)}" stroke-linecap="round" opacity=".9" marker-end="url(#ah-${c})" pointer-events="none"/>`;
+  }
+  for (const sObj of D.stations) {
+    const [x, y] = proj(sObj.lon, sObj.lat);
+    if (x < -5 || y < -5 || x > W + 5 || y > H + 5) continue;
+    out += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${sObj.core ? 2.6 : 1.4}" fill="var(--ink)" opacity="${sObj.core ? .9 : .35}" pointer-events="none"/>`;
+  }
+  if (st.sel && C[st.sel]) { const [x, y] = proj(...C[st.sel]); labels += `<text x="${x.toFixed(1)}" y="${(y - 12).toFixed(1)}" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)" pointer-events="none">${esc(st.sel)}</text>`; }
+  s.innerHTML = out + labels;
+  $('mnote').textContent = st.sel ? `Arrows: the 8 largest flows into and out of ${st.sel}, width by bikes ${unit()}. Large dots: the 37 modelled stations.`
+    : `Arrows: the 20 largest flows between neighbourhoods, width by bikes ${unit()}. Click an area to see its own.`;
+}
+
+function detail() {
+  const v = st.sel && nbVals(st.sel), fl = st.D.flows[key()];
+  $('pick').value = st.sel || '';
+  if (!st.sel) { $('detail').innerHTML = `<p class="muted" style="margin-top:16px">Showing the largest flows across the city. Pick or click a neighbourhood to see where its bikes come from and go.</p>`; return; }
+  if (!v) { $('detail').innerHTML = `<p class="muted" style="margin-top:16px">No operator moves recorded here in this period.</p>`; return; }
+  const rows = (list, col) => {
+    return list.length ? `<div class="rows">${list.map(([nb, val]) => `<div class="n">${esc(nb)}<i style="width:${Math.max(1, 100 * val / m).toFixed(0)}%;background:var(--${col})"></i></div><div class="v">${f1(val)}</div>`).join('')}</div>` : '<p class="muted">None above 0.05 ${unit()}.</p>';
+  };
+  const ins = fl.filter(f => f[1] === st.sel && f[0] !== st.sel).sort((a, b) => b[2] - a[2]).slice(0, 6).map(f => [f[0], f[2]]);
+  const outs = fl.filter(f => f[0] === st.sel && f[1] !== st.sel).sort((a, b) => b[2] - a[2]).slice(0, 6).map(f => [f[1], f[2]]);
+  const m = Math.max(...ins.map(f => f[1]), ...outs.map(f => f[1]), .1);
+  $('detail').innerHTML = `<div class="big" style="color:${v.net >= 0 ? 'var(--gain)' : 'var(--loss)'}">${sg(v.net)}</div>
+    <div class="sub">net bikes ${unit()}: ${f1(v.inn)} dropped, ${f1(v.out)} taken away, of which ${f1(v.within)} stay inside the area</div>
+    <h3>Where its bikes come from</h3>${rows(ins, 'gain')}
+    <h3>Where its bikes go</h3>${rows(outs, 'loss')}
+    <p class="muted" style="margin-top:14px"><button id="clear" style="font:inherit;color:inherit;background:none;border:0;padding:0;text-decoration:underline;cursor:pointer;min-height:32px">Show city-wide top flows</button></p>`;
+  $('clear').onclick = () => { st.sel = null; render(); };
+}
+
+function table() {
+  const rows = Object.keys(st.D.nb[key()]).map(nb => [nb, nbVals(nb)]).filter(r => r[1]).sort((a, b) => b[1].net - a[1].net);
+  $('tbl').innerHTML = `<thead><tr><th>Neighbourhood</th><th>Dropped</th><th>Taken</th><th>Net</th></tr></thead><tbody>` +
+    rows.map(([nb, v]) => `<tr><td>${esc(nb)}</td><td>${f1(v.inn)}</td><td>${f1(v.out)}</td><td>${sg(v.net)}</td></tr>`).join('') + '</tbody>';
+}
+
+function render() {
+  for (const [id, on] of [['m-r', st.mv === 'r'], ['m-all', st.mv === 'all'], ['v-overnight', st.view === 'overnight'], ['v-daytime', st.view === 'daytime'], ['z-down', st.zoom === 'down'], ['z-city', st.zoom === 'city']]) $(id).setAttribute('aria-pressed', on);
+  legend(); header(); drawMap(); detail(); table(); drawHours();
+}
+
+// ---- hours chart ----
+function drawHours() {
+  const s = $('hsvg'), W = s.clientWidth, H = s.clientHeight, D = st.D;
+  if (!D || !W) return;
+  const h = {...D.hours, ...D.hours[st.mv === 'r' ? 'r' : 'all']}, m = {l: 40, r: W < 520 ? 70 : 96, t: 16, b: 30};
+  const ymax = Math.ceil(Math.max(...h.drop, ...h.removal) / 50) * 50;
+  const X = i => m.l + (W - m.l - m.r) * i / 23, Y = v => m.t + (H - m.t - m.b) * (1 - v / ymax);
+  let g = '';
+  for (let v = 0; v <= ymax; v += 50) g += `<line x1="${m.l}" x2="${W - m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--rule)"/><text x="${m.l - 8}" y="${Y(v) + 4}" text-anchor="end" font-size="13" fill="var(--ink2)">${v}</text>`;
+  for (let i = 0; i < 24; i += (W < 520 ? 6 : 3)) g += `<text x="${X(i)}" y="${H - 8}" text-anchor="middle" font-size="13" fill="var(--ink2)">${i === 0 ? '12am' : i < 12 ? i + 'am' : i === 12 ? '12pm' : (i - 12) + 'pm'}</text>`;
+  const line = (arr, c) => `<path d="${arr.map((v, i) => (i ? 'L' : 'M') + X(i).toFixed(1) + ',' + Y(v).toFixed(1)).join('')}" fill="none" stroke="var(--${c})" stroke-width="2" stroke-linejoin="round"/>`;
+  g += line(h.drop, 'gain') + line(h.removal, 'loss');
+  g += `<text x="${X(23) + 6}" y="${Y(h.drop[23]) + 4}" font-size="13" fill="var(--ink)">Dropped</text><text x="${X(23) + 6}" y="${Y(h.removal[23]) + (h.removal[23] > h.drop[23] ? -6 : 14)}" font-size="13" fill="var(--ink)">Taken away</text>`;
+  const pk = h.removal.indexOf(Math.max(...h.removal));
+  g += `<text x="${X(pk) + 10}" y="${Y(h.removal[pk]) + 12}" font-size="13" fill="var(--ink2)">${W < 520 ? 'Bay St clearing' : `${Math.round(h.peakTop4Share * 100)}% at four Bay St stations`}</text>`;
+  g += `<line id="hx" y1="${m.t}" y2="${H - m.b}" stroke="var(--ink2)" stroke-dasharray="3 3" opacity="0"/><rect id="hhit" x="${m.l}" y="${m.t}" width="${W - m.l - m.r}" height="${H - m.t - m.b}" fill="transparent"/>`;
+  s.innerHTML = g;
+  const tip = $('htip');
+  $('hhit').onpointermove = e => {
+    const r = s.getBoundingClientRect(), i = Math.max(0, Math.min(23, Math.round((e.clientX - r.left - m.l) / (W - m.l - m.r) * 23)));
+    const hx = $('hx'); hx.setAttribute('x1', X(i)); hx.setAttribute('x2', X(i)); hx.setAttribute('opacity', 1);
+    tip.innerHTML = `<b>${i}:00–${i}:59</b><br>Dropped ${f1(h.drop[i])}<br>Taken away ${f1(h.removal[i])}<br><span style="opacity:.75">per working day</span>`;
+    tip.style.left = Math.min(X(i) + 12, W - 170) + 'px'; tip.style.top = (m.t + 4) + 'px'; tip.style.opacity = 1;
+  };
+  $('hhit').onpointerleave = () => { tip.style.opacity = 0; $('hx').setAttribute('opacity', 0); };
+  $('hnote').textContent = `Average per working day, across all stations, for the moves selected above, counting only those whose time is known to within an hour (${Math.round(h.timedShare * 100)}% of moves). Overnight moves usually sit in long windows between rides, so night hours are under-counted here; the map above counts every move. ${h.peakStation} alone accounts for ${Math.round(h.peakShare * 100)}% of the 9am removals.`;
+}
+
+// ---- events ----
+$('m-r').onclick = () => { st.mv = 'r'; render(); };
+$('m-all').onclick = () => { st.mv = 'all'; render(); };
+$('v-overnight').onclick = () => { st.view = 'overnight'; render(); };
+$('v-daytime').onclick = () => { st.view = 'daytime'; render(); };
+$('z-down').onclick = () => { st.zoom = 'down'; drawMap(); render(); };
+$('z-city').onclick = () => { st.zoom = 'city'; drawMap(); render(); };
+$('pick').onchange = e => { st.sel = e.target.value || null; render(); };
+const msvg = $('msvg'), tip = $('tip');
+msvg.addEventListener('click', e => { const nb = e.target.dataset?.nb; if (nb) { st.sel = nb === st.sel ? null : nb; render(); } });
+msvg.addEventListener('pointermove', e => {
+  const nb = e.target.dataset?.nb; if (!nb) { tip.style.opacity = 0; return; }
+  const v = nbVals(nb), r = $('map').getBoundingClientRect();
+  tip.innerHTML = `<b>${esc(nb)}</b><br>` + (v ? `Net ${sg(v.net)} ${unit()}<br>${f1(v.inn)} in, ${f1(v.out)} out` : 'No moves recorded');
+  tip.style.left = Math.min(e.clientX - r.left + 14, r.width - 200) + 'px'; tip.style.top = (e.clientY - r.top + 14) + 'px'; tip.style.opacity = 1;
+});
+msvg.addEventListener('pointerleave', () => { tip.style.opacity = 0; });
+
+const roMap = new ResizeObserver(drawMap); roMap.observe($('msvg'));
+const roH = new ResizeObserver(drawHours); roH.observe($('hsvg'));
+
+load().then(D => {
+  st.D = D;
+  const names = [...new Set(Object.values(D.nb).flatMap(Object.keys))].sort();
+  $('pick').innerHTML = `<option value="">All neighbourhoods (top flows)</option>` + names.map(n => `<option>${esc(n)}</option>`).join('');
+  render();
+}).catch(err => { $('detail').innerHTML = `<p class="muted">Could not load the data file (${esc(err.message)}).</p>`; });
+}
+</script>
+</body>
+</html>

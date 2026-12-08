@@ -89,7 +89,8 @@ because what those riders did next is not recorded:
   bikes a night are moved overnight, a median 2.6 km. The largest net flows
   run from the office core and waterfront (Yonge-Bay Corridor, St Lawrence,
   Harbourfront) to the residential edge (Church-Wellesley, Bay-Cloverhill,
-  Annex, University).
+  Annex, University). Not every move is rebalancing: leaving out depot traffic
+  and data gaps leaves about 316 a night, with the same direction of flow.
   Counted the same way, the 37 stations gain about 25 rentable bikes
   overnight but lose about 20 physical ones: the operator swaps broken bikes
   for working ones rather than adding bikes
@@ -692,8 +693,28 @@ placed in that snapshot interval: for 42% of origins and 30% of destinations.
   riders.** Most of it leaves from Polson Pier (about 11 a night) and the
   station at the operator's depot, 25 Booth Ave (about 2), which look like
   operator staging points.
+- **Not every move is rebalancing, but the picture holds without the doubtful
+  ones.** A move is any bike that turns up elsewhere without a recorded ride.
+  Of the overnight moves, 3.9% start or end at Polson Pier or 25 Booth Ave
+  (repaired bikes going back out), and 2.7% contain a trip the cleaning step
+  dropped (mostly records under 60 seconds that start and end at different
+  stations, or bikes never returned to a dock). Leaving both out gives about
+  316 likely rebalancing moves a night instead of 338. Net flows barely move:
+  Church-Wellesley +36 (was +40), Bay-Cloverhill +20, Annex +16, Yonge-Bay
+  Corridor −23, St Lawrence −13. Only South Riverdale changes much, from −27
+  to −14. What can't be filtered out is a broken bike taken for repair and
+  put back within a day: bike IDs show it as an ordinary move, so "taken
+  away" also counts repair collection.
 
 ![Overnight flows](outputs/figures/moves_overnight_flows.png)
+
+**Interactive map.** [Toronto rebalancing map](https://claude.ai/artifact/6YRwYT7Ls38134Qti1DNQv)
+(source: [outputs/web/rebalancing_map.html](outputs/web/rebalancing_map.html), data from
+[src/moves_web.py](src/moves_web.py)) shades every neighbourhood by net bikes moved,
+overnight or during the day, for likely rebalancing or all moves. Clicking an area
+draws where its bikes come from and go. An hour-of-day chart shows a spike of
+about 230 bikes taken away at 9am, 84% of them at four Bay St stations led by
+King St W / Bay St: morning clearing at the busiest office stations.
 
 Results: [moves_summary.csv](outputs/tables/moves_summary.csv), by kind:
 [moves_by_kind.csv](outputs/tables/moves_by_kind.csv), neighbourhood flows:
@@ -754,6 +775,7 @@ Every assumption is set in [src/config.py](src/config.py) and can be changed the
 | Missing demand (Phase 4b) | Count rebuilt per minute forward from the previous snapshot and back from the next (a minute counts half where they disagree). Each station's rate per 15-minute slot, from the minutes it had a bike (pickups) or a free dock (returns), times that morning's busyness; added at random during empty or full minutes; 10 random fill-ins | Demand during a spell cannot be observed; the slot's average is the simplest estimate, and more likely too low than too high (see [Limitations](#limitations)) |
 | Operator move from bike IDs (Phase 5) | A bike's next ride starts at a different station from where its last ride ended. Overnight: left after 6pm, next ridden on a working morning before 10am | The bike can only have got there by being moved |
 | Repair or storage (Phase 5) | Moves after more than 24 hours idle are kept out of rebalancing figures | A bike idle that long was probably repaired or stored; 29% of moves |
+| Likely rebalancing (Phase 5) | Also leaves out moves that start or end at Polson Pier or 25 Booth Ave, or that contain a trip the cleaning step dropped | Repaired bikes leave from the depot; a dropped trip may be the ride that explains the "move". 6.6% of overnight moves |
 | Turned-away riders (Phase 4b) | Two versions: the trip is lost (nothing removed), or the rider used a modelled station within 500 m (straight line) and 15 minutes | What riders did is not recorded; the two versions bracket it |
 | Scope | Overnight rebalancing only | The real operation runs 24/7; stations overnight moves cannot fix are flagged for daytime/valet service |
 
@@ -810,7 +832,11 @@ Every assumption is set in [src/config.py](src/config.py) and can be changed the
   rides: snapshots narrow it for 42% of origins and 30% of destinations. Two
   moves of one bike between rides look like one, and a bike moved and not
   ridden again before 10am isn't seen in the morning. Moves after more than 24
-  hours idle are treated as repair or storage and left out.
+  hours idle are treated as repair or storage and left out. A broken bike
+  taken for repair and put back within a day looks like any other move, so
+  "taken away" includes repair collection; the station counts (about 25
+  rentable bikes gained but 20 physical bikes lost at the 37 overnight) say
+  that share is not small.
 - **Season drift.** Plans learned on May–Aug lose a little accuracy on Sep–Oct,
   which shows up once more than about 100 bikes are moved (75 from observed
   states in Phase 4).

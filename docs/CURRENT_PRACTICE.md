@@ -111,6 +111,13 @@ move, which the station counts cannot. In 2025:
   per station-night they track the physical change (correlation 0.75, same
   sign 81%).
 
+Not every move is rebalancing. Leaving out moves through Polson Pier or the
+25 Booth Ave depot station (3.9% of overnight moves) and moves that contain a
+trip the cleaning step dropped (2.7%) gives about 316 likely rebalancing moves a
+night; the net flows keep their direction, and only South Riverdale changes much
+(−27 to −14). A broken bike taken for repair and put back within a day still
+looks like a move, so "taken away" includes repair collection.
+
 Caveats: the time of a move is only known to lie between two rides (snapshots
 narrow it for 42% of origins and 30% of destinations); several moves of one bike
 collapse into one; bikes moved but not ridden before 10am are missed. Details in

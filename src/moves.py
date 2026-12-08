@@ -8,7 +8,10 @@ gained or lost without a trip; bike IDs show where those bikes went.
 1. Moves: consecutive trips of the same bike that don't connect. Classified as
    overnight (left after MOVE_EVENING, ridden next working morning before the
    end of MORNING_WINDOW), same day, other within MOVE_IDLE_MAX_H, or long idle
-   (likely repair or storage, left out of rebalancing totals).
+   (likely repair or storage, left out of rebalancing totals). Moves that touch
+   a depot station, or that contain a trip the cleaning step dropped, are
+   flagged; the rest are "likely rebalancing". Broken bikes taken for repair
+   and put back within a day still look like moves and can't be separated.
 2. Station ledger: every pickup, return, operator removal, operator drop and
    snapshot at every station, in time order (data/processed/ledger_2025.parquet).
    A move happened at some time between the two rides; where the station's
@@ -23,12 +26,14 @@ gained or lost without a trip; bike IDs show where those bikes went.
 5. Flows: overnight moves by neighbourhood, into and out of the 37 stations,
    distances, and each area's nightly balance.
 
-Outputs: outputs/tables/moves_*.csv, outputs/figures/moves_overnight_flows.png
+Outputs: outputs/tables/moves_*.csv, outputs/figures/moves_overnight_flows.png,
+data/processed/moves_2025.parquet (one row per move), data/processed/ledger_2025.parquet
 """
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 
+import clean
 import config
 import morning as M
 import observed as O
@@ -65,6 +70,27 @@ def bike_gaps(t):
     g["idle_h"] = (g.t1 - g.t0) / H
     g["moved"] = g.a != g.b
     return g, int(overlap.sum())
+
+
+def dropped_trips(t_ids):
+    """Trips in the raw files that cleaning dropped (no end station, under 60 s, over 24 h)."""
+    raw = clean.load_trips(config.TRIP_YEAR)
+    d = raw[~raw.trip_id.isin(t_ids) & raw.bike_id.notna() & raw.start_time.notna()]
+    return d[["bike_id", "start_time"]]
+
+
+def flag_moves(m, d):
+    """dropped_trip: a dropped trip of the same bike starts inside the move window, so the
+    'move' may be a ride that wasn't kept. depot: the move starts or ends at a depot station."""
+    hit = np.zeros(len(m), bool)
+    times = {k: np.sort(v.start_time.to_numpy("datetime64[ns]")) for k, v in d.groupby("bike_id")}
+    t0, t1 = m.t0.to_numpy("datetime64[ns]"), m.t1.to_numpy("datetime64[ns]")
+    for k, idx in m.groupby("bike_id").indices.items():
+        s = times.get(k)
+        if s is not None:
+            hit[idx] = np.searchsorted(s, t1[idx], "right") > np.searchsorted(s, t0[idx], "left")
+    depot = (m.a.isin(config.MOVE_DEPOT_STATIONS) | m.b.isin(config.MOVE_DEPOT_STATIONS)).to_numpy()
+    return m.assign(dropped_trip=hit, depot=depot, rebalancing=~hit & ~depot)
 
 
 def classify(m, days):
@@ -160,10 +186,10 @@ def build_ledger(t, m, snap):
                       "bike_id": r.bike_id, "source": "trips"}),
         pd.DataFrame({"station_id": m.a, "time": mid(m.out_lo, m.out_hi), "time_lo": m.out_lo,
                       "time_hi": m.out_hi, "event": "operator removal", "bike_id": m.bike_id,
-                      "other_station": m.b, "source": "bike chain"}),
+                      "other_station": m.b, "likely_rebalancing": m.rebalancing, "source": "bike chain"}),
         pd.DataFrame({"station_id": m.b, "time": mid(m.in_lo, m.in_hi), "time_lo": m.in_lo,
                       "time_hi": m.in_hi, "event": "operator drop", "bike_id": m.bike_id,
-                      "other_station": m.a, "source": "bike chain"}),
+                      "other_station": m.a, "likely_rebalancing": m.rebalancing, "source": "bike chain"}),
         pd.DataFrame({"station_id": snap.station_id, "time": snap.t, "event": "snapshot",
                       "bikes_docked": snap.phys, "source": "snapshots"}),
     ]
@@ -302,6 +328,8 @@ def main():
     m = g[g.moved].copy()
     m["kind"] = classify(m, days)
     m["km"] = add_distance(m, stations)
+    kept = pd.read_parquet(config.PROCESSED / f"trips_{config.TRIP_YEAR}.parquet", columns=["trip_id"]).trip_id
+    m = flag_moves(m.reset_index(drop=True), dropped_trips(set(kept.dropna())))
     in_season = (m.t1 >= SEASON[0]) & (m.t1 < SEASON[1])
     summary = {"trips": len(t), "bikes": t.bike_id.nunique(), "overlapping_trip_pairs_dropped": n_overlap,
                "consecutive_pairs": len(g), "moves_year": len(m), "moves_share_of_pairs": len(m) / len(g),
@@ -324,6 +352,7 @@ def main():
     summary["season_moves_destination_timed_by_snapshots"] = sm.in_narrowed.mean()
     led = build_ledger(t, m[m.kind != "long idle"], snap)
     led.to_parquet(config.PROCESSED / f"ledger_{config.TRIP_YEAR}.parquet", index=False)
+    m.drop(columns=["moved"]).to_parquet(config.PROCESSED / f"moves_{config.TRIP_YEAR}.parquet", index=False)
     summary["ledger_rows"] = len(led)
     print(led.event.value_counts().to_string())
 
@@ -348,6 +377,9 @@ def main():
     on = m[(m.kind == "overnight") & m.t1.dt.normalize().isin(days)]
     n_nights = on.t1.dt.normalize().nunique()
     summary["overnight_moves_per_working_night"] = len(on) / n_nights
+    summary["overnight_dropped_trip_share"] = on.dropped_trip.mean()
+    summary["overnight_depot_share"] = on.depot.mean()
+    summary["overnight_rebalancing_per_working_night"] = on.rebalancing.sum() / n_nights
     tn = on[on.t1.dt.normalize().isin(test)]
     summary["test_nights_moved_into_37_per_night"] = tn.b.isin(ids).sum() / len(test)
     summary["test_nights_moved_out_of_37_per_night"] = tn.a.isin(ids).sum() / len(test)
@@ -384,6 +416,9 @@ def main():
     bal = pd.concat([on.groupby("b_nbhd").size().rename("dropped"),
                      on.groupby("a_nbhd").size().rename("removed")], axis=1).fillna(0) / n_nights
     bal["net"] = bal.dropped - bal.removed
+    r = on[on.rebalancing]
+    bal["net_likely_rebalancing"] = (r.groupby("b_nbhd").size().reindex(bal.index, fill_value=0)
+                                     - r.groupby("a_nbhd").size().reindex(bal.index, fill_value=0)) / n_nights
     bal.sort_values("net").round(2).to_csv(config.TABLES / "moves_balance.csv", index_label="neighbourhood")
     print(d37.sort_values("into_37_from", ascending=False).round(1).head(8).to_string())
     print(bal.sort_values("net").round(1).iloc[np.r_[0:5, -5:0]].to_string())

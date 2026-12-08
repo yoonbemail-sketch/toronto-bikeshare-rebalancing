@@ -68,3 +68,5 @@ MOVE_EVENING = 18               # hour: a bike left after this and next ridden o
                                 # before the end of MORNING_WINDOW counts as moved overnight
 MOVE_IDLE_MAX_H = 24            # ASSUMPTION: a bike idle longer than this between two rides was
                                 # probably repaired or stored, not rebalanced; reported separately
+MOVE_DEPOT_STATIONS = (7400, 7681)  # ASSUMPTION: Polson Pier and 25 Booth Ave (the depot) send out
+                                    # repaired bikes; moves touching them are left out of "likely rebalancing"
