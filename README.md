@@ -1,8 +1,9 @@
 # Toronto Bike Share: Overnight Rebalancing with Optimization
 
-> **Status:** complete through Phase 4b (data → analysis → optimization →
+> **Status:** complete through Phase 5 (data → analysis → optimization →
 > evaluation → check against observed station counts → demand the trip data
-> misses). Every number below is reproduced by `./run_all.sh`.
+> misses → where the operator moves bikes). Every number below is reproduced
+> by `./run_all.sh`.
 
 ## The problem in one paragraph
 
@@ -82,6 +83,17 @@ because what those riders did next is not recorded:
 - **The valet stations are confirmed.** At the three stations Phase 2 flagged,
   about 495 bikes a day disappear without a trip, 470 of them between 6 and
   11am, and about 238 reappear, mostly between 3 and 8pm.
+- **Bike IDs show where the operator moves bikes, and it already moves them
+  the way the plan says.** When a bike's next ride starts somewhere other than
+  where its last ride ended, it was moved: 528,773 times in 2025. About 340
+  bikes a night are moved overnight, a median 2.6 km. The largest net flows
+  run from the office core and waterfront (Yonge-Bay Corridor, St Lawrence,
+  Harbourfront) to the residential edge (Church-Wellesley, Bay-Cloverhill,
+  Annex, University).
+  Counted the same way, the 37 stations gain about 25 rentable bikes
+  overnight but lose about 20 physical ones: the operator swaps broken bikes
+  for working ones rather than adding bikes
+  ([Phase 5](#where-moved-bikes-go-bike-ids)).
 - Failure counts are replayed estimates. On recorded trips they are far too
   low; with missing riders added back they depend on how those riders are
   modelled. Compare policies, not absolute counts; see
@@ -153,6 +165,9 @@ Each issue is handled in [src/clean.py](src/clean.py) and counted in
 6. **Missing demand (Phase 4b):** measure how often stations were empty or
    full, fill in the riders the trip data misses, and rerun the Phase 4
    comparison.
+7. **Where moved bikes go (Phase 5):** chain each bike's trips by bike ID to
+   find operator moves with both ends, and build a station ledger that puts
+   trips, moves and snapshots on one timeline.
 
 The full plan, with the formulations in mathematical notation, is in
 [docs/PLAN.md](docs/PLAN.md). How Bike Share Toronto rebalances today, and how
@@ -466,13 +481,17 @@ usable capacity (rentable bikes plus free docks) observed at 6am.
   Phase 3. That holds for recorded trips only: with the missing riders added
   back, failures keep falling up to 100 bikes
   ([Phase 4b](#missing-demand-how-much-and-do-the-results-hold)).
-- **The operator brings bikes in; the model does not.** Overnight trips drain
-  about 26 bikes from this group (448 at 9pm, 421 by 6am without moves). The
-  operator drops about 29 bikes a night at these stations, mostly in one or two
-  drops of 10 or more, and picks up about 7, so about 18 come from elsewhere.
-  The plan only moves bikes between the 37 stations, so the equal-effort
-  comparison slightly favours the operator. "Bikes moved" for the operator is
-  the larger of drops and pickups of 3 or more bikes at a station.
+- **The operator adds working bikes; the model does not.** Overnight trips
+  drain about 26 bikes from this group (448 at 9pm, 421 by 6am without moves).
+  In rentable bikes, the operator drops about 29 a night at these stations,
+  mostly in one or two drops of 10 or more, and picks up about 7 (counting
+  changes of 3 bikes or more). Net of every change, the group gains about 18
+  working bikes. Bike IDs (Phase 5) show this is mostly a swap,
+  not extra bikes: counting disabled bikes too, the group loses bikes
+  overnight. The plan only moves bikes between the 37 stations, so the
+  equal-effort comparison slightly favours the operator. "Bikes moved" for
+  the operator is the larger of drops and pickups of 3 or more bikes at a
+  station.
 - **Like for like, but still replayed.** Every policy is replayed without vans
   during the morning, though the operator does move bikes then (below), so the
   operator's real morning was probably better than 37.9. The comparison
@@ -607,6 +626,83 @@ station (time at the cap, missing riders, best 6am level):
 [censored_cap_by_slot.csv](outputs/tables/censored_cap_by_slot.csv), summary:
 [censored_summary.csv](outputs/tables/censored_summary.csv).
 
+### Where moved bikes go (bike IDs)
+
+Snapshots show how many bikes a station gains or loses without a trip, but not
+where they went. Every trip also records which bike was ridden. If a bike's
+trip ends at one station and its next trip starts at another, someone moved it
+in between. Script: [src/moves.py](src/moves.py).
+
+**Moves.** In 2025, 528,773 of 7.78 million consecutive trip pairs (6.8%) don't
+connect. Of the 413,198 in May–Oct:
+
+| Kind of move | Share | Median idle time | Median distance |
+|---|---|---|---|
+| Same day | 36% | 3.7 h | 1.9 km |
+| Overnight: left after 6pm, ridden the next working morning before 10am | 10% | 10.1 h | 2.6 km |
+| Other, within 24 hours | 24% | 17.7 h | 2.9 km |
+| Idle over 24 hours: likely repair or storage, left out below | 29% | 46.0 h | 3.3 km |
+
+**Station ledger.** Every pickup, return, move and snapshot at every station
+goes on one timeline (14.6 million rows, `data/processed/ledger_2025.parquet`).
+A move happened at some time between the two rides. Where a station's snapshots
+show a gain or loss that trips don't explain, inside that window, the move is
+placed in that snapshot interval: for 42% of origins and 30% of destinations.
+
+**Checks.**
+
+- *Bike by bike.* A bike is certainly at a station between being returned
+  there and next taken there (within 24 hours), and possibly there during a
+  move or a longer stay. Built from bike IDs alone, that range contains the
+  bikes docked in 94.9% of all 2.1 million May–Oct snapshots (98.0% within one
+  bike, 96.6% at the 37 stations), though the range is wide (median 8 bikes).
+- *Against the snapshots, at the 37 stations, 9pm–6am on the 43 test nights.*
+  Bike IDs place about 28 drops and 36 removals a night, a net loss of about
+  8. The snapshots give a net gain of about 25 rentable bikes, but a net loss
+  of about 20 bikes docked (rentable plus disabled). That is the like-for-like
+  count, since bike IDs follow physical bikes. Per station and night, the
+  bike-ID net correlates 0.75 with it and has the same sign 81% of the time
+  when the snapshots show a change of 3 or more. Bike IDs miss bikes taken
+  away for repairs lasting over a day, which likely explains most of the gap.
+
+**What it shows.**
+
+- **The operator swaps bikes more than it adds them.** Overnight, the 37
+  stations gain working bikes and lose bikes overall: broken bikes go out and
+  working ones come in, or are fixed on the spot; the counts can't tell which.
+  Phase 4's "about 18 a night from elsewhere" (net rentable bikes, after
+  replaying the night's trips with dock limits) is real for riders, but it
+  isn't extra bikes.
+- **It moves bikes the way the plan says.** About 340 bikes a night move
+  overnight across the system, 91% of them between neighbourhoods. The biggest
+  net sources are the office core and waterfront: Yonge-Bay Corridor (−23 a
+  night), St Lawrence–East Bayfront (−13) and Harbourfront–CityPlace (−9). The
+  biggest net receivers are the residential edge: Church-Wellesley (+40),
+  Bay-Cloverhill (+21), Annex (+17) and University (+15). That matches the
+  optimised plan: start the core nearly empty and the edge nearly full.
+- **Moves are not short.** Overnight moves have a median straight-line
+  distance of 2.6 km; only 16% are within 1 km and 39% are over 3 km. A
+  whole-city version of the model would need distance costs with a reach of
+  about 6 km (90% of moves), not just nearby neighbours.
+- **The 37 stations trade with their surroundings.** About 34 bikes a night
+  arrive and about 33 leave on Sep–Oct test nights; 89% of arrivals come from
+  outside the 37, mostly Fort York–Liberty Village, Yonge-Bay Corridor and
+  Harbourfront–CityPlace.
+- **South Riverdale is the largest net source (−27 a night), but it isn't
+  riders.** Most of it leaves from Polson Pier (about 11 a night) and the
+  station at the operator's depot, 25 Booth Ave (about 2), which look like
+  operator staging points.
+
+![Overnight flows](outputs/figures/moves_overnight_flows.png)
+
+Results: [moves_summary.csv](outputs/tables/moves_summary.csv), by kind:
+[moves_by_kind.csv](outputs/tables/moves_by_kind.csv), neighbourhood flows:
+[moves_overnight_od.csv](outputs/tables/moves_overnight_od.csv), net by area:
+[moves_balance.csv](outputs/tables/moves_balance.csv), into and out of the 37:
+[moves_downtown37.csv](outputs/tables/moves_downtown37.csv), checks:
+[moves_check_phase4.csv](outputs/tables/moves_check_phase4.csv),
+[moves_inventory_check.csv](outputs/tables/moves_inventory_check.csv).
+
 ### What an operator could take from this
 
 1. **Set station-specific targets from history, not a uniform fill level.**
@@ -656,6 +752,8 @@ Every assumption is set in [src/config.py](src/config.py) and can be changed the
 | Usable capacity (Phase 4) | Rentable bikes + free docks at 6am, per station and morning, for every policy | Disabled bikes and docks, and docks the feed doesn't account for, cannot be used |
 | Operator move (Phase 4) | A change of 3 or more bikes that trips don't explain | Smaller changes are mostly a trip on the other side of a snapshot, or a bike becoming unrentable |
 | Missing demand (Phase 4b) | Count rebuilt per minute forward from the previous snapshot and back from the next (a minute counts half where they disagree). Each station's rate per 15-minute slot, from the minutes it had a bike (pickups) or a free dock (returns), times that morning's busyness; added at random during empty or full minutes; 10 random fill-ins | Demand during a spell cannot be observed; the slot's average is the simplest estimate, and more likely too low than too high (see [Limitations](#limitations)) |
+| Operator move from bike IDs (Phase 5) | A bike's next ride starts at a different station from where its last ride ended. Overnight: left after 6pm, next ridden on a working morning before 10am | The bike can only have got there by being moved |
+| Repair or storage (Phase 5) | Moves after more than 24 hours idle are kept out of rebalancing figures | A bike idle that long was probably repaired or stored; 29% of moves |
 | Turned-away riders (Phase 4b) | Two versions: the trip is lost (nothing removed), or the rider used a modelled station within 500 m (straight line) and 15 minutes | What riders did is not recorded; the two versions bracket it |
 | Scope | Overnight rebalancing only | The real operation runs 24/7; stations overnight moves cannot fix are flagged for daytime/valet service |
 
@@ -703,9 +801,16 @@ Every assumption is set in [src/config.py](src/config.py) and can be changed the
   20.7% of station-days (see [Assumptions](#assumptions)). Phase 4 measures
   those moves but still replays every morning without them. So absolute failure
   counts are not a forecast of what riders experienced.
-- **The plan cannot bring bikes in.** The overnight model only moves bikes
-  between the stations it covers, while the real operator also brings bikes
-  from the depot or other stations (about 18 a night into this group).
+- **The plan cannot swap or bring in bikes.** The overnight model only moves
+  bikes between the stations it covers. The real operator replaces broken bikes
+  with working ones, so the group gains about 25 rentable bikes a night while
+  losing about 20 physical ones (Phase 5), and 89% of the bikes moved into the
+  group come from outside it.
+- **Bike-ID moves are inferred.** A move happened at some time between two
+  rides: snapshots narrow it for 42% of origins and 30% of destinations. Two
+  moves of one bike between rides look like one, and a bike moved and not
+  ridden again before 10am isn't seen in the morning. Moves after more than 24
+  hours idle are treated as repair or storage and left out.
 - **Season drift.** Plans learned on May–Aug lose a little accuracy on Sep–Oct,
   which shows up once more than about 100 bikes are moved (75 from observed
   states in Phase 4).
@@ -720,7 +825,7 @@ Every assumption is set in [src/config.py](src/config.py) and can be changed the
 
 ```bash
 .venv/bin/pip install -r requirements.txt
-./run_all.sh          # download → clean → EDA → optimise and evaluate → route → check against observed counts → missing demand
+./run_all.sh          # download → clean → EDA → optimise and evaluate → route → check against observed counts → missing demand → bike-ID moves
 ```
 
 **Solver.** The models are written once in PuLP ([src/solver.py](src/solver.py)).
@@ -740,7 +845,7 @@ expected failures, the solvers may pick different ones, so per-morning results c
 differ by a fraction of a failure.
 
 The first run downloads about 1.2 GB, of which 926 MB is the station-count
-archive for Phase 4. The full pipeline takes about 14 minutes,
+archive for Phase 4. The full pipeline takes about 15 minutes,
 most of it the wide-network evaluation. The archive's maintainer refreshes the
 file daily; its 2025 rows are history and should not change, but if they were
 corrected, Phase 4 numbers could move slightly.

@@ -62,3 +62,9 @@ FILL_DRAWS = 10                 # random fill-ins averaged; each policy is score
 FILL_SEED = 2025
 NEARBY_M = 500                  # ASSUMPTION: a turned-away rider tries a station at most this far away
 NEARBY_MIN = 15                 # ASSUMPTION: ... and uses it within this many minutes
+
+# --- Phase 5: operator moves from bike IDs (moves.py) ---------------------------
+MOVE_EVENING = 18               # hour: a bike left after this and next ridden on a working morning
+                                # before the end of MORNING_WINDOW counts as moved overnight
+MOVE_IDLE_MAX_H = 24            # ASSUMPTION: a bike idle longer than this between two rides was
+                                # probably repaired or stored, not rebalanced; reported separately

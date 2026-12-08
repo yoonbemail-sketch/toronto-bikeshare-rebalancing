@@ -1,0 +1,2169 @@
+a_nbhd,b_nbhd,bikes,per_night
+Yonge-Bay Corridor,Church-Wellesley,785,6.18
+South Riverdale,Church-Wellesley,760,5.98
+St Lawrence-East Bayfront-The Islands,Church-Wellesley,662,5.21
+Fort York-Liberty Village,University,588,4.63
+Yonge-Bay Corridor,Bay-Cloverhill,572,4.5
+Harbourfront-CityPlace,Harbourfront-CityPlace,538,4.24
+St Lawrence-East Bayfront-The Islands,St Lawrence-East Bayfront-The Islands,460,3.62
+Fort York-Liberty Village,Fort York-Liberty Village,408,3.21
+Fort York-Liberty Village,Annex,371,2.92
+Yonge-Bay Corridor,Downtown Yonge East,369,2.91
+South Riverdale,Annex,368,2.9
+South Riverdale,North St.James Town,363,2.86
+South Riverdale,University,353,2.78
+Downtown Yonge East,Church-Wellesley,352,2.77
+Trinity-Bellwoods,Annex,295,2.32
+Harbourfront-CityPlace,Church-Wellesley,274,2.16
+South Riverdale,Bay-Cloverhill,273,2.15
+Yonge-Bay Corridor,St Lawrence-East Bayfront-The Islands,270,2.13
+Harbourfront-CityPlace,University,263,2.07
+University,Church-Wellesley,260,2.05
+St Lawrence-East Bayfront-The Islands,Bay-Cloverhill,257,2.02
+West Queen West,Annex,256,2.02
+Downtown Yonge East,Downtown Yonge East,253,1.99
+Harbourfront-CityPlace,Annex,249,1.96
+Fort York-Liberty Village,Palmerston-Little Italy,243,1.91
+Wellington Place,Wellington Place,242,1.91
+West Queen West,University,240,1.89
+Trinity-Bellwoods,University,240,1.89
+University,Bay-Cloverhill,236,1.86
+Yonge-Bay Corridor,Harbourfront-CityPlace,235,1.85
+Fort York-Liberty Village,Church-Wellesley,234,1.84
+South Riverdale,Playter Estates-Danforth,222,1.75
+Yonge-Bay Corridor,Fort York-Liberty Village,212,1.67
+Yonge-Bay Corridor,Annex,205,1.61
+North St.James Town,Church-Wellesley,205,1.61
+South Riverdale,South Riverdale,203,1.6
+Moss Park,Church-Wellesley,203,1.6
+Harbourfront-CityPlace,Fort York-Liberty Village,202,1.59
+Kensington-Chinatown,Kensington-Chinatown,201,1.58
+St Lawrence-East Bayfront-The Islands,Downtown Yonge East,200,1.57
+Harbourfront-CityPlace,Bay-Cloverhill,194,1.53
+South Riverdale,Yonge-Eglinton,183,1.44
+Humber Bay Shores,Annex,181,1.43
+Fort York-Liberty Village,Bay-Cloverhill,180,1.42
+South Riverdale,South Eglinton-Davisville,180,1.42
+Downtown Yonge East,Bay-Cloverhill,173,1.36
+Church-Wellesley,Church-Wellesley,172,1.35
+Harbourfront-CityPlace,North St.James Town,166,1.31
+Fort York-Liberty Village,Yonge-Eglinton,161,1.27
+West Queen West,Fort York-Liberty Village,153,1.2
+West Queen West,West Queen West,150,1.18
+Fort York-Liberty Village,West Queen West,146,1.15
+Trinity-Bellwoods,Palmerston-Little Italy,143,1.13
+Yonge-Bay Corridor,University,137,1.08
+Wellington Place,Church-Wellesley,134,1.06
+Yonge-Bay Corridor,Yonge-Bay Corridor,134,1.06
+South Riverdale,North Riverdale,132,1.04
+University,University,129,1.02
+Moss Park,Downtown Yonge East,126,0.99
+Bay-Cloverhill,Church-Wellesley,123,0.97
+Moss Park,Moss Park,120,0.94
+Harbourfront-CityPlace,Wellington Place,119,0.94
+South Riverdale,Cabbagetown-South St.James Town,119,0.94
+St Lawrence-East Bayfront-The Islands,Harbourfront-CityPlace,118,0.93
+Wellington Place,Fort York-Liberty Village,118,0.93
+Fort York-Liberty Village,Wellington Place,115,0.91
+Annex,Annex,114,0.9
+Moss Park,Bay-Cloverhill,114,0.9
+St Lawrence-East Bayfront-The Islands,Fort York-Liberty Village,111,0.87
+Humber Bay Shores,Bay-Cloverhill,109,0.86
+Fort York-Liberty Village,South Eglinton-Davisville,106,0.83
+Wellington Place,Harbourfront-CityPlace,103,0.81
+Annex,Trinity-Bellwoods,103,0.81
+Palmerston-Little Italy,Trinity-Bellwoods,102,0.8
+Fort York-Liberty Village,North St.James Town,102,0.8
+Humber Bay Shores,University,101,0.8
+University,Annex,100,0.79
+Annex,University,100,0.79
+Harbourfront-CityPlace,St Lawrence-East Bayfront-The Islands,99,0.78
+Annex,Church-Wellesley,97,0.76
+Yonge-Bay Corridor,North St.James Town,96,0.76
+South Riverdale,Danforth,94,0.74
+Wellington Place,University,93,0.73
+South Riverdale,Rosedale-Moore Park,93,0.73
+Harbourfront-CityPlace,Kensington-Chinatown,91,0.72
+North Riverdale,Church-Wellesley,91,0.72
+Fort York-Liberty Village,Harbourfront-CityPlace,90,0.71
+South Riverdale,Yonge-St.Clair,89,0.7
+University,Fort York-Liberty Village,88,0.69
+Humber Bay Shores,Church-Wellesley,87,0.69
+South Parkdale,Fort York-Liberty Village,87,0.69
+Wellington Place,Kensington-Chinatown,86,0.68
+Kensington-Chinatown,Church-Wellesley,86,0.68
+Harbourfront-CityPlace,South Eglinton-Davisville,85,0.67
+St Lawrence-East Bayfront-The Islands,North St.James Town,82,0.65
+Yonge-Bay Corridor,Kensington-Chinatown,81,0.64
+Harbourfront-CityPlace,Yonge-Eglinton,80,0.63
+St Lawrence-East Bayfront-The Islands,University,79,0.62
+Wellington Place,Downtown Yonge East,79,0.62
+West Queen West,Church-Wellesley,78,0.61
+Palmerston-Little Italy,University,78,0.61
+The Beaches,Church-Wellesley,78,0.61
+St Lawrence-East Bayfront-The Islands,Annex,77,0.61
+Trinity-Bellwoods,Church-Wellesley,75,0.59
+St Lawrence-East Bayfront-The Islands,Moss Park,75,0.59
+Fort York-Liberty Village,Yonge-St.Clair,75,0.59
+The Beaches,North St.James Town,75,0.59
+South Riverdale,Greenwood-Coxwell,74,0.58
+Little Portugal,Fort York-Liberty Village,72,0.57
+Trinity-Bellwoods,Trinity-Bellwoods,72,0.57
+South Riverdale,St Lawrence-East Bayfront-The Islands,72,0.57
+Harbourfront-CityPlace,Downtown Yonge East,72,0.57
+Playter Estates-Danforth,North St.James Town,71,0.56
+South Riverdale,Downtown Yonge East,70,0.55
+West Queen West,Palmerston-Little Italy,70,0.55
+Fort York-Liberty Village,Kensington-Chinatown,69,0.54
+Fort York-Liberty Village,Rosedale-Moore Park,69,0.54
+Downtown Yonge East,Yonge-Bay Corridor,68,0.54
+Fort York-Liberty Village,Trinity-Bellwoods,66,0.52
+Palmerston-Little Italy,Fort York-Liberty Village,66,0.52
+Moss Park,North St.James Town,66,0.52
+South Riverdale,Broadview North,66,0.52
+Palmerston-Little Italy,Palmerston-Little Italy,65,0.51
+Yonge-Bay Corridor,South Eglinton-Davisville,65,0.51
+Cabbagetown-South St.James Town,Cabbagetown-South St.James Town,65,0.51
+Church-Wellesley,Fort York-Liberty Village,65,0.51
+Annex,Fort York-Liberty Village,65,0.51
+South Riverdale,Fort York-Liberty Village,63,0.5
+North St.James Town,Fort York-Liberty Village,63,0.5
+North St.James Town,Downtown Yonge East,63,0.5
+Trinity-Bellwoods,Fort York-Liberty Village,63,0.5
+Yonge-Bay Corridor,Cabbagetown-South St.James Town,63,0.5
+Moss Park,Cabbagetown-South St.James Town,62,0.49
+Kensington-Chinatown,Downtown Yonge East,61,0.48
+St Lawrence-East Bayfront-The Islands,Yonge-Eglinton,60,0.47
+South Riverdale,Palmerston-Little Italy,59,0.46
+University,Trinity-Bellwoods,59,0.46
+The Beaches,Playter Estates-Danforth,59,0.46
+South Parkdale,Junction-Wallace Emerson,58,0.46
+Humber Bay Shores,Cabbagetown-South St.James Town,58,0.46
+South Riverdale,Yonge-Bay Corridor,58,0.46
+The Beaches,Annex,57,0.45
+St Lawrence-East Bayfront-The Islands,South Riverdale,57,0.45
+Downtown Yonge East,Harbourfront-CityPlace,56,0.44
+Harbourfront-CityPlace,Yonge-Bay Corridor,56,0.44
+Trinity-Bellwoods,Yonge-Eglinton,55,0.43
+West Queen West,Wellington Place,55,0.43
+North St.James Town,West Queen West,55,0.43
+Regent Park,Church-Wellesley,54,0.43
+Moss Park,Fort York-Liberty Village,54,0.43
+Cabbagetown-South St.James Town,Church-Wellesley,54,0.43
+Downtown Yonge East,Kensington-Chinatown,54,0.43
+West Queen West,Kensington-Chinatown,53,0.42
+Bay-Cloverhill,University,53,0.42
+Palmerston-Little Italy,Annex,53,0.42
+Wellington Place,West Queen West,53,0.42
+St Lawrence-East Bayfront-The Islands,Kensington-Chinatown,53,0.42
+The Beaches,University,53,0.42
+Playter Estates-Danforth,Playter Estates-Danforth,52,0.41
+Little Portugal,West Queen West,52,0.41
+Harbourfront-CityPlace,Palmerston-Little Italy,51,0.4
+University,Palmerston-Little Italy,51,0.4
+University,Kensington-Chinatown,50,0.39
+Yonge-Bay Corridor,Wellington Place,50,0.39
+Kensington-Chinatown,University,50,0.39
+South Parkdale,West Queen West,50,0.39
+North Riverdale,South Riverdale,50,0.39
+St Lawrence-East Bayfront-The Islands,South Eglinton-Davisville,50,0.39
+The Beaches,Yonge-Eglinton,50,0.39
+North Riverdale,Playter Estates-Danforth,50,0.39
+Kensington-Chinatown,Fort York-Liberty Village,49,0.39
+Moss Park,Playter Estates-Danforth,49,0.39
+St Lawrence-East Bayfront-The Islands,Wellington Place,49,0.39
+Harbourfront-CityPlace,West Queen West,49,0.39
+Downtown Yonge East,Fort York-Liberty Village,49,0.39
+Moss Park,Annex,48,0.38
+The Beaches,South Riverdale,47,0.37
+Palmerston-Little Italy,Church-Wellesley,47,0.37
+West Queen West,Yonge-Eglinton,47,0.37
+Junction-Wallace Emerson,Junction-Wallace Emerson,47,0.37
+Wellington Place,Trinity-Bellwoods,47,0.37
+North St.James Town,Playter Estates-Danforth,47,0.37
+Wellington Place,Annex,47,0.37
+Church-Wellesley,Bay-Cloverhill,46,0.36
+Trinity-Bellwoods,West Queen West,46,0.36
+University,Downtown Yonge East,46,0.36
+North St.James Town,North St.James Town,46,0.36
+North St.James Town,Annex,45,0.35
+Trinity-Bellwoods,Bay-Cloverhill,45,0.35
+Dovercourt Village,University,45,0.35
+South Parkdale,South Parkdale,45,0.35
+Annex,Rosedale-Moore Park,45,0.35
+South Riverdale,Harbourfront-CityPlace,44,0.35
+St Lawrence-East Bayfront-The Islands,Rosedale-Moore Park,44,0.35
+Church-Wellesley,North St.James Town,44,0.35
+Moss Park,South Riverdale,44,0.35
+Regent Park,Regent Park,44,0.35
+Downtown Yonge East,Annex,44,0.35
+Regent Park,Fort York-Liberty Village,44,0.35
+Playter Estates-Danforth,Church-Wellesley,43,0.34
+Dovercourt Village,Trinity-Bellwoods,43,0.34
+St Lawrence-East Bayfront-The Islands,Yonge-St.Clair,43,0.34
+Rosedale-Moore Park,Church-Wellesley,43,0.34
+Kensington-Chinatown,Bay-Cloverhill,43,0.34
+St Lawrence-East Bayfront-The Islands,Cabbagetown-South St.James Town,43,0.34
+Kensington-Chinatown,Trinity-Bellwoods,42,0.33
+St Lawrence-East Bayfront-The Islands,Trinity-Bellwoods,42,0.33
+Broadview North,Playter Estates-Danforth,42,0.33
+St Lawrence-East Bayfront-The Islands,Yonge-Bay Corridor,42,0.33
+Fort York-Liberty Village,Downtown Yonge East,41,0.32
+Church-Wellesley,University,41,0.32
+Wellington Place,Bay-Cloverhill,41,0.32
+North St.James Town,South Riverdale,41,0.32
+Bay-Cloverhill,Annex,41,0.32
+Kensington-Chinatown,Annex,41,0.32
+University,West Queen West,41,0.32
+Kensington-Chinatown,West Queen West,40,0.31
+South Parkdale,Trinity-Bellwoods,40,0.31
+Annex,West Queen West,40,0.31
+Kensington-Chinatown,Wellington Place,40,0.31
+Annex,South Eglinton-Davisville,40,0.31
+University,North St.James Town,40,0.31
+Fort York-Liberty Village,St Lawrence-East Bayfront-The Islands,40,0.31
+Downtown Yonge East,University,40,0.31
+Wellington Place,Yonge-Bay Corridor,39,0.31
+Wychwood,Trinity-Bellwoods,39,0.31
+West Queen West,Bay-Cloverhill,39,0.31
+Yonge-Bay Corridor,West Queen West,38,0.3
+West Queen West,Harbourfront-CityPlace,38,0.3
+Trinity-Bellwoods,Junction-Wallace Emerson,38,0.3
+Trinity-Bellwoods,South Eglinton-Davisville,38,0.3
+Corso Italia-Davenport,Annex,38,0.3
+Harbourfront-CityPlace,Trinity-Bellwoods,38,0.3
+St Lawrence-East Bayfront-The Islands,West Queen West,37,0.29
+Trinity-Bellwoods,Harbourfront-CityPlace,37,0.29
+The Beaches,South Eglinton-Davisville,37,0.29
+South Riverdale,Danforth East York,37,0.29
+Annex,Kensington-Chinatown,37,0.29
+Annex,Junction-Wallace Emerson,37,0.29
+Palmerston-Little Italy,West Queen West,36,0.28
+Annex,South Riverdale,35,0.28
+Dufferin Grove,Trinity-Bellwoods,35,0.28
+South Parkdale,Downtown Yonge East,35,0.28
+Annex,Bay-Cloverhill,35,0.28
+Yonge-Bay Corridor,Trinity-Bellwoods,35,0.28
+Downtown Yonge East,North St.James Town,35,0.28
+High Park North,Junction-Wallace Emerson,35,0.28
+Palmerston-Little Italy,Junction-Wallace Emerson,35,0.28
+Kensington-Chinatown,North St.James Town,34,0.27
+The Beaches,North Riverdale,34,0.27
+Junction-Wallace Emerson,University,34,0.27
+Kensington-Chinatown,Yonge-Bay Corridor,34,0.27
+Little Portugal,Junction-Wallace Emerson,34,0.27
+Annex,Corso Italia-Davenport,34,0.27
+South Riverdale,Moss Park,34,0.27
+South Riverdale,Trinity-Bellwoods,34,0.27
+Bay-Cloverhill,Fort York-Liberty Village,34,0.27
+Little Portugal,University,34,0.27
+Church-Wellesley,Annex,33,0.26
+Dovercourt Village,Annex,33,0.26
+Wellington Place,St Lawrence-East Bayfront-The Islands,33,0.26
+Cabbagetown-South St.James Town,Fort York-Liberty Village,33,0.26
+North St.James Town,University,33,0.26
+Junction-Wallace Emerson,Fort York-Liberty Village,32,0.25
+Kensington-Chinatown,Harbourfront-CityPlace,32,0.25
+North St.James Town,St Lawrence-East Bayfront-The Islands,32,0.25
+Church-Wellesley,Kensington-Chinatown,32,0.25
+Moss Park,Yonge-Bay Corridor,32,0.25
+Rosedale-Moore Park,Rosedale-Moore Park,32,0.25
+Yonge-Bay Corridor,Moss Park,31,0.24
+Harbourfront-CityPlace,Rosedale-Moore Park,31,0.24
+Fort York-Liberty Village,South Parkdale,31,0.24
+Wychwood,Church-Wellesley,31,0.24
+Bay-Cloverhill,Kensington-Chinatown,31,0.24
+Roncesvalles,Fort York-Liberty Village,31,0.24
+University,Harbourfront-CityPlace,31,0.24
+Church-Wellesley,Downtown Yonge East,31,0.24
+North Riverdale,North Riverdale,30,0.24
+Bay-Cloverhill,Downtown Yonge East,30,0.24
+Casa Loma,Church-Wellesley,30,0.24
+Cabbagetown-South St.James Town,Kensington-Chinatown,30,0.24
+Cabbagetown-South St.James Town,Downtown Yonge East,30,0.24
+Annex,Harbourfront-CityPlace,30,0.24
+West Queen West,Trinity-Bellwoods,30,0.24
+Downtown Yonge East,Yonge-Eglinton,30,0.24
+Palmerston-Little Italy,Kensington-Chinatown,30,0.24
+West Queen West,Rosedale-Moore Park,30,0.24
+West Queen West,Downtown Yonge East,30,0.24
+Humber Bay Shores,Yonge-St.Clair,30,0.24
+Downtown Yonge East,St Lawrence-East Bayfront-The Islands,30,0.24
+The Beaches,Bay-Cloverhill,30,0.24
+Harbourfront-CityPlace,Cabbagetown-South St.James Town,29,0.23
+Palmerston-Little Italy,Downtown Yonge East,29,0.23
+Humber Bay Shores,Junction-Wallace Emerson,29,0.23
+Dufferin Grove,Junction-Wallace Emerson,29,0.23
+South Parkdale,Church-Wellesley,29,0.23
+Annex,Palmerston-Little Italy,29,0.23
+Kensington-Chinatown,Palmerston-Little Italy,28,0.22
+Trinity-Bellwoods,Wychwood,28,0.22
+Fort York-Liberty Village,Junction-Wallace Emerson,28,0.22
+Humber Bay Shores,Palmerston-Little Italy,28,0.22
+Dovercourt Village,Fort York-Liberty Village,28,0.22
+Church-Wellesley,Playter Estates-Danforth,28,0.22
+Annex,Playter Estates-Danforth,28,0.22
+St Lawrence-East Bayfront-The Islands,Palmerston-Little Italy,27,0.21
+Junction-Wallace Emerson,Trinity-Bellwoods,27,0.21
+Trinity-Bellwoods,Rosedale-Moore Park,27,0.21
+Regent Park,South Riverdale,27,0.21
+North St.James Town,Trinity-Bellwoods,27,0.21
+Dufferin Grove,Fort York-Liberty Village,27,0.21
+Trinity-Bellwoods,Downtown Yonge East,27,0.21
+West Queen West,North St.James Town,27,0.21
+Trinity-Bellwoods,Kensington-Chinatown,27,0.21
+South Riverdale,North Toronto,27,0.21
+Moss Park,Harbourfront-CityPlace,27,0.21
+Downtown Yonge East,West Queen West,26,0.2
+North St.James Town,Harbourfront-CityPlace,26,0.2
+Palmerston-Little Italy,Corso Italia-Davenport,26,0.2
+South Riverdale,West Queen West,26,0.2
+South Parkdale,University,26,0.2
+Moss Park,St Lawrence-East Bayfront-The Islands,26,0.2
+Humber Bay Shores,Humber Bay Shores,26,0.2
+Danforth,Church-Wellesley,26,0.2
+Roncesvalles,Junction-Wallace Emerson,26,0.2
+Fort York-Liberty Village,Yonge-Bay Corridor,26,0.2
+Bay-Cloverhill,Trinity-Bellwoods,26,0.2
+West Queen West,Junction-Wallace Emerson,26,0.2
+Little Portugal,Trinity-Bellwoods,26,0.2
+Dovercourt Village,Junction-Wallace Emerson,26,0.2
+North Riverdale,Trinity-Bellwoods,26,0.2
+Harbourfront-CityPlace,Wychwood,25,0.2
+Greenwood-Coxwell,Playter Estates-Danforth,25,0.2
+North Riverdale,Downtown Yonge East,25,0.2
+Yonge-Eglinton,Church-Wellesley,25,0.2
+Regent Park,Playter Estates-Danforth,25,0.2
+North Riverdale,University,25,0.2
+Playter Estates-Danforth,Cabbagetown-South St.James Town,25,0.2
+Regent Park,Downtown Yonge East,25,0.2
+Yonge-Bay Corridor,Palmerston-Little Italy,25,0.2
+Wychwood,South Eglinton-Davisville,25,0.2
+Humber Bay Shores,Yonge-Eglinton,25,0.2
+Moss Park,West Queen West,24,0.19
+West Queen West,South Eglinton-Davisville,24,0.19
+Church-Wellesley,West Queen West,24,0.19
+Moss Park,Palmerston-Little Italy,24,0.19
+Cabbagetown-South St.James Town,University,24,0.19
+South Parkdale,Harbourfront-CityPlace,24,0.19
+Fort York-Liberty Village,North Toronto,24,0.19
+Moss Park,University,24,0.19
+Wychwood,Annex,24,0.19
+Palmerston-Little Italy,Wychwood,24,0.19
+Annex,Downtown Yonge East,23,0.18
+Moss Park,Wellington Place,23,0.18
+Playter Estates-Danforth,Annex,23,0.18
+North St.James Town,Rosedale-Moore Park,23,0.18
+High Park North,Trinity-Bellwoods,23,0.18
+The Beaches,Greenwood-Coxwell,23,0.18
+Playter Estates-Danforth,South Eglinton-Davisville,23,0.18
+Cabbagetown-South St.James Town,Playter Estates-Danforth,23,0.18
+West Queen West,Yonge-St.Clair,22,0.17
+Bay-Cloverhill,West Queen West,22,0.17
+South Parkdale,Corso Italia-Davenport,22,0.17
+Kensington-Chinatown,South Eglinton-Davisville,22,0.17
+Church-Wellesley,Rosedale-Moore Park,22,0.17
+Church-Wellesley,South Riverdale,22,0.17
+South Riverdale,Woodbine Corridor,22,0.17
+Fort York-Liberty Village,Dovercourt Village,22,0.17
+The Beaches,North Toronto,22,0.17
+North Riverdale,Annex,22,0.17
+Yonge-Bay Corridor,South Riverdale,22,0.17
+North St.James Town,Cabbagetown-South St.James Town,22,0.17
+Harbourfront-CityPlace,South Riverdale,22,0.17
+Playter Estates-Danforth,Yonge-Eglinton,22,0.17
+Downtown Yonge East,Trinity-Bellwoods,22,0.17
+Wychwood,Harbourfront-CityPlace,22,0.17
+North St.James Town,Bay-Cloverhill,22,0.17
+Moss Park,Trinity-Bellwoods,22,0.17
+Downtown Yonge East,South Eglinton-Davisville,22,0.17
+Little Portugal,Corso Italia-Davenport,21,0.17
+Briar Hill-Belgravia,South Eglinton-Davisville,21,0.17
+North Riverdale,Danforth,21,0.17
+Bay-Cloverhill,Bay-Cloverhill,21,0.17
+The Beaches,Rosedale-Moore Park,21,0.17
+West Queen West,Corso Italia-Davenport,21,0.17
+High Park-Swansea,Fort York-Liberty Village,21,0.17
+Palmerston-Little Italy,Briar Hill-Belgravia,21,0.17
+Church-Wellesley,Trinity-Bellwoods,21,0.17
+Trinity-Bellwoods,Yonge-St.Clair,21,0.17
+Downtown Yonge East,Wellington Place,21,0.17
+Wychwood,University,21,0.17
+Regent Park,University,21,0.17
+Cabbagetown-South St.James Town,Annex,21,0.17
+North Riverdale,Fort York-Liberty Village,21,0.17
+Humber Bay Shores,Fort York-Liberty Village,20,0.16
+University,Junction-Wallace Emerson,20,0.16
+St Lawrence-East Bayfront-The Islands,Playter Estates-Danforth,20,0.16
+Yonge-Bay Corridor,Casa Loma,20,0.16
+Harbourfront-CityPlace,Yonge-St.Clair,20,0.16
+Cabbagetown-South St.James Town,South Riverdale,20,0.16
+West Queen West,Yonge-Bay Corridor,20,0.16
+Dovercourt Village,West Queen West,20,0.16
+Broadview North,Church-Wellesley,20,0.16
+Junction Area,Trinity-Bellwoods,20,0.16
+South Eglinton-Davisville,Annex,20,0.16
+Palmerston-Little Italy,Harbourfront-CityPlace,20,0.16
+Humber Bay Shores,South Eglinton-Davisville,20,0.16
+Junction-Wallace Emerson,West Queen West,20,0.16
+South Riverdale,Woodbine-Lumsden,20,0.16
+University,Wellington Place,20,0.16
+Dovercourt Village,Church-Wellesley,20,0.16
+Yonge-Bay Corridor,Yonge-St.Clair,20,0.16
+Playter Estates-Danforth,North Riverdale,20,0.16
+Little Portugal,Church-Wellesley,20,0.16
+Kensington-Chinatown,South Riverdale,19,0.15
+Weston-Pelham Park,Trinity-Bellwoods,19,0.15
+South Parkdale,Wellington Place,19,0.15
+North Riverdale,South Eglinton-Davisville,19,0.15
+South Eglinton-Davisville,Church-Wellesley,19,0.15
+Church-Wellesley,Harbourfront-CityPlace,19,0.15
+High Park North,Fort York-Liberty Village,19,0.15
+Downtown Yonge East,South Riverdale,19,0.15
+Corso Italia-Davenport,Trinity-Bellwoods,19,0.15
+Roncesvalles,Church-Wellesley,19,0.15
+Humber Bay Shores,North St.James Town,19,0.15
+Palmerston-Little Italy,Wellington Place,19,0.15
+Little Portugal,Harbourfront-CityPlace,19,0.15
+Dovercourt Village,Corso Italia-Davenport,19,0.15
+Casa Loma,Annex,19,0.15
+Playter Estates-Danforth,South Riverdale,19,0.15
+Yonge-St.Clair,South Eglinton-Davisville,18,0.14
+South Riverdale,Kensington-Chinatown,18,0.14
+Woodbine Corridor,Playter Estates-Danforth,18,0.14
+Wychwood,Rosedale-Moore Park,18,0.14
+Regent Park,Annex,18,0.14
+Downtown Yonge East,Moss Park,18,0.14
+Junction Area,Junction Area,18,0.14
+Downtown Yonge East,Playter Estates-Danforth,18,0.14
+Dufferin Grove,University,18,0.14
+Wellington Place,Moss Park,18,0.14
+Little Portugal,Junction Area,18,0.14
+Cabbagetown-South St.James Town,Regent Park,18,0.14
+Little Portugal,Annex,18,0.14
+Little Portugal,Kensington-Chinatown,18,0.14
+Greenwood-Coxwell,South Riverdale,18,0.14
+Wellington Place,Palmerston-Little Italy,18,0.14
+Trinity-Bellwoods,North St.James Town,18,0.14
+North Riverdale,Harbourfront-CityPlace,18,0.14
+University,Yonge-Bay Corridor,18,0.14
+Runnymede-Bloor West Village,Annex,18,0.14
+Bay-Cloverhill,Playter Estates-Danforth,17,0.13
+High Park North,Annex,17,0.13
+Regent Park,Kensington-Chinatown,17,0.13
+Palmerston-Little Italy,South Riverdale,17,0.13
+North Riverdale,Rosedale-Moore Park,17,0.13
+The Beaches,Danforth East York,17,0.13
+Casa Loma,Trinity-Bellwoods,17,0.13
+Yonge-Eglinton,Rosedale-Moore Park,17,0.13
+Yonge-Bay Corridor,Rosedale-Moore Park,17,0.13
+Roncesvalles,Trinity-Bellwoods,17,0.13
+Wychwood,Kensington-Chinatown,17,0.13
+Junction Area,Junction-Wallace Emerson,16,0.13
+Trinity-Bellwoods,Dufferin Grove,16,0.13
+Roncesvalles,West Queen West,16,0.13
+The Beaches,Woodbine Corridor,16,0.13
+Playter Estates-Danforth,Downtown Yonge East,16,0.13
+South Riverdale,Wellington Place,16,0.13
+Danforth,Playter Estates-Danforth,16,0.13
+Woodbine-Lumsden,North St.James Town,16,0.13
+Church-Wellesley,Yonge-Bay Corridor,16,0.13
+Annex,Wychwood,16,0.13
+Moss Park,Kensington-Chinatown,16,0.13
+West Queen West,St Lawrence-East Bayfront-The Islands,16,0.13
+South Parkdale,Junction Area,16,0.13
+High Park North,Junction Area,16,0.13
+University,Playter Estates-Danforth,16,0.13
+Trinity-Bellwoods,Corso Italia-Davenport,15,0.12
+Rosedale-Moore Park,South Riverdale,15,0.12
+Yonge-Eglinton,South Eglinton-Davisville,15,0.12
+Regent Park,North St.James Town,15,0.12
+Dufferin Grove,Kensington-Chinatown,15,0.12
+Playter Estates-Danforth,Bay-Cloverhill,15,0.12
+University,Rosedale-Moore Park,15,0.12
+Palmerston-Little Italy,Yonge-Bay Corridor,15,0.12
+Playter Estates-Danforth,University,15,0.12
+Bay-Cloverhill,Rosedale-Moore Park,15,0.12
+The Beaches,Danforth,15,0.12
+Little Portugal,Little Portugal,15,0.12
+The Beaches,Cabbagetown-South St.James Town,15,0.12
+The Beaches,Broadview North,15,0.12
+Moss Park,Rosedale-Moore Park,15,0.12
+Dovercourt Village,Kensington-Chinatown,15,0.12
+South Riverdale,Mount Pleasant East,15,0.12
+South Eglinton-Davisville,South Eglinton-Davisville,15,0.12
+Cabbagetown-South St.James Town,Harbourfront-CityPlace,15,0.12
+Casa Loma,South Eglinton-Davisville,14,0.11
+Fort York-Liberty Village,Casa Loma,14,0.11
+North St.James Town,Kensington-Chinatown,14,0.11
+Corso Italia-Davenport,Junction-Wallace Emerson,14,0.11
+Humber Bay Shores,West Queen West,14,0.11
+Wellington Place,North St.James Town,14,0.11
+Weston-Pelham Park,Fort York-Liberty Village,14,0.11
+Rosedale-Moore Park,Bay-Cloverhill,14,0.11
+Playter Estates-Danforth,Fort York-Liberty Village,14,0.11
+The Beaches,Fort York-Liberty Village,14,0.11
+Yonge-Bay Corridor,Yonge-Eglinton,14,0.11
+Palmerston-Little Italy,Rosedale-Moore Park,14,0.11
+Church-Wellesley,St Lawrence-East Bayfront-The Islands,14,0.11
+Runnymede-Bloor West Village,Runnymede-Bloor West Village,14,0.11
+Rosedale-Moore Park,Annex,14,0.11
+Broadview North,Fort York-Liberty Village,14,0.11
+Danforth East York,Playter Estates-Danforth,14,0.11
+Rosedale-Moore Park,South Eglinton-Davisville,14,0.11
+Humber Bay Shores,Rosedale-Moore Park,14,0.11
+South Riverdale,Wychwood,14,0.11
+Dufferin Grove,Corso Italia-Davenport,14,0.11
+St Lawrence-East Bayfront-The Islands,Regent Park,14,0.11
+Lambton Baby Point,Annex,13,0.1
+Fort York-Liberty Village,Little Portugal,13,0.1
+University,South Riverdale,13,0.1
+South Riverdale,The Beaches,13,0.1
+Bay-Cloverhill,Wellington Place,13,0.1
+Yonge-Bay Corridor,Playter Estates-Danforth,13,0.1
+North St.James Town,Moss Park,13,0.1
+Roncesvalles,Harbourfront-CityPlace,13,0.1
+Greenwood-Coxwell,Fort York-Liberty Village,13,0.1
+Little Portugal,Downtown Yonge East,13,0.1
+Cabbagetown-South St.James Town,Trinity-Bellwoods,13,0.1
+Junction-Wallace Emerson,Annex,13,0.1
+Dovercourt Village,Palmerston-Little Italy,13,0.1
+North Toronto,Rosedale-Moore Park,13,0.1
+North St.James Town,Wychwood,13,0.1
+Kensington-Chinatown,Junction-Wallace Emerson,13,0.1
+Palmerston-Little Italy,Runnymede-Bloor West Village,13,0.1
+Dovercourt Village,Downtown Yonge East,13,0.1
+Kensington-Chinatown,Moss Park,13,0.1
+Fort York-Liberty Village,Corso Italia-Davenport,13,0.1
+Corso Italia-Davenport,North St.James Town,13,0.1
+Rosedale-Moore Park,Trinity-Bellwoods,13,0.1
+Woodbine Corridor,Woodbine-Lumsden,13,0.1
+Rosedale-Moore Park,North St.James Town,13,0.1
+Wellington Place,Little Portugal,13,0.1
+Harbourfront-CityPlace,Dovercourt Village,13,0.1
+Corso Italia-Davenport,Fort York-Liberty Village,13,0.1
+Annex,Briar Hill-Belgravia,13,0.1
+Harbourfront-CityPlace,Runnymede-Bloor West Village,13,0.1
+Junction-Wallace Emerson,North St.James Town,13,0.1
+Dufferin Grove,West Queen West,13,0.1
+The Beaches,Yonge-St.Clair,13,0.1
+Junction-Wallace Emerson,South Riverdale,13,0.1
+Downtown Yonge East,Palmerston-Little Italy,12,0.09
+Dovercourt Village,Junction Area,12,0.09
+Fort York-Liberty Village,Junction Area,12,0.09
+Greenwood-Coxwell,Church-Wellesley,12,0.09
+Bay-Cloverhill,St Lawrence-East Bayfront-The Islands,12,0.09
+South Parkdale,South Riverdale,12,0.09
+Cabbagetown-South St.James Town,Palmerston-Little Italy,12,0.09
+Wychwood,West Queen West,12,0.09
+Humber Bay Shores,Trinity-Bellwoods,12,0.09
+Moss Park,Regent Park,12,0.09
+Palmerston-Little Italy,Junction Area,12,0.09
+Fort York-Liberty Village,Runnymede-Bloor West Village,12,0.09
+Bay-Cloverhill,South Eglinton-Davisville,12,0.09
+North St.James Town,Junction-Wallace Emerson,12,0.09
+High Park North,Church-Wellesley,12,0.09
+Wychwood,Junction-Wallace Emerson,12,0.09
+Wellington Place,Cabbagetown-South St.James Town,12,0.09
+Danforth,Greenwood-Coxwell,12,0.09
+Harbourfront-CityPlace,Playter Estates-Danforth,12,0.09
+Bay-Cloverhill,Harbourfront-CityPlace,12,0.09
+Wychwood,Junction Area,12,0.09
+St Lawrence-East Bayfront-The Islands,Danforth,12,0.09
+South Parkdale,Yonge-Bay Corridor,12,0.09
+Church-Wellesley,South Eglinton-Davisville,12,0.09
+Greenwood-Coxwell,Woodbine-Lumsden,12,0.09
+Fort York-Liberty Village,Mount Pleasant East,12,0.09
+Church-Wellesley,Casa Loma,12,0.09
+Dufferin Grove,Harbourfront-CityPlace,12,0.09
+South Eglinton-Davisville,Rosedale-Moore Park,12,0.09
+Runnymede-Bloor West Village,Trinity-Bellwoods,12,0.09
+Junction-Wallace Emerson,Downtown Yonge East,12,0.09
+Casa Loma,Rosedale-Moore Park,12,0.09
+Harbourfront-CityPlace,Corso Italia-Davenport,12,0.09
+North St.James Town,Palmerston-Little Italy,11,0.09
+North St.James Town,Wellington Place,11,0.09
+North St.James Town,Yonge-Bay Corridor,11,0.09
+North Riverdale,Bay-Cloverhill,11,0.09
+Fort York-Liberty Village,Playter Estates-Danforth,11,0.09
+Wychwood,Downtown Yonge East,11,0.09
+Humber Bay Shores,Runnymede-Bloor West Village,11,0.09
+Briar Hill-Belgravia,Annex,11,0.09
+Church-Wellesley,Palmerston-Little Italy,11,0.09
+Wellington Place,Junction-Wallace Emerson,11,0.09
+Wellington Place,Rosedale-Moore Park,11,0.09
+Annex,Cabbagetown-South St.James Town,11,0.09
+Dovercourt Village,South Riverdale,11,0.09
+Kensington-Chinatown,St Lawrence-East Bayfront-The Islands,11,0.09
+Annex,Dovercourt Village,11,0.09
+Humber Bay Shores,Harbourfront-CityPlace,11,0.09
+Dufferin Grove,Dovercourt Village,11,0.09
+Annex,Wellington Place,11,0.09
+South Eglinton-Davisville,Fort York-Liberty Village,11,0.09
+High Park North,Downtown Yonge East,11,0.09
+High Park North,High Park North,11,0.09
+High Park-Swansea,West Queen West,11,0.09
+Playter Estates-Danforth,Danforth,11,0.09
+Wellington Place,South Eglinton-Davisville,11,0.09
+Wellington Place,South Parkdale,11,0.09
+Wellington Place,South Riverdale,11,0.09
+Junction-Wallace Emerson,Kensington-Chinatown,11,0.09
+Casa Loma,Fort York-Liberty Village,11,0.09
+West Queen West,Wychwood,11,0.09
+Rosedale-Moore Park,West Queen West,10,0.08
+Bay-Cloverhill,North St.James Town,10,0.08
+Bay-Cloverhill,Palmerston-Little Italy,10,0.08
+Annex,Danforth,10,0.08
+Greenwood-Coxwell,Harbourfront-CityPlace,10,0.08
+Annex,Casa Loma,10,0.08
+Rosedale-Moore Park,University,10,0.08
+Downtown Yonge East,Rosedale-Moore Park,10,0.08
+High Park-Swansea,University,10,0.08
+Dovercourt Village,Briar Hill-Belgravia,10,0.08
+Wellington Place,Playter Estates-Danforth,10,0.08
+Playter Estates-Danforth,Rosedale-Moore Park,10,0.08
+Danforth,Downtown Yonge East,10,0.08
+University,Wychwood,10,0.08
+Regent Park,Moss Park,10,0.08
+Regent Park,Trinity-Bellwoods,10,0.08
+Dufferin Grove,Church-Wellesley,10,0.08
+Wychwood,Bay-Cloverhill,10,0.08
+Dovercourt Village,Casa Loma,10,0.08
+Roncesvalles,Downtown Yonge East,10,0.08
+Dovercourt Village,Rosedale-Moore Park,10,0.08
+University,Briar Hill-Belgravia,10,0.08
+Kensington-Chinatown,Rosedale-Moore Park,10,0.08
+Regent Park,Yonge-Bay Corridor,10,0.08
+Church-Wellesley,Wellington Place,10,0.08
+South Parkdale,Annex,10,0.08
+Church-Wellesley,Corso Italia-Davenport,10,0.08
+Weston-Pelham Park,Corso Italia-Davenport,10,0.08
+Moss Park,The Beaches,10,0.08
+Moss Park,South Eglinton-Davisville,10,0.08
+Rosedale-Moore Park,Downtown Yonge East,10,0.08
+South Parkdale,St Lawrence-East Bayfront-The Islands,10,0.08
+St Lawrence-East Bayfront-The Islands,Wychwood,10,0.08
+Woodbine Corridor,South Riverdale,10,0.08
+West Queen West,Dovercourt Village,10,0.08
+Junction Area,Wychwood,10,0.08
+High Park-Swansea,Junction-Wallace Emerson,9,0.07
+South Parkdale,Playter Estates-Danforth,9,0.07
+South Eglinton-Davisville,Trinity-Bellwoods,9,0.07
+South Parkdale,Humber Bay Shores,9,0.07
+High Park North,West Queen West,9,0.07
+High Park North,South Riverdale,9,0.07
+Harbourfront-CityPlace,Moss Park,9,0.07
+South Parkdale,Kensington-Chinatown,9,0.07
+Humber Bay Shores,Junction Area,9,0.07
+Dovercourt Village,Wychwood,9,0.07
+Casa Loma,Corso Italia-Davenport,9,0.07
+Yonge-Eglinton,Fort York-Liberty Village,9,0.07
+Dufferin Grove,Annex,9,0.07
+Yonge-Eglinton,Annex,9,0.07
+Downtown Yonge East,Regent Park,9,0.07
+Yonge-Bay Corridor,Wychwood,9,0.07
+Kensington-Chinatown,Playter Estates-Danforth,9,0.07
+Broadview North,Trinity-Bellwoods,9,0.07
+Downtown Yonge East,Cabbagetown-South St.James Town,9,0.07
+South Eglinton-Davisville,Bay-Cloverhill,9,0.07
+Woodbine Corridor,Harbourfront-CityPlace,9,0.07
+University,Corso Italia-Davenport,9,0.07
+University,Dovercourt Village,9,0.07
+Dovercourt Village,Harbourfront-CityPlace,9,0.07
+Regent Park,St Lawrence-East Bayfront-The Islands,9,0.07
+Wychwood,Runnymede-Bloor West Village,9,0.07
+Woodbine Corridor,The Beaches,9,0.07
+Church-Wellesley,Moss Park,9,0.07
+North Toronto,Church-Wellesley,9,0.07
+Moss Park,Danforth,9,0.07
+Regent Park,Bay-Cloverhill,9,0.07
+Wychwood,Fort York-Liberty Village,9,0.07
+Church-Wellesley,Wychwood,9,0.07
+Corso Italia-Davenport,South Eglinton-Davisville,9,0.07
+North Riverdale,Junction-Wallace Emerson,9,0.07
+Roncesvalles,Kensington-Chinatown,9,0.07
+Annex,North St.James Town,9,0.07
+North Riverdale,North Toronto,9,0.07
+Cabbagetown-South St.James Town,North St.James Town,9,0.07
+Little Portugal,South Riverdale,9,0.07
+North St.James Town,Briar Hill-Belgravia,9,0.07
+Runnymede-Bloor West Village,Junction-Wallace Emerson,9,0.07
+Fort York-Liberty Village,South Riverdale,9,0.07
+St Lawrence-East Bayfront-The Islands,The Beaches,9,0.07
+Fort York-Liberty Village,Dufferin Grove,9,0.07
+Annex,Junction Area,9,0.07
+Weston-Pelham Park,Junction-Wallace Emerson,9,0.07
+Palmerston-Little Italy,Dovercourt Village,9,0.07
+Corso Italia-Davenport,Rosedale-Moore Park,9,0.07
+Junction-Wallace Emerson,Church-Wellesley,9,0.07
+The Beaches,East End-Danforth,9,0.07
+The Beaches,Harbourfront-CityPlace,9,0.07
+The Beaches,The Beaches,9,0.07
+The Beaches,Woodbine-Lumsden,9,0.07
+Junction-Wallace Emerson,Rosedale-Moore Park,9,0.07
+East End-Danforth,South Riverdale,9,0.07
+West Queen West,South Parkdale,9,0.07
+Palmerston-Little Italy,Bay-Cloverhill,9,0.07
+Trinity-Bellwoods,Dovercourt Village,9,0.07
+West Queen West,Playter Estates-Danforth,9,0.07
+Broadview North,South Riverdale,8,0.06
+High Park-Swansea,Junction Area,8,0.06
+Palmerston-Little Italy,Casa Loma,8,0.06
+North Toronto,South Eglinton-Davisville,8,0.06
+St Lawrence-East Bayfront-The Islands,Broadview North,8,0.06
+Wychwood,Briar Hill-Belgravia,8,0.06
+Annex,Yonge-Bay Corridor,8,0.06
+North Riverdale,Woodbine-Lumsden,8,0.06
+Yonge-St.Clair,Trinity-Bellwoods,8,0.06
+Yonge-St.Clair,Fort York-Liberty Village,8,0.06
+North Riverdale,The Beaches,8,0.06
+Humber Bay Shores,Dufferin Grove,8,0.06
+Annex,Runnymede-Bloor West Village,8,0.06
+Annex,St Lawrence-East Bayfront-The Islands,8,0.06
+North Riverdale,Moss Park,8,0.06
+Briar Hill-Belgravia,Church-Wellesley,8,0.06
+Yonge-Bay Corridor,Regent Park,8,0.06
+Cabbagetown-South St.James Town,St Lawrence-East Bayfront-The Islands,8,0.06
+Yonge-Bay Corridor,Little Portugal,8,0.06
+High Park-Swansea,Trinity-Bellwoods,8,0.06
+North St.James Town,Woodbine-Lumsden,8,0.06
+High Park-Swansea,South Riverdale,8,0.06
+Wychwood,Playter Estates-Danforth,8,0.06
+Little Portugal,Wellington Place,8,0.06
+Casa Loma,West Queen West,8,0.06
+Cabbagetown-South St.James Town,West Queen West,8,0.06
+Harbourfront-CityPlace,South Parkdale,8,0.06
+Lambton Baby Point,Church-Wellesley,8,0.06
+Cabbagetown-South St.James Town,Yonge-Bay Corridor,8,0.06
+High Park North,Briar Hill-Belgravia,8,0.06
+University,Casa Loma,8,0.06
+Downtown Yonge East,Corso Italia-Davenport,8,0.06
+Trinity-Bellwoods,Wellington Place,8,0.06
+Trinity-Bellwoods,Runnymede-Bloor West Village,8,0.06
+Dufferin Grove,Runnymede-Bloor West Village,8,0.06
+Regent Park,Cabbagetown-South St.James Town,8,0.06
+Dufferin Grove,Wellington Place,8,0.06
+East End-Danforth,Playter Estates-Danforth,8,0.06
+Junction-Wallace Emerson,Briar Hill-Belgravia,8,0.06
+Rosedale-Moore Park,Fort York-Liberty Village,8,0.06
+Fort York-Liberty Village,Briar Hill-Belgravia,8,0.06
+Runnymede-Bloor West Village,University,8,0.06
+St Lawrence-East Bayfront-The Islands,Corso Italia-Davenport,8,0.06
+Regent Park,Harbourfront-CityPlace,8,0.06
+Regent Park,Rosedale-Moore Park,8,0.06
+Casa Loma,University,8,0.06
+West Queen West,Casa Loma,8,0.06
+High Park North,University,8,0.06
+Corso Italia-Davenport,Yonge-Eglinton,8,0.06
+Playter Estates-Danforth,Danforth East York,8,0.06
+South Riverdale,Regent Park,8,0.06
+Little Portugal,Palmerston-Little Italy,8,0.06
+High Park North,Rosedale-Moore Park,8,0.06
+Junction-Wallace Emerson,Runnymede-Bloor West Village,7,0.06
+Mimico-Queensway,Junction-Wallace Emerson,7,0.06
+Palmerston-Little Italy,Playter Estates-Danforth,7,0.06
+South Eglinton-Davisville,University,7,0.06
+Junction-Wallace Emerson,Bay-Cloverhill,7,0.06
+Runnymede-Bloor West Village,South Riverdale,7,0.06
+Little Portugal,Yonge-Bay Corridor,7,0.06
+Palmerston-Little Italy,Little Portugal,7,0.06
+North Riverdale,Palmerston-Little Italy,7,0.06
+Playter Estates-Danforth,Woodbine-Lumsden,7,0.06
+Roncesvalles,Playter Estates-Danforth,7,0.06
+North Riverdale,North St.James Town,7,0.06
+Humber Bay Shores,South Parkdale,7,0.06
+South Parkdale,Palmerston-Little Italy,7,0.06
+Kensington-Chinatown,Cabbagetown-South St.James Town,7,0.06
+Little Portugal,Briar Hill-Belgravia,7,0.06
+Moss Park,Corso Italia-Davenport,7,0.06
+North St.James Town,South Eglinton-Davisville,7,0.06
+Regent Park,West Queen West,7,0.06
+Humber Bay Shores,South Riverdale,7,0.06
+Playter Estates-Danforth,Broadview North,7,0.06
+Regent Park,Corso Italia-Davenport,7,0.06
+Kensington-Chinatown,Wychwood,7,0.06
+North Riverdale,Yonge-St.Clair,7,0.06
+Trinity-Bellwoods,Cabbagetown-South St.James Town,7,0.06
+Church-Wellesley,Cabbagetown-South St.James Town,7,0.06
+High Park North,Runnymede-Bloor West Village,7,0.06
+Wellington Place,Corso Italia-Davenport,7,0.06
+Bay-Cloverhill,Casa Loma,7,0.06
+Trinity-Bellwoods,Little Portugal,7,0.06
+High Park North,Playter Estates-Danforth,7,0.06
+High Park North,Harbourfront-CityPlace,7,0.06
+East End-Danforth,Danforth,7,0.06
+East End-Danforth,Fort York-Liberty Village,7,0.06
+Fort York-Liberty Village,Wychwood,7,0.06
+Church-Wellesley,Danforth,7,0.06
+Beechborough-Greenbrook,Annex,7,0.06
+Harbourfront-CityPlace,Junction-Wallace Emerson,7,0.06
+Yonge-Eglinton,Trinity-Bellwoods,7,0.06
+Blake-Jones,Danforth,7,0.06
+Blake-Jones,Playter Estates-Danforth,7,0.06
+Wychwood,Corso Italia-Davenport,7,0.06
+St Lawrence-East Bayfront-The Islands,Junction-Wallace Emerson,7,0.06
+St Lawrence-East Bayfront-The Islands,Woodbine-Lumsden,7,0.06
+Cabbagetown-South St.James Town,South Eglinton-Davisville,7,0.06
+Cabbagetown-South St.James Town,North Riverdale,7,0.06
+Broadview North,Danforth,7,0.06
+Broadview North,Downtown Yonge East,7,0.06
+St Lawrence-East Bayfront-The Islands,North Riverdale,7,0.06
+Woodbine Corridor,Danforth,7,0.06
+Yonge-Eglinton,South Riverdale,7,0.06
+Broadview North,Woodbine-Lumsden,7,0.06
+Annex,Woodbine-Lumsden,7,0.06
+High Park-Swansea,Runnymede-Bloor West Village,7,0.06
+South Riverdale,East End-Danforth,7,0.06
+Trinity-Bellwoods,Roncesvalles,7,0.06
+Trinity-Bellwoods,Playter Estates-Danforth,7,0.06
+Danforth,Harbourfront-CityPlace,7,0.06
+South Riverdale,Bridle Path-Sunnybrook-York Mills,7,0.06
+South Riverdale,Lawrence Park South,7,0.06
+Trinity-Bellwoods,St Lawrence-East Bayfront-The Islands,7,0.06
+Yonge-St.Clair,University,7,0.06
+South Riverdale,Blake-Jones,7,0.06
+High Park-Swansea,Church-Wellesley,7,0.06
+Dufferin Grove,Junction Area,7,0.06
+University,St Lawrence-East Bayfront-The Islands,7,0.06
+Yonge-Eglinton,University,7,0.06
+University,Moss Park,7,0.06
+Forest Hill South,University,6,0.05
+West Queen West,South Riverdale,6,0.05
+Cabbagetown-South St.James Town,Woodbine-Lumsden,6,0.05
+Danforth East York,Danforth,6,0.05
+Junction Area,University,6,0.05
+Caledonia-Fairbank,South Riverdale,6,0.05
+Caledonia-Fairbank,Church-Wellesley,6,0.05
+Junction Area,South Eglinton-Davisville,6,0.05
+Junction-Wallace Emerson,Casa Loma,6,0.05
+Palmerston-Little Italy,Moss Park,6,0.05
+Weston-Pelham Park,Annex,6,0.05
+Junction Area,Playter Estates-Danforth,6,0.05
+Cabbagetown-South St.James Town,Danforth,6,0.05
+Trinity-Bellwoods,Yonge-Bay Corridor,6,0.05
+Weston-Pelham Park,Junction Area,6,0.05
+Kensington-Chinatown,Yonge-St.Clair,6,0.05
+Rosedale-Moore Park,Playter Estates-Danforth,6,0.05
+Fort York-Liberty Village,Lawrence Park South,6,0.05
+Palmerston-Little Italy,Cabbagetown-South St.James Town,6,0.05
+West Queen West,Runnymede-Bloor West Village,6,0.05
+West Queen West,Junction Area,6,0.05
+Junction-Wallace Emerson,Corso Italia-Davenport,6,0.05
+Casa Loma,Harbourfront-CityPlace,6,0.05
+Danforth,Danforth,6,0.05
+Kensington-Chinatown,Corso Italia-Davenport,6,0.05
+Trinity-Bellwoods,Mount Pleasant East,6,0.05
+Trinity-Bellwoods,North Riverdale,6,0.05
+Danforth,Annex,6,0.05
+Roncesvalles,Rosedale-Moore Park,6,0.05
+Corso Italia-Davenport,University,6,0.05
+Wellington Place,Junction Area,6,0.05
+Junction-Wallace Emerson,Wychwood,6,0.05
+Dufferin Grove,South Riverdale,6,0.05
+Wellington Place,Yonge-Eglinton,6,0.05
+Dufferin Grove,Dufferin Grove,6,0.05
+West Queen West,Briar Hill-Belgravia,6,0.05
+Thorncliffe Park,Thorncliffe Park,6,0.05
+Junction-Wallace Emerson,Little Portugal,6,0.05
+West Queen West,Danforth,6,0.05
+Little Portugal,Dovercourt Village,6,0.05
+Danforth,South Riverdale,6,0.05
+Danforth,The Beaches,6,0.05
+Casa Loma,South Riverdale,6,0.05
+Junction-Wallace Emerson,Junction Area,6,0.05
+The Beaches,Mount Pleasant East,6,0.05
+West Queen West,Little Portugal,6,0.05
+Humber Bay Shores,High Park-Swansea,6,0.05
+Woodbine Corridor,Bay-Cloverhill,6,0.05
+Harbourfront-CityPlace,North Toronto,6,0.05
+North Riverdale,Kensington-Chinatown,6,0.05
+Yonge-Bay Corridor,Junction-Wallace Emerson,6,0.05
+South Riverdale,York University Heights,6,0.05
+Yonge-Bay Corridor,The Beaches,6,0.05
+Harbourfront-CityPlace,Little Portugal,6,0.05
+Bay-Cloverhill,Yonge-Bay Corridor,6,0.05
+Harbourfront-CityPlace,Mount Pleasant East,6,0.05
+Greenwood-Coxwell,Bay-Cloverhill,6,0.05
+South Parkdale,Dufferin Grove,6,0.05
+Bay-Cloverhill,South Riverdale,6,0.05
+Yonge-Eglinton,Bay-Cloverhill,6,0.05
+North Riverdale,Greenwood-Coxwell,6,0.05
+Yonge-Eglinton,West Queen West,6,0.05
+Woodbine-Lumsden,Woodbine Corridor,6,0.05
+South Parkdale,Runnymede-Bloor West Village,6,0.05
+Yonge-St.Clair,Bay-Cloverhill,6,0.05
+High Park-Swansea,Harbourfront-CityPlace,6,0.05
+North Riverdale,St Lawrence-East Bayfront-The Islands,6,0.05
+South Riverdale,Junction-Wallace Emerson,6,0.05
+South Riverdale,Corso Italia-Davenport,6,0.05
+Humber Bay Shores,Casa Loma,6,0.05
+Humber Bay Shores,North Riverdale,6,0.05
+North Riverdale,Yonge-Bay Corridor,6,0.05
+North Riverdale,Yonge-Eglinton,6,0.05
+South Parkdale,Wychwood,6,0.05
+South Eglinton-Davisville,Harbourfront-CityPlace,6,0.05
+Dovercourt Village,Dovercourt Village,6,0.05
+Runnymede-Bloor West Village,Junction Area,6,0.05
+Briar Hill-Belgravia,Wychwood,6,0.05
+Broadview North,Annex,6,0.05
+Moss Park,North Riverdale,6,0.05
+Briar Hill-Belgravia,Yonge-Eglinton,6,0.05
+Oakwood Village,Annex,6,0.05
+Greenwood-Coxwell,The Beaches,6,0.05
+Broadview North,North Riverdale,6,0.05
+Broadview North,South Eglinton-Davisville,6,0.05
+Runnymede-Bloor West Village,Kensington-Chinatown,6,0.05
+Greenwood-Coxwell,Downtown Yonge East,6,0.05
+Runnymede-Bloor West Village,Bay-Cloverhill,6,0.05
+St Lawrence-East Bayfront-The Islands,Little Portugal,6,0.05
+Woodbine-Lumsden,Church-Wellesley,6,0.05
+Rosedale-Moore Park,St Lawrence-East Bayfront-The Islands,6,0.05
+Danforth,Fort York-Liberty Village,5,0.04
+Lambton Baby Point,Junction-Wallace Emerson,5,0.04
+Regent Park,Briar Hill-Belgravia,5,0.04
+Lambton Baby Point,South Eglinton-Davisville,5,0.04
+North Riverdale,Regent Park,5,0.04
+Weston-Pelham Park,Church-Wellesley,5,0.04
+Oakwood Village,Playter Estates-Danforth,5,0.04
+West Queen West,Moss Park,5,0.04
+Regent Park,Danforth,5,0.04
+Danforth,North St.James Town,5,0.04
+Annex,Moss Park,5,0.04
+Yonge-St.Clair,Church-Wellesley,5,0.04
+Danforth,Woodbine-Lumsden,5,0.04
+Danforth East York,Harbourfront-CityPlace,5,0.04
+Annex,High Park North,5,0.04
+Woodbine Corridor,Fort York-Liberty Village,5,0.04
+University,South Eglinton-Davisville,5,0.04
+Weston-Pelham Park,University,5,0.04
+Danforth East York,South Eglinton-Davisville,5,0.04
+Dovercourt Village,Dufferin Grove,5,0.04
+Danforth East York,The Beaches,5,0.04
+Dovercourt Village,Bay-Cloverhill,5,0.04
+North St.James Town,Casa Loma,5,0.04
+Lambton Baby Point,Yonge-Eglinton,5,0.04
+Wellington Place,Casa Loma,5,0.04
+Church-Wellesley,Junction-Wallace Emerson,5,0.04
+Woodbine-Lumsden,South Eglinton-Davisville,5,0.04
+Moss Park,Woodbine-Lumsden,5,0.04
+Blake-Jones,South Riverdale,5,0.04
+Casa Loma,Playter Estates-Danforth,5,0.04
+Casa Loma,Runnymede-Bloor West Village,5,0.04
+Palmerston-Little Italy,South Eglinton-Davisville,5,0.04
+Wychwood,St Lawrence-East Bayfront-The Islands,5,0.04
+North St.James Town,The Beaches,5,0.04
+Woodbine-Lumsden,Playter Estates-Danforth,5,0.04
+Beechborough-Greenbrook,Palmerston-Little Italy,5,0.04
+Church-Wellesley,Briar Hill-Belgravia,5,0.04
+Yonge-Bay Corridor,South Parkdale,5,0.04
+Little Portugal,Playter Estates-Danforth,5,0.04
+Woodbine-Lumsden,East End-Danforth,5,0.04
+Bay-Cloverhill,Corso Italia-Davenport,5,0.04
+North Riverdale,Cabbagetown-South St.James Town,5,0.04
+Woodbine-Lumsden,Danforth East York,5,0.04
+Church-Wellesley,The Beaches,5,0.04
+Wellington Place,Runnymede-Bloor West Village,5,0.04
+Wellington Place,Regent Park,5,0.04
+Corso Italia-Davenport,Corso Italia-Davenport,5,0.04
+Corso Italia-Davenport,Downtown Yonge East,5,0.04
+Bay-Cloverhill,Moss Park,5,0.04
+Leaside-Bennington,Church-Wellesley,5,0.04
+Bay-Cloverhill,Junction-Wallace Emerson,5,0.04
+North Riverdale,Danforth East York,5,0.04
+Wellington Place,Dufferin Grove,5,0.04
+Briar Hill-Belgravia,Palmerston-Little Italy,5,0.04
+Woodbine Corridor,Church-Wellesley,5,0.04
+St Lawrence-East Bayfront-The Islands,South Parkdale,5,0.04
+University,Junction Area,5,0.04
+Roncesvalles,Junction Area,5,0.04
+Humber Bay Shores,Corso Italia-Davenport,5,0.04
+Dufferin Grove,South Eglinton-Davisville,5,0.04
+South Riverdale,Dovercourt Village,5,0.04
+High Park-Swansea,South Eglinton-Davisville,5,0.04
+Roncesvalles,South Riverdale,5,0.04
+Roncesvalles,University,5,0.04
+High Park-Swansea,Downtown Yonge East,5,0.04
+Trinity-Bellwoods,High Park North,5,0.04
+Junction-Wallace Emerson,South Eglinton-Davisville,5,0.04
+South Parkdale,Rosedale-Moore Park,5,0.04
+South Parkdale,Roncesvalles,5,0.04
+Forest Hill North,South Eglinton-Davisville,5,0.04
+Forest Hill South,South Eglinton-Davisville,5,0.04
+South Riverdale,Runnymede-Bloor West Village,5,0.04
+Junction Area,West Queen West,5,0.04
+South Parkdale,Little Portugal,5,0.04
+Junction Area,Harbourfront-CityPlace,5,0.04
+Junction Area,Fort York-Liberty Village,5,0.04
+Junction Area,Church-Wellesley,5,0.04
+Greenwood-Coxwell,Cabbagetown-South St.James Town,5,0.04
+Humber Heights-Westmount,Harbourfront-CityPlace,5,0.04
+Runnymede-Bloor West Village,Briar Hill-Belgravia,5,0.04
+Harbourfront-CityPlace,North Riverdale,5,0.04
+Harbourfront-CityPlace,Casa Loma,5,0.04
+South Eglinton-Davisville,Yonge-Eglinton,5,0.04
+Harbourfront-CityPlace,Dufferin Grove,5,0.04
+Humewood-Cedarvale,Rosedale-Moore Park,5,0.04
+Dufferin Grove,Rosedale-Moore Park,5,0.04
+Harbourfront-CityPlace,Junction Area,5,0.04
+Trinity-Bellwoods,North Toronto,5,0.04
+Downtown Yonge East,Junction-Wallace Emerson,5,0.04
+Kensington-Chinatown,Little Portugal,5,0.04
+Humber Bay Shores,Downtown Yonge East,5,0.04
+Roncesvalles,Corso Italia-Davenport,5,0.04
+Kensington-Chinatown,Runnymede-Bloor West Village,4,0.03
+Palmerston-Little Italy,Beechborough-Greenbrook,4,0.03
+Regent Park,The Beaches,4,0.03
+Greenwood-Coxwell,Danforth,4,0.03
+Humber Heights-Westmount,Downtown Yonge East,4,0.03
+Junction Area,Annex,4,0.03
+Downtown Yonge East,Danforth,4,0.03
+Woodbine-Lumsden,Annex,4,0.03
+Moss Park,Dovercourt Village,4,0.03
+Woodbine-Lumsden,Bay-Cloverhill,4,0.03
+South Parkdale,High Park-Swansea,4,0.03
+Rosedale-Moore Park,Yonge-Bay Corridor,4,0.03
+Islington,University,4,0.03
+Moss Park,Briar Hill-Belgravia,4,0.03
+University,Runnymede-Bloor West Village,4,0.03
+Danforth East York,Rosedale-Moore Park,4,0.03
+North Toronto,University,4,0.03
+Fort York-Liberty Village,Roncesvalles,4,0.03
+Junction Area,High Park-Swansea,4,0.03
+Fort York-Liberty Village,Moss Park,4,0.03
+High Park North,Roncesvalles,4,0.03
+Weston-Pelham Park,South Eglinton-Davisville,4,0.03
+Bay-Cloverhill,Briar Hill-Belgravia,4,0.03
+Weston-Pelham Park,Runnymede-Bloor West Village,4,0.03
+Yonge-Eglinton,Harbourfront-CityPlace,4,0.03
+Cabbagetown-South St.James Town,Bay-Cloverhill,4,0.03
+Roncesvalles,Annex,4,0.03
+Banbury-Don Mills,West Queen West,4,0.03
+Palmerston-Little Italy,High Park-Swansea,4,0.03
+Fort York-Liberty Village,Lambton Baby Point,4,0.03
+Kensington-Chinatown,Yonge-Eglinton,4,0.03
+Harbourfront-CityPlace,Woodbine-Lumsden,4,0.03
+Rosedale-Moore Park,Kensington-Chinatown,4,0.03
+University,North Riverdale,4,0.03
+South Eglinton-Davisville,South Riverdale,4,0.03
+Yonge-Bay Corridor,Junction Area,4,0.03
+Beechborough-Greenbrook,Junction-Wallace Emerson,4,0.03
+Birchcliffe-Cliffside,Rosedale-Moore Park,4,0.03
+Humewood-Cedarvale,Trinity-Bellwoods,4,0.03
+Birchcliffe-Cliffside,South Riverdale,4,0.03
+St Lawrence-East Bayfront-The Islands,Briar Hill-Belgravia,4,0.03
+Blake-Jones,Fort York-Liberty Village,4,0.03
+South Eglinton-Davisville,Playter Estates-Danforth,4,0.03
+South Eglinton-Davisville,North Toronto,4,0.03
+Harbourfront-CityPlace,East End-Danforth,4,0.03
+Dovercourt Village,Runnymede-Bloor West Village,4,0.03
+North Toronto,Fort York-Liberty Village,4,0.03
+Dovercourt Village,South Eglinton-Davisville,4,0.03
+Dovercourt Village,Yonge-Bay Corridor,4,0.03
+Runnymede-Bloor West Village,North St.James Town,4,0.03
+Wychwood,Casa Loma,4,0.03
+Wychwood,Cabbagetown-South St.James Town,4,0.03
+St Lawrence-East Bayfront-The Islands,Casa Loma,4,0.03
+Runnymede-Bloor West Village,Wychwood,4,0.03
+Runnymede-Bloor West Village,West Queen West,4,0.03
+Islington,Cabbagetown-South St.James Town,4,0.03
+Woodbine-Lumsden,Palmerston-Little Italy,4,0.03
+Greenwood-Coxwell,University,4,0.03
+Woodbine-Lumsden,Greenwood-Coxwell,4,0.03
+Greenwood-Coxwell,North Riverdale,4,0.03
+Briar Hill-Belgravia,Yonge-St.Clair,4,0.03
+Runnymede-Bloor West Village,Rosedale-Moore Park,4,0.03
+University,Roncesvalles,4,0.03
+Harbourfront-CityPlace,The Beaches,4,0.03
+Kensington-Chinatown,Dovercourt Village,4,0.03
+Rosedale-Moore Park,Moss Park,4,0.03
+Yonge-Eglinton,Yonge-Eglinton,4,0.03
+University,Yonge-Eglinton,4,0.03
+Weston,Downtown Yonge East,4,0.03
+Junction-Wallace Emerson,Palmerston-Little Italy,4,0.03
+East End-Danforth,Woodbine-Lumsden,4,0.03
+Roncesvalles,Wychwood,4,0.03
+Trinity-Bellwoods,Briar Hill-Belgravia,4,0.03
+Downtown Yonge East,The Beaches,4,0.03
+Wellington Place,Yonge-St.Clair,4,0.03
+Roncesvalles,Wellington Place,4,0.03
+Yonge-St.Clair,Annex,4,0.03
+Downtown Yonge East,Woodbine-Lumsden,4,0.03
+Corso Italia-Davenport,Briar Hill-Belgravia,4,0.03
+Lambton Baby Point,Fort York-Liberty Village,4,0.03
+Trinity-Bellwoods,Junction Area,4,0.03
+Playter Estates-Danforth,Greenwood-Coxwell,4,0.03
+Casa Loma,St Lawrence-East Bayfront-The Islands,4,0.03
+South Riverdale,Humewood-Cedarvale,4,0.03
+Corso Italia-Davenport,Junction Area,4,0.03
+Roncesvalles,South Parkdale,4,0.03
+Dufferin Grove,Bay-Cloverhill,4,0.03
+Roncesvalles,South Eglinton-Davisville,4,0.03
+Roncesvalles,Runnymede-Bloor West Village,4,0.03
+Corso Italia-Davenport,West Queen West,4,0.03
+Playter Estates-Danforth,Trinity-Bellwoods,4,0.03
+Danforth,North Riverdale,4,0.03
+Dufferin Grove,Downtown Yonge East,4,0.03
+Trinity-Bellwoods,Moss Park,4,0.03
+Kensington-Chinatown,Casa Loma,4,0.03
+Dufferin Grove,Palmerston-Little Italy,4,0.03
+The Beaches,Taylor-Massey,4,0.03
+Palmerston-Little Italy,Roncesvalles,4,0.03
+Caledonia-Fairbank,Trinity-Bellwoods,4,0.03
+Kensington-Chinatown,North Toronto,4,0.03
+Caledonia-Fairbank,Runnymede-Bloor West Village,4,0.03
+Little Portugal,Runnymede-Bloor West Village,4,0.03
+Fort York-Liberty Village,Cabbagetown-South St.James Town,4,0.03
+Little Portugal,Rosedale-Moore Park,4,0.03
+High Park-Swansea,Annex,4,0.03
+North St.James Town,Danforth,4,0.03
+Yonge-Eglinton,Playter Estates-Danforth,4,0.03
+Rosedale-Moore Park,Danforth,4,0.03
+Humber Bay Shores,Mimico-Queensway,4,0.03
+Palmerston-Little Italy,South Parkdale,4,0.03
+West Queen West,Mount Pleasant East,4,0.03
+Fort York-Liberty Village,Humber Bay Shores,4,0.03
+Junction-Wallace Emerson,Dovercourt Village,4,0.03
+Yonge-Eglinton,Palmerston-Little Italy,4,0.03
+Casa Loma,Downtown Yonge East,4,0.03
+The Beaches,Downtown Yonge East,4,0.03
+Rosedale-Moore Park,Corso Italia-Davenport,4,0.03
+Casa Loma,Kensington-Chinatown,4,0.03
+Cabbagetown-South St.James Town,Moss Park,4,0.03
+Humber Bay Shores,Yonge-Bay Corridor,4,0.03
+Lambton Baby Point,Cabbagetown-South St.James Town,4,0.03
+Yonge-St.Clair,West Queen West,4,0.03
+South Riverdale,Little Portugal,4,0.03
+The Beaches,St Lawrence-East Bayfront-The Islands,4,0.03
+Junction Area,Yonge-Eglinton,4,0.03
+Yonge-St.Clair,Runnymede-Bloor West Village,3,0.02
+South Riverdale,Briar Hill-Belgravia,3,0.02
+North St.James Town,Junction Area,3,0.02
+Yonge-St.Clair,Palmerston-Little Italy,3,0.02
+South Eglinton-Davisville,West Queen West,3,0.02
+North St.James Town,North Riverdale,3,0.02
+Yonge-Bay Corridor,North Riverdale,3,0.02
+South Parkdale,High Park North,3,0.02
+South Riverdale,Lawrence Park North,3,0.02
+South Parkdale,Bay-Cloverhill,3,0.02
+South Riverdale,Willowdale West,3,0.02
+Yonge-Eglinton,Junction-Wallace Emerson,3,0.02
+Palmerston-Little Italy,Danforth,3,0.02
+North St.James Town,Runnymede-Bloor West Village,3,0.02
+Trinity-Bellwoods,High Park-Swansea,3,0.02
+Stonegate-Queensway,Briar Hill-Belgravia,3,0.02
+Taylor-Massey,Fort York-Liberty Village,3,0.02
+West Queen West,Lawrence Park South,3,0.02
+The Beaches,Regent Park,3,0.02
+Rosedale-Moore Park,Casa Loma,3,0.02
+Rosedale-Moore Park,Cabbagetown-South St.James Town,3,0.02
+The Beaches,Wellington Place,3,0.02
+Wellington Place,Woodbine-Lumsden,3,0.02
+Playter Estates-Danforth,Casa Loma,3,0.02
+Playter Estates-Danforth,Harbourfront-CityPlace,3,0.02
+Yonge-Bay Corridor,Forest Hill North,3,0.02
+Wellington Place,High Park North,3,0.02
+Trinity-Bellwoods,Lawrence Park South,3,0.02
+Playter Estates-Danforth,The Beaches,3,0.02
+Playter Estates-Danforth,West Queen West,3,0.02
+Wellington Place,Dovercourt Village,3,0.02
+Roncesvalles,Dovercourt Village,3,0.02
+Roncesvalles,Casa Loma,3,0.02
+Regent Park,North Riverdale,3,0.02
+Trinity-Bellwoods,South Riverdale,3,0.02
+Palmerston-Little Italy,North St.James Town,3,0.02
+West Queen West,Woodbine-Lumsden,3,0.02
+Rosedale-Moore Park,Junction-Wallace Emerson,3,0.02
+Palmerston-Little Italy,Lambton Baby Point,3,0.02
+Wychwood,Palmerston-Little Italy,3,0.02
+Wychwood,North St.James Town,3,0.02
+North Toronto,Corso Italia-Davenport,3,0.02
+North Toronto,Lawrence Park South,3,0.02
+Woodbine-Lumsden,North Riverdale,3,0.02
+Runnymede-Bloor West Village,Palmerston-Little Italy,3,0.02
+Woodbine-Lumsden,Danforth,3,0.02
+Runnymede-Bloor West Village,Fort York-Liberty Village,3,0.02
+Rosedale-Moore Park,Yonge-St.Clair,3,0.02
+Oakwood Village,Harbourfront-CityPlace,3,0.02
+Rosedale-Moore Park,Woodbine-Lumsden,3,0.02
+Old East York,The Beaches,3,0.02
+Woodbine Corridor,South Eglinton-Davisville,3,0.02
+Woodbine Corridor,North Riverdale,3,0.02
+Weston-Pelham Park,South Riverdale,3,0.02
+University,Danforth,3,0.02
+Rosedale-Moore Park,Palmerston-Little Italy,3,0.02
+Weston-Pelham Park,Harbourfront-CityPlace,3,0.02
+Palmerston-Little Italy,High Park North,3,0.02
+University,South Parkdale,3,0.02
+Yorkdale-Glen Park,West Queen West,3,0.02
+North Riverdale,Woodbine Corridor,3,0.02
+Danforth,Danforth East York,3,0.02
+Briar Hill-Belgravia,Downtown Yonge East,3,0.02
+Lambton Baby Point,Palmerston-Little Italy,3,0.02
+Danforth East York,North Riverdale,3,0.02
+Kingsway South,Runnymede-Bloor West Village,3,0.02
+Kensington-Chinatown,South Parkdale,3,0.02
+Kensington-Chinatown,Roncesvalles,3,0.02
+Briar Hill-Belgravia,University,3,0.02
+Danforth,University,3,0.02
+Broadview North,Broadview North,3,0.02
+Kensington-Chinatown,Dufferin Grove,3,0.02
+Kensington-Chinatown,Danforth,3,0.02
+Keelesdale-Eglinton West,Junction Area,3,0.02
+Junction-Wallace Emerson,Woodbine-Lumsden,3,0.02
+Broadview North,Harbourfront-CityPlace,3,0.02
+Junction-Wallace Emerson,Wellington Place,3,0.02
+Forest Hill South,Fort York-Liberty Village,3,0.02
+Junction-Wallace Emerson,Playter Estates-Danforth,3,0.02
+Forest Hill South,Trinity-Bellwoods,3,0.02
+Broadview North,Palmerston-Little Italy,3,0.02
+Danforth East York,West Queen West,3,0.02
+Blake-Jones,University,3,0.02
+Danforth East York,Woodbine-Lumsden,3,0.02
+Little Portugal,Roncesvalles,3,0.02
+Dovercourt Village,St Lawrence-East Bayfront-The Islands,3,0.02
+Beechborough-Greenbrook,Church-Wellesley,3,0.02
+Dovercourt Village,South Parkdale,3,0.02
+Beechborough-Greenbrook,South Eglinton-Davisville,3,0.02
+Dovercourt Village,Playter Estates-Danforth,3,0.02
+Beechborough-Greenbrook,University,3,0.02
+Little Portugal,Wychwood,3,0.02
+Little Portugal,St Lawrence-East Bayfront-The Islands,3,0.02
+Edenbridge-Humber Valley,Rosedale-Moore Park,3,0.02
+Leaside-Bennington,Playter Estates-Danforth,3,0.02
+Little Portugal,Moss Park,3,0.02
+Dovercourt Village,Little Portugal,3,0.02
+Little Portugal,Lambton Baby Point,3,0.02
+Little Portugal,Dufferin Grove,3,0.02
+Dovercourt Village,High Park North,3,0.02
+Birchcliffe-Cliffside,Playter Estates-Danforth,3,0.02
+Etobicoke City Centre,Church-Wellesley,3,0.02
+Blake-Jones,Bay-Cloverhill,3,0.02
+Junction-Wallace Emerson,Harbourfront-CityPlace,3,0.02
+Danforth,Broadview North,3,0.02
+Bay-Cloverhill,Woodbine-Lumsden,3,0.02
+Junction Area,Rosedale-Moore Park,3,0.02
+Humber Heights-Westmount,Church-Wellesley,3,0.02
+Casa Loma,Briar Hill-Belgravia,3,0.02
+Humber Bay Shores,Wychwood,3,0.02
+Casa Loma,Casa Loma,3,0.02
+Greenwood-Coxwell,Yonge-St.Clair,3,0.02
+Harbourfront-CityPlace,Broadview North,3,0.02
+Humber Bay Shores,Playter Estates-Danforth,3,0.02
+Humber Bay Shores,Newtonbrook East,3,0.02
+Corso Italia-Davenport,Kensington-Chinatown,3,0.02
+Humber Bay Shores,Dovercourt Village,3,0.02
+Harbourfront-CityPlace,Humber Bay Shores,3,0.02
+Harbourfront-CityPlace,Lawrence Park South,3,0.02
+High Park North,Corso Italia-Davenport,3,0.02
+High Park-Swansea,High Park-Swansea,3,0.02
+Corso Italia-Davenport,Church-Wellesley,3,0.02
+High Park North,High Park-Swansea,3,0.02
+Church-Wellesley,Regent Park,3,0.02
+High Park North,Kensington-Chinatown,3,0.02
+Church-Wellesley,Runnymede-Bloor West Village,3,0.02
+Humber Heights-Westmount,Junction Area,3,0.02
+Greenwood-Coxwell,Trinity-Bellwoods,3,0.02
+Humewood-Cedarvale,Cabbagetown-South St.James Town,3,0.02
+Corso Italia-Davenport,St Lawrence-East Bayfront-The Islands,3,0.02
+Fort York-Liberty Village,Forest Hill North,3,0.02
+Fort York-Liberty Village,High Park North,3,0.02
+Junction Area,Briar Hill-Belgravia,3,0.02
+Fort York-Liberty Village,Mimico-Queensway,3,0.02
+Islington,Trinity-Bellwoods,3,0.02
+Islington,Rosedale-Moore Park,3,0.02
+Corso Italia-Davenport,Weston-Pelham Park,3,0.02
+Islington,Humber Bay Shores,3,0.02
+Cabbagetown-South St.James Town,Corso Italia-Davenport,3,0.02
+Greenwood-Coxwell,Rosedale-Moore Park,3,0.02
+Islington,Annex,3,0.02
+Greenwood-Coxwell,Kensington-Chinatown,3,0.02
+Greenwood-Coxwell,North St.James Town,3,0.02
+Corso Italia-Davenport,Runnymede-Bloor West Village,3,0.02
+Cabbagetown-South St.James Town,Rosedale-Moore Park,3,0.02
+Cabbagetown-South St.James Town,Runnymede-Bloor West Village,3,0.02
+Cabbagetown-South St.James Town,Wellington Place,3,0.02
+Humewood-Cedarvale,Kensington-Chinatown,3,0.02
+Dovercourt Village,Wellington Place,3,0.02
+Briar Hill-Belgravia,Rosedale-Moore Park,3,0.02
+Annex,Regent Park,3,0.02
+Annex,Dufferin Grove,3,0.02
+Downtown Yonge East,Woodbine Corridor,3,0.02
+Mount Pleasant East,Trinity-Bellwoods,3,0.02
+Dufferin Grove,Playter Estates-Danforth,3,0.02
+Moss Park,Junction Area,3,0.02
+Mount Pleasant East,Danforth,3,0.02
+Mount Pleasant East,Annex,3,0.02
+North Riverdale,Broadview North,3,0.02
+Downtown Yonge East,Wychwood,3,0.02
+East End-Danforth,Downtown Yonge East,3,0.02
+North Riverdale,Briar Hill-Belgravia,3,0.02
+Dufferin Grove,Roncesvalles,3,0.02
+New Toronto,Mimico-Queensway,3,0.02
+North Riverdale,West Queen West,3,0.02
+North Riverdale,Wellington Place,3,0.02
+Newtonbrook East,Yonge-Eglinton,3,0.02
+South Eglinton-Davisville,North St.James Town,2,0.02
+Mount Pleasant East,University,2,0.02
+Weston-Pelham Park,Playter Estates-Danforth,2,0.02
+Weston-Pelham Park,Rosedale-Moore Park,2,0.02
+Runnymede-Bloor West Village,Playter Estates-Danforth,2,0.02
+Cabbagetown-South St.James Town,High Park-Swansea,2,0.02
+North St.James Town,Beechborough-Greenbrook,2,0.02
+Cabbagetown-South St.James Town,The Beaches,2,0.02
+Greenwood-Coxwell,Briar Hill-Belgravia,2,0.02
+Greenwood-Coxwell,Annex,2,0.02
+Fort York-Liberty Village,Woodbine-Lumsden,2,0.02
+Mount Pleasant East,South Riverdale,2,0.02
+Humewood-Cedarvale,West Queen West,2,0.02
+Yonge-St.Clair,Playter Estates-Danforth,2,0.02
+Greenwood-Coxwell,Greenwood-Coxwell,2,0.02
+Annex,Humewood-Cedarvale,2,0.02
+South Eglinton-Davisville,Downtown Yonge East,2,0.02
+South Eglinton-Davisville,Junction Area,2,0.02
+Islington,Dovercourt Village,2,0.02
+Islington,Corso Italia-Davenport,2,0.02
+Cabbagetown-South St.James Town,Briar Hill-Belgravia,2,0.02
+Corso Italia-Davenport,Wychwood,2,0.02
+Mount Pleasant East,West Queen West,2,0.02
+Weston-Pelham Park,Dufferin Grove,2,0.02
+South Eglinton-Davisville,Briar Hill-Belgravia,2,0.02
+South Eglinton-Davisville,Casa Loma,2,0.02
+New Toronto,Fort York-Liberty Village,2,0.02
+St Lawrence-East Bayfront-The Islands,Leaside-Bennington,2,0.02
+South Eglinton-Davisville,Danforth,2,0.02
+Islington,Bay-Cloverhill,2,0.02
+Runnymede-Bloor West Village,Downtown Yonge East,2,0.02
+Runnymede-Bloor West Village,High Park North,2,0.02
+Junction-Wallace Emerson,Dufferin Grove,2,0.02
+Junction Area,Palmerston-Little Italy,2,0.02
+St Lawrence-East Bayfront-The Islands,Weston-Pelham Park,2,0.02
+North St.James Town,Yonge-Eglinton,2,0.02
+Junction Area,Runnymede-Bloor West Village,2,0.02
+Yonge-St.Clair,Corso Italia-Davenport,2,0.02
+Junction-Wallace Emerson,Beechborough-Greenbrook,2,0.02
+Bay-Cloverhill,Junction Area,2,0.02
+Woodbine Corridor,Rosedale-Moore Park,2,0.02
+Runnymede-Bloor West Village,Harbourfront-CityPlace,2,0.02
+Annex,Little Portugal,2,0.02
+Junction-Wallace Emerson,High Park North,2,0.02
+Rosedale-Moore Park,Briar Hill-Belgravia,2,0.02
+East End-Danforth,Harbourfront-CityPlace,2,0.02
+Junction-Wallace Emerson,Lambton Baby Point,2,0.02
+Moss Park,Yonge-Eglinton,2,0.02
+Roncesvalles,Yonge-Bay Corridor,2,0.02
+Fort York-Liberty Village,Beechborough-Greenbrook,2,0.02
+Rosedale-Moore Park,North Toronto,2,0.02
+Woodbine Corridor,Greenwood-Coxwell,2,0.02
+Junction Area,Lambton Baby Point,2,0.02
+St Lawrence-East Bayfront-The Islands,Runnymede-Bloor West Village,2,0.02
+New Toronto,Trinity-Bellwoods,2,0.02
+Runnymede-Bloor West Village,Church-Wellesley,2,0.02
+Yonge-St.Clair,Harbourfront-CityPlace,2,0.02
+Islington,Runnymede-Bloor West Village,2,0.02
+Danforth,Bay-Cloverhill,2,0.02
+Downtown Yonge East,North Toronto,2,0.02
+Islington,Yonge-Eglinton,2,0.02
+Woodbine Corridor,Birchcliffe-Cliffside,2,0.02
+Fort York-Liberty Village,High Park-Swansea,2,0.02
+Junction Area,Cabbagetown-South St.James Town,2,0.02
+Rosedale-Moore Park,The Beaches,2,0.02
+Junction Area,Downtown Yonge East,2,0.02
+Junction Area,High Park North,2,0.02
+Rosedale-Moore Park,Regent Park,2,0.02
+South Eglinton-Davisville,Regent Park,2,0.02
+Wellington Place,Broadview North,2,0.02
+Humewood-Cedarvale,St Lawrence-East Bayfront-The Islands,2,0.02
+South Riverdale,Forest Hill North,2,0.02
+Casa Loma,Yonge-Bay Corridor,2,0.02
+South Riverdale,Don Valley Village,2,0.02
+High Park-Swansea,St Lawrence-East Bayfront-The Islands,2,0.02
+Casa Loma,Woodbine-Lumsden,2,0.02
+Wellington Place,North Riverdale,2,0.02
+South Riverdale,Casa Loma,2,0.02
+Yorkdale-Glen Park,Downtown Yonge East,2,0.02
+Humber Bay Shores,Danforth,2,0.02
+York University Heights,Playter Estates-Danforth,2,0.02
+West Queen West,High Park North,2,0.02
+South Riverdale,Birchcliffe-Cliffside,2,0.02
+West Queen West,High Park-Swansea,2,0.02
+Casa Loma,Palmerston-Little Italy,2,0.02
+South Riverdale,Bathurst Manor,2,0.02
+St Lawrence-East Bayfront-The Islands,Bridle Path-Sunnybrook-York Mills,2,0.02
+High Park-Swansea,Rosedale-Moore Park,2,0.02
+Harbourfront-CityPlace,Roncesvalles,2,0.02
+Corso Italia-Davenport,Palmerston-Little Italy,2,0.02
+High Park-Swansea,Little Portugal,2,0.02
+High Park North,South Eglinton-Davisville,2,0.02
+High Park North,Woodbine-Lumsden,2,0.02
+Church-Wellesley,Yonge-St.Clair,2,0.02
+Church-Wellesley,Woodbine-Lumsden,2,0.02
+High Park-Swansea,Bay-Cloverhill,2,0.02
+Yorkdale-Glen Park,St Lawrence-East Bayfront-The Islands,2,0.02
+High Park-Swansea,Corso Italia-Davenport,2,0.02
+Dufferin Grove,Little Portugal,2,0.02
+South Riverdale,Leaside-Bennington,2,0.02
+Wellington Place,Roncesvalles,2,0.02
+Dufferin Grove,Moss Park,2,0.02
+Yorkdale-Glen Park,Playter Estates-Danforth,2,0.02
+High Park-Swansea,Kensington-Chinatown,2,0.02
+South Riverdale,Junction Area,2,0.02
+Downtown Yonge East,Yonge-St.Clair,2,0.02
+West Queen West,Lambton Baby Point,2,0.02
+Casa Loma,Moss Park,2,0.02
+Humber Bay Shores,Lambton Baby Point,2,0.02
+Casa Loma,Islington,2,0.02
+St Lawrence-East Bayfront-The Islands,Danforth East York,2,0.02
+Humber Heights-Westmount,South Riverdale,2,0.02
+Caledonia-Fairbank,West Queen West,2,0.02
+St Lawrence-East Bayfront-The Islands,Dovercourt Village,2,0.02
+South Parkdale,Dovercourt Village,2,0.02
+South Parkdale,Danforth,2,0.02
+Humewood-Cedarvale,Fort York-Liberty Village,2,0.02
+South Parkdale,Casa Loma,2,0.02
+St Lawrence-East Bayfront-The Islands,Greenwood-Coxwell,2,0.02
+Yonge-St.Clair,Rosedale-Moore Park,2,0.02
+South Eglinton-Davisville,Yonge-St.Clair,2,0.02
+Stonegate-Queensway,Fort York-Liberty Village,2,0.02
+South Eglinton-Davisville,Woodbine-Lumsden,2,0.02
+Humewood-Cedarvale,Runnymede-Bloor West Village,2,0.02
+Humewood-Cedarvale,South Eglinton-Davisville,2,0.02
+North St.James Town,Little Portugal,2,0.02
+Dufferin Grove,Yonge-Bay Corridor,2,0.02
+South Parkdale,Lambton Baby Point,2,0.02
+West Queen West,North Riverdale,2,0.02
+Humber Bay Shores,Long Branch,2,0.02
+Harbourfront-CityPlace,Danforth,2,0.02
+North Riverdale,East End-Danforth,2,0.02
+Humber Bay Shores,St Lawrence-East Bayfront-The Islands,2,0.02
+Harbourfront-CityPlace,Briar Hill-Belgravia,2,0.02
+Annex,Broadview North,2,0.02
+Downtown Yonge East,South Parkdale,2,0.02
+West Queen West,Regent Park,2,0.02
+Humber Bay Shores,Woodbine-Lumsden,2,0.02
+Trinity-Bellwoods,South Parkdale,2,0.02
+West Queen West,North Toronto,2,0.02
+South Parkdale,North St.James Town,2,0.02
+South Parkdale,Moss Park,2,0.02
+Greenwood-Coxwell,Yonge-Bay Corridor,2,0.02
+Humewood-Cedarvale,Palmerston-Little Italy,2,0.02
+High Park North,The Beaches,2,0.02
+Junction-Wallace Emerson,South Parkdale,2,0.02
+Blake-Jones,Rosedale-Moore Park,2,0.02
+Playter Estates-Danforth,Woodbine Corridor,2,0.02
+Blake-Jones,West Queen West,2,0.02
+Avondale,Annex,2,0.02
+The Beaches,Palmerston-Little Italy,2,0.02
+Wychwood,South Riverdale,2,0.02
+Stonegate-Queensway,Harbourfront-CityPlace,2,0.02
+Wychwood,The Beaches,2,0.02
+Palmerston-Little Italy,Leaside-Bennington,2,0.02
+Blake-Jones,Palmerston-Little Italy,2,0.02
+Playter Estates-Danforth,St Lawrence-East Bayfront-The Islands,2,0.02
+Yonge-Eglinton,Runnymede-Bloor West Village,2,0.02
+Trinity-Bellwoods,Beechborough-Greenbrook,2,0.02
+Yonge-Eglinton,Forest Hill North,2,0.02
+Etobicoke City Centre,South Riverdale,2,0.02
+Long Branch,Annex,2,0.02
+Flemingdon Park,Church-Wellesley,2,0.02
+Annex,Yonge-St.Clair,2,0.02
+Flemingdon Park,Thorncliffe Park,2,0.02
+Oakwood Village,West Queen West,2,0.02
+Lambton Baby Point,Trinity-Bellwoods,2,0.02
+Thorncliffe Park,Church-Wellesley,2,0.02
+Dovercourt Village,Roncesvalles,2,0.02
+O'Connor-Parkview,Trinity-Bellwoods,2,0.02
+Briar Hill-Belgravia,Forest Hill North,2,0.02
+The Beaches,Leaside-Bennington,2,0.02
+O'Connor-Parkview,The Beaches,2,0.02
+East End-Danforth,The Beaches,2,0.02
+Danforth East York,South Riverdale,2,0.02
+Lambton Baby Point,High Park-Swansea,2,0.02
+Lambton Baby Point,High Park North,2,0.02
+East End-Danforth,South Eglinton-Davisville,2,0.02
+Wychwood,Woodbine-Lumsden,2,0.02
+Wychwood,Wychwood,2,0.02
+Wychwood,Danforth,2,0.02
+Little Portugal,Casa Loma,2,0.02
+Leaside-Bennington,Woodbine-Lumsden,2,0.02
+Birchcliffe-Cliffside,Fort York-Liberty Village,2,0.02
+Playter Estates-Danforth,Blake-Jones,2,0.02
+The Beaches,Trinity-Bellwoods,2,0.02
+Little Portugal,Beechborough-Greenbrook,2,0.02
+Little Portugal,Oakwood Village,2,0.02
+Palmerston-Little Italy,Woodbine-Lumsden,2,0.02
+Playter Estates-Danforth,Palmerston-Little Italy,2,0.02
+Palmerston-Little Italy,Weston-Pelham Park,2,0.02
+Yonge-Eglinton,Moss Park,2,0.02
+Dovercourt Village,Lambton Baby Point,2,0.02
+The Beaches,West Queen West,2,0.02
+Bendale-Glen Andrew,Playter Estates-Danforth,2,0.02
+Oakwood Village,Junction-Wallace Emerson,2,0.02
+Beechborough-Greenbrook,Yonge-St.Clair,2,0.02
+Yonge-Bay Corridor,Danforth,2,0.02
+University,Dufferin Grove,2,0.02
+Avondale,South Riverdale,2,0.02
+Blake-Jones,Annex,2,0.02
+Oakridge,Playter Estates-Danforth,2,0.02
+Blake-Jones,Church-Wellesley,2,0.02
+Blake-Jones,Downtown Yonge East,2,0.02
+Little Portugal,South Parkdale,2,0.02
+University,Little Portugal,2,0.02
+Dovercourt Village,North St.James Town,2,0.02
+Playter Estates-Danforth,Kensington-Chinatown,2,0.02
+Playter Estates-Danforth,Moss Park,2,0.02
+Playter Estates-Danforth,Mount Pleasant East,2,0.02
+Wychwood,Yonge-Bay Corridor,2,0.02
+Leaside-Bennington,Fort York-Liberty Village,2,0.02
+Oakwood Village,South Eglinton-Davisville,2,0.02
+East End-Danforth,Trinity-Bellwoods,2,0.02
+Oakwood Village,Downtown Yonge East,2,0.02
+Forest Hill North,Briar Hill-Belgravia,2,0.02
+High Park North,South Parkdale,2,0.02
+University,Woodbine-Lumsden,2,0.02
+Briar Hill-Belgravia,Junction-Wallace Emerson,2,0.02
+Rockcliffe-Smythe,Wellington Place,2,0.02
+Kensington-Chinatown,Regent Park,2,0.02
+Kensington-Chinatown,Mount Pleasant East,2,0.02
+North Toronto,West Queen West,2,0.02
+Kensington-Chinatown,Junction Area,2,0.02
+Taylor-Massey,Playter Estates-Danforth,2,0.02
+Forest Hill South,Church-Wellesley,2,0.02
+Roncesvalles,Dufferin Grove,2,0.02
+Taylor-Massey,Danforth,2,0.02
+Danforth,West Queen West,2,0.02
+Moss Park,Little Portugal,2,0.02
+Moss Park,Roncesvalles,2,0.02
+Yonge-Bay Corridor,Woodbine-Lumsden,2,0.02
+Kensington-Chinatown,Briar Hill-Belgravia,2,0.02
+Bay-Cloverhill,Runnymede-Bloor West Village,2,0.02
+Danforth,South Eglinton-Davisville,2,0.02
+Roncesvalles,Lambton Baby Point,2,0.02
+Keelesdale-Eglinton West,Trinity-Bellwoods,2,0.02
+Thorncliffe Park,South Riverdale,2,0.02
+Keelesdale-Eglinton West,South Eglinton-Davisville,2,0.02
+North Toronto,Playter Estates-Danforth,2,0.02
+Bay-Cloverhill,North Riverdale,2,0.02
+Danforth,Moss Park,2,0.02
+Yonge-Eglinton,Yonge-Bay Corridor,2,0.02
+University,Cabbagetown-South St.James Town,2,0.02
+North Toronto,Moss Park,2,0.02
+Moss Park,Wychwood,2,0.02
+Mimico-Queensway,South Riverdale,2,0.02
+Briar Hill-Belgravia,Trinity-Bellwoods,2,0.02
+Taylor-Massey,Taylor-Massey,2,0.02
+Forest Hill South,Bay-Cloverhill,2,0.02
+Lambton Baby Point,Bay-Cloverhill,2,0.02
+Yonge-Eglinton,St Lawrence-East Bayfront-The Islands,2,0.02
+Wychwood,Beechborough-Greenbrook,2,0.02
+Old East York,South Riverdale,2,0.02
+Annex,Yonge-Eglinton,2,0.02
+Long Branch,Yonge-Eglinton,2,0.02
+Kingsway South,Junction-Wallace Emerson,2,0.02
+Regent Park,Runnymede-Bloor West Village,2,0.02
+Regent Park,South Eglinton-Davisville,2,0.02
+Thorncliffe Park,Rosedale-Moore Park,2,0.02
+Palmerston-Little Italy,Dufferin Grove,2,0.02
+Thorncliffe Park,South Eglinton-Davisville,2,0.02
+Mimico-Queensway,Corso Italia-Davenport,2,0.02
+Annex,Avondale,2,0.02
+Kingsway South,Harbourfront-CityPlace,2,0.02
+Regent Park,Wellington Place,2,0.02
+O'Connor-Parkview,Danforth,2,0.02
+Rockcliffe-Smythe,Junction-Wallace Emerson,2,0.02
+Mimico-Queensway,Rosedale-Moore Park,2,0.02
+Rockcliffe-Smythe,Bay-Cloverhill,2,0.02
+Danforth,Yonge-Bay Corridor,2,0.02
+Bay-Cloverhill,Wychwood,2,0.02
+Danforth,Yonge-Eglinton,2,0.02
+Mimico-Queensway,Mimico-Queensway,2,0.02
+Thorncliffe Park,University,2,0.02
+Briar Hill-Belgravia,North Toronto,2,0.02
+Corso Italia-Davenport,Casa Loma,1,0.01
+Downtown Yonge East,Casa Loma,1,0.01
+Cliffcrest,The Beaches,1,0.01
+Wellington Place,Mount Pleasant East,1,0.01
+Corso Italia-Davenport,Harbourfront-CityPlace,1,0.01
+Corso Italia-Davenport,Bay-Cloverhill,1,0.01
+Corso Italia-Davenport,Dovercourt Village,1,0.01
+Downtown Yonge East,Broadview North,1,0.01
+Cliffcrest,Church-Wellesley,1,0.01
+Downtown Yonge East,Beechborough-Greenbrook,1,0.01
+Corso Italia-Davenport,Dufferin Grove,1,0.01
+Wellington Place,Lambton Baby Point,1,0.01
+University,Greenwood-Coxwell,1,0.01
+Wellington Place,High Park-Swansea,1,0.01
+Wellington Place,Greenwood-Coxwell,1,0.01
+Danforth East York,Downtown Yonge East,1,0.01
+Danforth East York,Church-Wellesley,1,0.01
+University,The Beaches,1,0.01
+Downtown Yonge East,Lambton Baby Point,1,0.01
+Danforth East York,Bridle Path-Sunnybrook-York Mills,1,0.01
+Corso Italia-Davenport,Yorkdale-Glen Park,1,0.01
+Danforth,Woodbine Corridor,1,0.01
+Downtown Yonge East,North Riverdale,1,0.01
+Danforth,Blake-Jones,1,0.01
+Danforth,Briar Hill-Belgravia,1,0.01
+Trinity-Bellwoods,Woodbine-Lumsden,1,0.01
+Trinity-Bellwoods,Weston-Pelham Park,1,0.01
+Downtown Yonge East,Little Portugal,1,0.01
+University,Yonge-St.Clair,1,0.01
+Victoria Village,Taylor-Massey,1,0.01
+Downtown Yonge East,Lawrence Park South,1,0.01
+Wellington Place,Briar Hill-Belgravia,1,0.01
+Danforth,East End-Danforth,1,0.01
+Corso Italia-Davenport,The Beaches,1,0.01
+Danforth East York,North St.James Town,1,0.01
+Dovercourt Village,Islington,1,0.01
+Danforth East York,Palmerston-Little Italy,1,0.01
+Downtown Yonge East,Danforth East York,1,0.01
+Downtown Yonge East,East End-Danforth,1,0.01
+Dovercourt Village,Forest Hill South,1,0.01
+Wellington Place,Mimico-Queensway,1,0.01
+Downtown Yonge East,Greenwood-Coxwell,1,0.01
+Dovercourt Village,Caledonia-Fairbank,1,0.01
+Corso Italia-Davenport,Lambton Baby Point,1,0.01
+Wellington Place,Leaside-Bennington,1,0.01
+Wellington Place,Lawrence Park South,1,0.01
+Wellington Place,Lansing-Westgate,1,0.01
+Dorset Park,Playter Estates-Danforth,1,0.01
+University,North Toronto,1,0.01
+Danforth East York,Wellington Place,1,0.01
+University,Regent Park,1,0.01
+Corso Italia-Davenport,South Riverdale,1,0.01
+Danforth East York,St Lawrence-East Bayfront-The Islands,1,0.01
+Wellington Place,Islington,1,0.01
+Downtown Yonge East,Runnymede-Bloor West Village,1,0.01
+Downtown Yonge East,Roncesvalles,1,0.01
+University,Broadview North,1,0.01
+Brookhaven-Amesbury,South Riverdale,1,0.01
+Clairlea-Birchmount,Clairlea-Birchmount,1,0.01
+Birchcliffe-Cliffside,Danforth East York,1,0.01
+Blake-Jones,Harbourfront-CityPlace,1,0.01
+Blake-Jones,East End-Danforth,1,0.01
+Wychwood,Weston-Pelham Park,1,0.01
+Wychwood,Yonge-Eglinton,1,0.01
+Wychwood,Yonge-St.Clair,1,0.01
+Birchcliffe-Cliffside,West Queen West,1,0.01
+Yonge-Bay Corridor,Corso Italia-Davenport,1,0.01
+Birchcliffe-Cliffside,Oakridge,1,0.01
+Birchcliffe-Cliffside,Danforth,1,0.01
+Woodbine-Lumsden,Rosedale-Moore Park,1,0.01
+Birchcliffe-Cliffside,Broadview North,1,0.01
+Birchcliffe-Cliffside,Birchcliffe-Cliffside,1,0.01
+Bendale-Glen Andrew,Eglinton East,1,0.01
+Yonge-Bay Corridor,Mount Pleasant East,1,0.01
+Beechborough-Greenbrook,York University Heights,1,0.01
+Beechborough-Greenbrook,Yonge-Eglinton,1,0.01
+Beechborough-Greenbrook,Yonge-Bay Corridor,1,0.01
+Yonge-Bay Corridor,Roncesvalles,1,0.01
+Blake-Jones,The Beaches,1,0.01
+Blake-Jones,Woodbine-Lumsden,1,0.01
+Briar Hill-Belgravia,Bay-Cloverhill,1,0.01
+Wychwood,Oakwood Village,1,0.01
+Woodbine-Lumsden,South Riverdale,1,0.01
+Woodbine-Lumsden,The Beaches,1,0.01
+Woodbine-Lumsden,University,1,0.01
+Woodbine-Lumsden,Yonge-Eglinton,1,0.01
+Woodbine-Lumsden,Yonge-St.Clair,1,0.01
+Briar Hill-Belgravia,North St.James Town,1,0.01
+Briar Hill-Belgravia,Mount Pleasant East,1,0.01
+Briar Hill-Belgravia,Lawrence Park North,1,0.01
+Briar Hill-Belgravia,Lambton Baby Point,1,0.01
+Briar Hill-Belgravia,Kensington-Chinatown,1,0.01
+Briar Hill-Belgravia,Islington,1,0.01
+Wychwood,Dovercourt Village,1,0.01
+Briar Hill-Belgravia,Humewood-Cedarvale,1,0.01
+Briar Hill-Belgravia,High Park-Swansea,1,0.01
+Briar Hill-Belgravia,Downsview,1,0.01
+Briar Hill-Belgravia,Casa Loma,1,0.01
+Briar Hill-Belgravia,Briar Hill-Belgravia,1,0.01
+Yonge-Bay Corridor,Runnymede-Bloor West Village,1,0.01
+Beechborough-Greenbrook,Rosedale-Moore Park,1,0.01
+Beechborough-Greenbrook,Junction Area,1,0.01
+Yonge-Eglinton,Woodbine-Lumsden,1,0.01
+Annex,Mount Pleasant East,1,0.01
+Yonge-St.Clair,Danforth East York,1,0.01
+Yonge-St.Clair,Downtown Yonge East,1,0.01
+Yonge-St.Clair,Forest Hill North,1,0.01
+Annex,Lambton Baby Point,1,0.01
+Yonge-St.Clair,Islington,1,0.01
+Yonge-St.Clair,North Riverdale,1,0.01
+Annex,Danforth East York,1,0.01
+Yonge-St.Clair,St Lawrence-East Bayfront-The Islands,1,0.01
+Annex,Caledonia-Fairbank,1,0.01
+Annex,Beechborough-Greenbrook,1,0.01
+Yonge-St.Clair,Woodbine-Lumsden,1,0.01
+Yonge-St.Clair,Wychwood,1,0.01
+Yorkdale-Glen Park,Fort York-Liberty Village,1,0.01
+Yorkdale-Glen Park,Junction-Wallace Emerson,1,0.01
+Yorkdale-Glen Park,Rosedale-Moore Park,1,0.01
+Yorkdale-Glen Park,South Riverdale,1,0.01
+Annex,North Riverdale,1,0.01
+Annex,The Beaches,1,0.01
+Beechborough-Greenbrook,Bay-Cloverhill,1,0.01
+Annex,Weston-Pelham Park,1,0.01
+Bay-Cloverhill,Yonge-St.Clair,1,0.01
+Bay-Cloverhill,Yonge-Eglinton,1,0.01
+Bay-Cloverhill,The Beaches,1,0.01
+Bay-Cloverhill,Regent Park,1,0.01
+Bay-Cloverhill,Little Portugal,1,0.01
+Bay-Cloverhill,Humewood-Cedarvale,1,0.01
+Yonge-Eglinton,Briar Hill-Belgravia,1,0.01
+Yonge-Eglinton,Casa Loma,1,0.01
+Bay-Cloverhill,Greenwood-Coxwell,1,0.01
+Yonge-Eglinton,Corso Italia-Davenport,1,0.01
+Yonge-Eglinton,Danforth,1,0.01
+Bay-Cloverhill,Etobicoke City Centre,1,0.01
+Bay-Cloverhill,Blake-Jones,1,0.01
+Banbury-Don Mills,St Lawrence-East Bayfront-The Islands,1,0.01
+Yonge-Eglinton,North Toronto,1,0.01
+Avondale,Wychwood,1,0.01
+Avondale,Leaside-Bennington,1,0.01
+Briar Hill-Belgravia,Playter Estates-Danforth,1,0.01
+Briar Hill-Belgravia,St Lawrence-East Bayfront-The Islands,1,0.01
+Clairlea-Birchmount,Church-Wellesley,1,0.01
+Caledonia-Fairbank,Junction-Wallace Emerson,1,0.01
+Casa Loma,Danforth,1,0.01
+West Queen West,New Toronto,1,0.01
+Casa Loma,Cabbagetown-South St.James Town,1,0.01
+West Queen West,Roncesvalles,1,0.01
+Casa Loma,Bay-Cloverhill,1,0.01
+Caledonia-Fairbank,University,1,0.01
+Caledonia-Fairbank,South Eglinton-Davisville,1,0.01
+Caledonia-Fairbank,Rosedale-Moore Park,1,0.01
+West Queen West,The Beaches,1,0.01
+Woodbine-Lumsden,High Park-Swansea,1,0.01
+Caledonia-Fairbank,Junction Area,1,0.01
+Caledonia-Fairbank,Fort York-Liberty Village,1,0.01
+Cabbagetown-South St.James Town,Yonge-Eglinton,1,0.01
+Cabbagetown-South St.James Town,Woodbine Corridor,1,0.01
+West Queen West,Westminster-Branson,1,0.01
+Cabbagetown-South St.James Town,Junction-Wallace Emerson,1,0.01
+Cabbagetown-South St.James Town,Junction Area,1,0.01
+Weston,Fort York-Liberty Village,1,0.01
+Casa Loma,Danforth East York,1,0.01
+West Queen West,Mimico-Queensway,1,0.01
+Casa Loma,Mount Pleasant East,1,0.01
+Casa Loma,North St.James Town,1,0.01
+Wellington Place,The Beaches,1,0.01
+Church-Wellesley,Yonge-Eglinton,1,0.01
+Church-Wellesley,Weston-Pelham Park,1,0.01
+Church-Wellesley,South Parkdale,1,0.01
+Church-Wellesley,Roncesvalles,1,0.01
+Wellington Place,Yorkdale-Glen Park,1,0.01
+Church-Wellesley,Mount Pleasant East,1,0.01
+Church-Wellesley,Little Portugal,1,0.01
+Church-Wellesley,Greenwood-Coxwell,1,0.01
+West Queen West,Cabbagetown-South St.James Town,1,0.01
+Church-Wellesley,Dufferin Grove,1,0.01
+Church-Wellesley,Danforth East York,1,0.01
+Casa Loma,Yonge-St.Clair,1,0.01
+Casa Loma,Weston-Pelham Park,1,0.01
+West Queen West,Dufferin Grove,1,0.01
+Casa Loma,Wellington Place,1,0.01
+Casa Loma,South Parkdale,1,0.01
+Cabbagetown-South St.James Town,Greenwood-Coxwell,1,0.01
+Cabbagetown-South St.James Town,Dufferin Grove,1,0.01
+Weston-Pelham Park,Downtown Yonge East,1,0.01
+Broadview North,The Beaches,1,0.01
+Broadview North,Rosedale-Moore Park,1,0.01
+Woodbine Corridor,North St.James Town,1,0.01
+Broadview North,Regent Park,1,0.01
+Broadview North,O'Connor-Parkview,1,0.01
+Broadview North,North Toronto,1,0.01
+Woodbine Corridor,Trinity-Bellwoods,1,0.01
+Woodbine Corridor,University,1,0.01
+Woodbine Corridor,Woodbine Corridor,1,0.01
+Broadview North,Leaside-Bennington,1,0.01
+Broadview North,Greenwood-Coxwell,1,0.01
+Woodbine-Lumsden,Briar Hill-Belgravia,1,0.01
+Woodbine-Lumsden,Broadview North,1,0.01
+Woodbine-Lumsden,Cabbagetown-South St.James Town,1,0.01
+Bridle Path-Sunnybrook-York Mills,Yorkdale-Glen Park,1,0.01
+Bridle Path-Sunnybrook-York Mills,Church-Wellesley,1,0.01
+Briar Hill-Belgravia,Yorkdale-Glen Park,1,0.01
+Briar Hill-Belgravia,Yonge-Bay Corridor,1,0.01
+Woodbine Corridor,Junction-Wallace Emerson,1,0.01
+Broadview North,Wellington Place,1,0.01
+Weston-Pelham Park,High Park North,1,0.01
+Woodbine Corridor,Downtown Yonge East,1,0.01
+Brookhaven-Amesbury,Yorkdale-Glen Park,1,0.01
+Brookhaven-Amesbury,Trinity-Bellwoods,1,0.01
+Weston-Pelham Park,Kensington-Chinatown,1,0.01
+Weston-Pelham Park,Little Portugal,1,0.01
+Brookhaven-Amesbury,The Beaches,1,0.01
+Dufferin Grove,Casa Loma,1,0.01
+Brookhaven-Amesbury,South Eglinton-Davisville,1,0.01
+Brookhaven-Amesbury,Fort York-Liberty Village,1,0.01
+Brookhaven-Amesbury,Corso Italia-Davenport,1,0.01
+Weston-Pelham Park,West Queen West,1,0.01
+Weston-Pelham Park,Weston-Pelham Park,1,0.01
+Wexford/Maryvale,Birchcliffe-Cliffside,1,0.01
+Willowdale West,Rosedale-Moore Park,1,0.01
+Brookhaven-Amesbury,Beechborough-Greenbrook,1,0.01
+Broadview North,Woodbine Corridor,1,0.01
+Broadview North,West Queen West,1,0.01
+Woodbine Corridor,Danforth East York,1,0.01
+Dufferin Grove,Briar Hill-Belgravia,1,0.01
+St Lawrence-East Bayfront-The Islands,Mount Pleasant East,1,0.01
+Dufferin Grove,High Park North,1,0.01
+Playter Estates-Danforth,Wychwood,1,0.01
+Lambton Baby Point,University,1,0.01
+Playter Estates-Danforth,Yonge-St.Clair,1,0.01
+Lambton Baby Point,South Riverdale,1,0.01
+Lambton Baby Point,Rosedale-Moore Park,1,0.01
+Lambton Baby Point,Playter Estates-Danforth,1,0.01
+Regent Park,Casa Loma,1,0.01
+Lambton Baby Point,Little Portugal,1,0.01
+Lambton Baby Point,Junction Area,1,0.01
+Lambton Baby Point,Dufferin Grove,1,0.01
+Regent Park,Junction Area,1,0.01
+Lambton Baby Point,Downtown Yonge East,1,0.01
+Lambton Baby Point,Corso Italia-Davenport,1,0.01
+Kingsway South,West Queen West,1,0.01
+Regent Park,Palmerston-Little Italy,1,0.01
+Kingsway South,South Parkdale,1,0.01
+Kingsway South,Islington,1,0.01
+Kingsway South,Beechborough-Greenbrook,1,0.01
+Kensington-Chinatown,Woodbine Corridor,1,0.01
+Kensington-Chinatown,Thorncliffe Park,1,0.01
+Playter Estates-Danforth,Yonge-Bay Corridor,1,0.01
+Lawrence Park North,South Eglinton-Davisville,1,0.01
+Islington,North Toronto,1,0.01
+Lawrence Park North,University,1,0.01
+Leaside-Bennington,South Riverdale,1,0.01
+Leaside-Bennington,South Eglinton-Davisville,1,0.01
+Leaside-Bennington,Rosedale-Moore Park,1,0.01
+Playter Estates-Danforth,Dufferin Grove,1,0.01
+Playter Estates-Danforth,Forest Hill South,1,0.01
+Leaside-Bennington,O'Connor-Parkview,1,0.01
+Leaside-Bennington,North St.James Town,1,0.01
+Leaside-Bennington,Moss Park,1,0.01
+Leaside-Bennington,Downtown Yonge East,1,0.01
+Playter Estates-Danforth,Roncesvalles,1,0.01
+Leaside-Bennington,Briar Hill-Belgravia,1,0.01
+Leaside-Bennington,Bay-Cloverhill,1,0.01
+Leaside-Bennington,Annex,1,0.01
+Playter Estates-Danforth,Taylor-Massey,1,0.01
+Lawrence Park South,University,1,0.01
+Playter Estates-Danforth,Thorncliffe Park,1,0.01
+Lawrence Park South,Rosedale-Moore Park,1,0.01
+Lawrence Park South,Casa Loma,1,0.01
+Playter Estates-Danforth,Wellington Place,1,0.01
+Regent Park,Woodbine-Lumsden,1,0.01
+Regent Park,Wychwood,1,0.01
+Regent Park,Yonge-Eglinton,1,0.01
+Rockcliffe-Smythe,Annex,1,0.01
+Rosedale-Moore Park,Blake-Jones,1,0.01
+Rosedale-Moore Park,Broadview North,1,0.01
+Junction-Wallace Emerson,Forest Hill North,1,0.01
+Junction-Wallace Emerson,Caledonia-Fairbank,1,0.01
+Junction Area,Yonge-Bay Corridor,1,0.01
+Rosedale-Moore Park,Humewood-Cedarvale,1,0.01
+Rosedale-Moore Park,Lambton Baby Point,1,0.01
+Junction Area,North Riverdale,1,0.01
+Junction Area,Little Portugal,1,0.01
+Junction Area,Dovercourt Village,1,0.01
+Junction Area,Casa Loma,1,0.01
+Junction Area,Broadview North,1,0.01
+Rosedale-Moore Park,Wellington Place,1,0.01
+Islington,York University Heights,1,0.01
+Rosedale-Moore Park,Wychwood,1,0.01
+Rosedale-Moore Park,Yonge-Eglinton,1,0.01
+Islington,South Eglinton-Davisville,1,0.01
+Runnymede-Bloor West Village,Dufferin Grove,1,0.01
+Islington,Palmerston-Little Italy,1,0.01
+Rosedale-Moore Park,Beechborough-Greenbrook,1,0.01
+Junction-Wallace Emerson,Roncesvalles,1,0.01
+Roncesvalles,Weston-Pelham Park,1,0.01
+Kensington-Chinatown,High Park North,1,0.01
+Rockcliffe-Smythe,Fort York-Liberty Village,1,0.01
+Rockcliffe-Smythe,Playter Estates-Danforth,1,0.01
+Rockcliffe-Smythe,Runnymede-Bloor West Village,1,0.01
+Rockcliffe-Smythe,South Eglinton-Davisville,1,0.01
+Rockcliffe-Smythe,South Riverdale,1,0.01
+Kensington-Chinatown,Lambton Baby Point,1,0.01
+Kensington-Chinatown,Islington,1,0.01
+Kensington-Chinatown,Humber Bay Shores,1,0.01
+Kensington-Chinatown,Greenwood-Coxwell,1,0.01
+Junction-Wallace Emerson,St Lawrence-East Bayfront-The Islands,1,0.01
+Roncesvalles,High Park North,1,0.01
+Roncesvalles,High Park-Swansea,1,0.01
+Roncesvalles,Kingsway South,1,0.01
+Roncesvalles,Roncesvalles,1,0.01
+Keelesdale-Eglinton West,South Riverdale,1,0.01
+Keelesdale-Eglinton West,Downtown Yonge East,1,0.01
+Roncesvalles,St Lawrence-East Bayfront-The Islands,1,0.01
+Junction-Wallace Emerson,Weston-Pelham Park,1,0.01
+Playter Estates-Danforth,Corso Italia-Davenport,1,0.01
+Leaside-Bennington,Thorncliffe Park,1,0.01
+Leaside-Bennington,West Queen West,1,0.01
+Oakridge,Taylor-Massey,1,0.01
+Mount Pleasant East,Kensington-Chinatown,1,0.01
+Mount Pleasant East,Junction Area,1,0.01
+Mount Dennis,Rosedale-Moore Park,1,0.01
+North St.James Town,Yonge-St.Clair,1,0.01
+North Toronto,Annex,1,0.01
+Mount Dennis,Fort York-Liberty Village,1,0.01
+Mount Dennis,Downtown Yonge East,1,0.01
+North Toronto,Downtown Yonge East,1,0.01
+North Toronto,Junction-Wallace Emerson,1,0.01
+North Toronto,North St.James Town,1,0.01
+North Toronto,Regent Park,1,0.01
+Moss Park,Runnymede-Bloor West Village,1,0.01
+O'Connor-Parkview,Fort York-Liberty Village,1,0.01
+O'Connor-Parkview,Playter Estates-Danforth,1,0.01
+O'Connor-Parkview,South Eglinton-Davisville,1,0.01
+Oakridge,Bay-Cloverhill,1,0.01
+Oakridge,Broadview North,1,0.01
+Oakridge,Danforth,1,0.01
+Oakridge,Oakridge,1,0.01
+Mount Pleasant East,Rosedale-Moore Park,1,0.01
+Mount Pleasant East,Yonge-Eglinton,1,0.01
+New Toronto,Downtown Yonge East,1,0.01
+North St.James Town,East End-Danforth,1,0.01
+North St.James Town,Blake-Jones,1,0.01
+North St.James Town,Broadview North,1,0.01
+North Riverdale,Thorncliffe Park,1,0.01
+North Riverdale,South Parkdale,1,0.01
+North Riverdale,Old East York,1,0.01
+North St.James Town,Danforth East York,1,0.01
+North St.James Town,Dovercourt Village,1,0.01
+North Riverdale,Mount Pleasant East,1,0.01
+North Riverdale,Lawrence Park South,1,0.01
+North St.James Town,Roncesvalles,1,0.01
+North St.James Town,High Park North,1,0.01
+North St.James Town,High Park-Swansea,1,0.01
+North Riverdale,Corso Italia-Davenport,1,0.01
+North Riverdale,Casa Loma,1,0.01
+North St.James Town,Lambton Baby Point,1,0.01
+North Riverdale,Beechborough-Greenbrook,1,0.01
+North St.James Town,North Toronto,1,0.01
+North St.James Town,Regent Park,1,0.01
+Oakridge,South Riverdale,1,0.01
+Oakridge,Trinity-Bellwoods,1,0.01
+Leaside-Bennington,Yonge-Eglinton,1,0.01
+Moss Park,Junction-Wallace Emerson,1,0.01
+Long Branch,North St.James Town,1,0.01
+Long Branch,Junction-Wallace Emerson,1,0.01
+Palmerston-Little Italy,Humewood-Cedarvale,1,0.01
+Long Branch,Junction Area,1,0.01
+Long Branch,Humber Bay Shores,1,0.01
+Palmerston-Little Italy,Kingsway South,1,0.01
+Little Portugal,Yonge-Eglinton,1,0.01
+Little Portugal,Weston-Pelham Park,1,0.01
+Little Portugal,South Eglinton-Davisville,1,0.01
+Palmerston-Little Italy,Regent Park,1,0.01
+Little Portugal,North St.James Town,1,0.01
+Little Portugal,Mimico-Queensway,1,0.01
+Palmerston-Little Italy,The Beaches,1,0.01
+Little Portugal,Islington,1,0.01
+Little Portugal,Humber Bay Shores,1,0.01
+Little Portugal,High Park North,1,0.01
+Little Portugal,Cabbagetown-South St.James Town,1,0.01
+Little Portugal,Bay-Cloverhill,1,0.01
+Playter Estates-Danforth,Briar Hill-Belgravia,1,0.01
+Long Branch,South Riverdale,1,0.01
+Palmerston-Little Italy,Greenwood-Coxwell,1,0.01
+Palmerston-Little Italy,Forest Hill North,1,0.01
+Moss Park,Danforth East York,1,0.01
+Oakwood Village,Fort York-Liberty Village,1,0.01
+Moss Park,Greenwood-Coxwell,1,0.01
+Oakwood Village,Rosedale-Moore Park,1,0.01
+Oakwood Village,Trinity-Bellwoods,1,0.01
+Oakwood Village,Wellington Place,1,0.01
+Oakwood Village,Yorkdale-Glen Park,1,0.01
+Old East York,Danforth,1,0.01
+Old East York,Rosedale-Moore Park,1,0.01
+Moss Park,Casa Loma,1,0.01
+Mimico-Queensway,Humber Bay Shores,1,0.01
+Palmerston-Little Italy,Avondale,1,0.01
+Moss Park,Broadview North,1,0.01
+Moss Park,Bridle Path-Sunnybrook-York Mills,1,0.01
+Mimico-Queensway,West Queen West,1,0.01
+Palmerston-Little Italy,Bridle Path-Sunnybrook-York Mills,1,0.01
+Palmerston-Little Italy,Broadview North,1,0.01
+Palmerston-Little Italy,Caledonia-Fairbank,1,0.01
+Mimico-Queensway,Junction Area,1,0.01
+Runnymede-Bloor West Village,Islington,1,0.01
+Islington,Lambton Baby Point,1,0.01
+Trinity-Bellwoods,Newtonbrook East,1,0.01
+Forest Hill South,Yonge-St.Clair,1,0.01
+Forest Hill South,West Queen West,1,0.01
+Forest Hill South,Junction-Wallace Emerson,1,0.01
+Stonegate-Queensway,Junction-Wallace Emerson,1,0.01
+Stonegate-Queensway,Lambton Baby Point,1,0.01
+Stonegate-Queensway,Mimico-Queensway,1,0.01
+Stonegate-Queensway,Playter Estates-Danforth,1,0.01
+Stonegate-Queensway,Runnymede-Bloor West Village,1,0.01
+Taylor-Massey,Bay-Cloverhill,1,0.01
+Taylor-Massey,Corso Italia-Davenport,1,0.01
+Taylor-Massey,South Riverdale,1,0.01
+Taylor-Massey,Woodbine Corridor,1,0.01
+Forest Hill South,Casa Loma,1,0.01
+Forest Hill South,Briar Hill-Belgravia,1,0.01
+The Beaches,Blake-Jones,1,0.01
+Forest Hill North,Yonge-Eglinton,1,0.01
+Forest Hill North,West Queen West,1,0.01
+Forest Hill North,Moss Park,1,0.01
+Forest Hill North,Humewood-Cedarvale,1,0.01
+Forest Hill North,Fort York-Liberty Village,1,0.01
+Forest Hill South,Yonge-Eglinton,1,0.01
+Fort York-Liberty Village,Bridle Path-Sunnybrook-York Mills,1,0.01
+Islington,Junction-Wallace Emerson,1,0.01
+Fort York-Liberty Village,Islington,1,0.01
+Harbourfront-CityPlace,High Park-Swansea,1,0.01
+Greenwood-Coxwell,West Queen West,1,0.01
+St Lawrence-East Bayfront-The Islands,Dufferin Grove,1,0.01
+St Lawrence-East Bayfront-The Islands,Flemingdon Park,1,0.01
+St Lawrence-East Bayfront-The Islands,Forest Hill North,1,0.01
+Greenwood-Coxwell,St Lawrence-East Bayfront-The Islands,1,0.01
+St Lawrence-East Bayfront-The Islands,High Park North,1,0.01
+St Lawrence-East Bayfront-The Islands,High Park-Swansea,1,0.01
+St Lawrence-East Bayfront-The Islands,Junction Area,1,0.01
+Greenwood-Coxwell,Palmerston-Little Italy,1,0.01
+St Lawrence-East Bayfront-The Islands,Lambton Baby Point,1,0.01
+Greenwood-Coxwell,Danforth East York,1,0.01
+Greenwood-Coxwell,Broadview North,1,0.01
+St Lawrence-East Bayfront-The Islands,North Toronto,1,0.01
+St Lawrence-East Bayfront-The Islands,Old East York,1,0.01
+St Lawrence-East Bayfront-The Islands,Roncesvalles,1,0.01
+Fort York-Liberty Village,Woodbine Corridor,1,0.01
+Fort York-Liberty Village,Regent Park,1,0.01
+Fort York-Liberty Village,North Riverdale,1,0.01
+Forest Hill North,Church-Wellesley,1,0.01
+Forest Hill North,Bay-Cloverhill,1,0.01
+Flemingdon Park,West Queen West,1,0.01
+The Beaches,Moss Park,1,0.01
+Thorncliffe Park,Woodbine-Lumsden,1,0.01
+East End-Danforth,St Lawrence-East Bayfront-The Islands,1,0.01
+Trinity-Bellwoods,Broadview North,1,0.01
+Trinity-Bellwoods,Casa Loma,1,0.01
+East End-Danforth,O'Connor-Parkview,1,0.01
+East End-Danforth,North St.James Town,1,0.01
+Trinity-Bellwoods,Danforth,1,0.01
+East End-Danforth,North Riverdale,1,0.01
+East End-Danforth,Junction-Wallace Emerson,1,0.01
+Trinity-Bellwoods,Forest Hill South,1,0.01
+East End-Danforth,East End-Danforth,1,0.01
+East End-Danforth,Blake-Jones,1,0.01
+East End-Danforth,Bay-Cloverhill,1,0.01
+Trinity-Bellwoods,Humewood-Cedarvale,1,0.01
+East End-Danforth,Annex,1,0.01
+Dufferin Grove,The Beaches,1,0.01
+Trinity-Bellwoods,Lambton Baby Point,1,0.01
+Dufferin Grove,South Parkdale,1,0.01
+Dufferin Grove,Oakwood Village,1,0.01
+East End-Danforth,Yonge-Bay Corridor,1,0.01
+Thorncliffe Park,St Lawrence-East Bayfront-The Islands,1,0.01
+Thorncliffe Park,Playter Estates-Danforth,1,0.01
+Etobicoke City Centre,Beechborough-Greenbrook,1,0.01
+Flemingdon Park,University,1,0.01
+Flemingdon Park,Playter Estates-Danforth,1,0.01
+The Beaches,Oakridge,1,0.01
+Flemingdon Park,Annex,1,0.01
+Etobicoke City Centre,St Lawrence-East Bayfront-The Islands,1,0.01
+Etobicoke City Centre,Kensington-Chinatown,1,0.01
+Etobicoke City Centre,Harbourfront-CityPlace,1,0.01
+Etobicoke City Centre,Casa Loma,1,0.01
+Englemount-Lawrence,St Lawrence-East Bayfront-The Islands,1,0.01
+Thorncliffe Park,Leaside-Bennington,1,0.01
+Englemount-Lawrence,Downtown Yonge East,1,0.01
+Eglinton East,South Riverdale,1,0.01
+Edenbridge-Humber Valley,South Eglinton-Davisville,1,0.01
+Edenbridge-Humber Valley,Downtown Yonge East,1,0.01
+Thorncliffe Park,Avondale,1,0.01
+Thorncliffe Park,Briar Hill-Belgravia,1,0.01
+Thorncliffe Park,Downtown Yonge East,1,0.01
+Thorncliffe Park,Lawrence Park South,1,0.01
+Harbourfront-CityPlace,Islington,1,0.01
+Harbourfront-CityPlace,Mimico-Queensway,1,0.01
+Harbourfront-CityPlace,Oakwood Village,1,0.01
+Humber Bay Shores,The Beaches,1,0.01
+Humewood-Cedarvale,University,1,0.01
+Humewood-Cedarvale,South Riverdale,1,0.01
+Humewood-Cedarvale,Playter Estates-Danforth,1,0.01
+Humewood-Cedarvale,Junction Area,1,0.01
+South Parkdale,Beechborough-Greenbrook,1,0.01
+South Parkdale,Briar Hill-Belgravia,1,0.01
+Humewood-Cedarvale,Danforth,1,0.01
+Humewood-Cedarvale,Corso Italia-Davenport,1,0.01
+Humewood-Cedarvale,Church-Wellesley,1,0.01
+Humewood-Cedarvale,Briar Hill-Belgravia,1,0.01
+Humewood-Cedarvale,Beechborough-Greenbrook,1,0.01
+Humewood-Cedarvale,Annex,1,0.01
+Humber Heights-Westmount,Rosedale-Moore Park,1,0.01
+South Parkdale,Kingsway South,1,0.01
+South Parkdale,Leaside-Bennington,1,0.01
+Humber Bay Shores,Yorkdale-Glen Park,1,0.01
+South Parkdale,Mimico-Queensway,1,0.01
+Humber Bay Shores,York University Heights,1,0.01
+Humber Bay Shores,Weston,1,0.01
+South Eglinton-Davisville,Palmerston-Little Italy,1,0.01
+Humewood-Cedarvale,Woodbine-Lumsden,1,0.01
+South Eglinton-Davisville,Moss Park,1,0.01
+Runnymede-Bloor West Village,St Lawrence-East Bayfront-The Islands,1,0.01
+Runnymede-Bloor West Village,Mount Pleasant East,1,0.01
+Islington,High Park North,1,0.01
+Runnymede-Bloor West Village,Regent Park,1,0.01
+Islington,Fort York-Liberty Village,1,0.01
+Islington,Etobicoke City Centre,1,0.01
+Runnymede-Bloor West Village,South Eglinton-Davisville,1,0.01
+Runnymede-Bloor West Village,South Parkdale,1,0.01
+Islington,Dufferin Grove,1,0.01
+Islington,Beechborough-Greenbrook,1,0.01
+South Eglinton-Davisville,Kensington-Chinatown,1,0.01
+Runnymede-Bloor West Village,Yonge-Bay Corridor,1,0.01
+Runnymede-Bloor West Village,Yonge-Eglinton,1,0.01
+Ionview,Woburn North,1,0.01
+Ionview,Eglinton East,1,0.01
+South Eglinton-Davisville,Corso Italia-Davenport,1,0.01
+Humewood-Cedarvale,Yonge-Eglinton,1,0.01
+Humewood-Cedarvale,Yonge-Bay Corridor,1,0.01
+South Eglinton-Davisville,Junction-Wallace Emerson,1,0.01
+Humber Bay Shores,Wellington Place,1,0.01
+Humber Bay Shores,Stonegate-Queensway,1,0.01
+Harbourfront-CityPlace,Regent Park,1,0.01
+South Parkdale,The Beaches,1,0.01
+High Park-Swansea,Dufferin Grove,1,0.01
+High Park-Swansea,Dovercourt Village,1,0.01
+High Park-Swansea,Casa Loma,1,0.01
+South Riverdale,Newtonbrook East,1,0.01
+High Park-Swansea,Briar Hill-Belgravia,1,0.01
+High Park North,Yonge-Bay Corridor,1,0.01
+South Riverdale,Oakdale-Beverley Heights,1,0.01
+South Riverdale,Old East York,1,0.01
+High Park North,Wychwood,1,0.01
+High Park North,Weston-Pelham Park,1,0.01
+South Riverdale,Roncesvalles,1,0.01
+High Park North,St Lawrence-East Bayfront-The Islands,1,0.01
+South Riverdale,South Parkdale,1,0.01
+High Park North,Palmerston-Little Italy,1,0.01
+High Park North,North St.James Town,1,0.01
+High Park North,Mimico-Queensway,1,0.01
+High Park North,Dufferin Grove,1,0.01
+High Park North,Dovercourt Village,1,0.01
+High Park North,Casa Loma,1,0.01
+High Park-Swansea,High Park North,1,0.01
+South Riverdale,Lambton Baby Point,1,0.01
+High Park-Swansea,Lambton Baby Point,1,0.01
+Humber Bay Shores,High Park North,1,0.01
+Humber Bay Shores,North Toronto,1,0.01
+South Parkdale,Woodbine-Lumsden,1,0.01
+Humber Bay Shores,Kingsway South,1,0.01
+South Parkdale,Yonge-Eglinton,1,0.01
+Humber Bay Shores,Kensington-Chinatown,1,0.01
+South Riverdale,Banbury-Don Mills,1,0.01
+Humber Bay Shores,Islington,1,0.01
+South Riverdale,Beechborough-Greenbrook,1,0.01
+Humber Bay Shores,Beechborough-Greenbrook,1,0.01
+South Riverdale,Henry Farm,1,0.01
+High Park-Swansea,Yonge-Bay Corridor,1,0.01
+High Park-Swansea,Wychwood,1,0.01
+High Park-Swansea,Weston-Pelham Park,1,0.01
+High Park-Swansea,Stonegate-Queensway,1,0.01
+High Park-Swansea,South Parkdale,1,0.01
+High Park-Swansea,Roncesvalles,1,0.01
+High Park-Swansea,Playter Estates-Danforth,1,0.01
+High Park-Swansea,North St.James Town,1,0.01
+Mimico-Queensway,Harbourfront-CityPlace,1,0.01

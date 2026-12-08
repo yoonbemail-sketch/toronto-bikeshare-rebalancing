@@ -74,7 +74,9 @@ the 37 modelled downtown stations, on May–Oct 2025 working days:
   peak.
 - **Overnight** (9pm–6am, 43 Sep–Oct test nights), the operator dropped about
   29 bikes a night at these stations, mostly in one or two drops of 10 or more,
-  and picked up about 7. Net, about 18 bikes a night came from outside the group.
+  and picked up about 7 (counting changes of 3 bikes or more). Net of every
+  change, the group gains working bikes overnight, but bike IDs (below) show
+  it is mostly a swap: rentable bikes arrive while disabled ones are taken away.
 - **The three valet-type stations** lost about 495 bikes a day without a trip,
   470 of them between 6 and 11am, and gained about 238, mostly between 3 and 8pm.
   That matches staffed valet clearing.
@@ -84,6 +86,35 @@ the 37 modelled downtown stations, on May–Oct 2025 working days:
 
 The decisions (where, how many, when) are now visible in data. Van routes,
 van capacity and crew numbers still are not.
+
+## Where moved bikes come from and go (Phase 5, bike IDs)
+
+When a bike's next ride starts at a different station from where its last ride
+ended, it was moved in between. That gives the origin and destination of each
+move, which the station counts cannot. In 2025:
+
+- **528,773 moves**, 6.8% of consecutive ride pairs. 36% within the same day,
+  10% overnight (left after 6pm, next ridden on a working morning before 10am),
+  24% other within 24 hours, and 29% after more than 24 hours idle (likely
+  repair or storage, kept out of rebalancing figures).
+- **About 340 bikes are moved overnight per working night**, a median 2.6 km
+  (90th percentile 6.1 km). 91% cross neighbourhood lines.
+- **The net flows run from the office core and waterfront to the residential
+  edge.** Per night: Church-Wellesley +40, Bay-Cloverhill +21, Annex +17,
+  University +15; Yonge-Bay Corridor −23, St Lawrence −13, Harbourfront −9.
+  South Riverdale (−27) includes the Booth Ave depot area, so it acts as staging.
+- **The 37 modelled stations trade with their surroundings**: about 34 bikes in
+  and 33 out per night, and 89% of arrivals come from outside the 37.
+- **The station counts confirm it is a swap.** At the 37 stations, 9pm–6am,
+  counts gain about 25 rentable bikes a night but lose about 20 physical ones
+  (rentable plus disabled). Bike chains find about 28 drops and 36 removals;
+  per station-night they track the physical change (correlation 0.75, same
+  sign 81%).
+
+Caveats: the time of a move is only known to lie between two rides (snapshots
+narrow it for 42% of origins and 30% of destinations); several moves of one bike
+collapse into one; bikes moved but not ridden before 10am are missed. Details in
+the README, "Where moved bikes go (bike IDs)".
 
 ## What this means for this project
 

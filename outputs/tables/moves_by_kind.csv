@@ -1,0 +1,5 @@
+kind,moves,median_idle_h,median_km,p90_km,share
+long idle,121870,45.982,3.299,8.028,0.295
+other within 24 h,100428,17.735,2.856,6.704,0.243
+overnight,42923,10.061,2.572,6.12,0.104
+same day,147977,3.693,1.929,4.051,0.358

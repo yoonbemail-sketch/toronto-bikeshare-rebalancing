@@ -1,0 +1,151 @@
+station_id,snapshots,within,above_hi,below_lo,median_width,name
+7000,14303,0.974,0.0,0.026,16.0,Fort York  Blvd / Capreol Ct
+7001,13841,0.994,0.003,0.004,32.0,Wellesley Station Green P
+7002,14303,0.959,0.0,0.04,8.0,St. George St / Bloor St W
+7006,10868,0.961,0.0,0.039,11.0,Bay St / College St (East Side)
+7007,14303,0.948,0.0,0.052,10.0,College St / Huron St
+7013,14303,0.965,0.015,0.02,6.0,Scott St / The Esplanade
+7014,14303,0.98,0.0,0.02,6.0,Sherbourne St / Carlton St (Allan Gardens)
+7015,14303,0.686,0.002,0.312,49.0,King St W / Bay St (West Side)
+7016,14303,0.982,0.0,0.018,14.0,Bay St / Queens Quay W (Ferry Terminal)
+7017,14303,0.952,0.0,0.048,6.0,Widmer St / Adelaide St W
+7018,14303,0.944,0.002,0.054,25.0,Bremner Blvd / Rees St
+7019,14254,0.699,0.0,0.301,31.0,Temperance St Station
+7021,14303,0.985,0.011,0.004,11.0,Bay St / Albert St
+7023,14303,0.894,0.079,0.027,4.0,College St / Borden St
+7026,14298,0.894,0.0,0.105,5.0,Bay St / St. Joseph St
+7027,14303,0.946,0.023,0.031,7.0,Beverley St / Dundas St W
+7028,14303,0.954,0.0,0.046,14.0,Gould St / Mutual St
+7029,14303,0.98,0.001,0.018,5.0,Bay St / Bloor St W (East Side)
+7030,14303,0.977,0.0,0.023,53.0,Bay St / Wellesley St W
+7033,12633,0.966,0.0,0.034,12.0,Union Station
+7034,14303,0.963,0.005,0.032,4.0,Church St / Bloor St E
+7035,14274,1.0,0.0,0.0,23.0,Queen St W / Ossington Ave
+7037,14303,0.971,0.015,0.014,6.0,Bathurst St / Dundas St W
+7038,14303,0.968,0.002,0.03,9.0,Dundas St W / Yonge St
+7041,14303,0.968,0.0,0.032,7.0,Edward St / Yonge St
+7042,14303,0.967,0.0,0.033,29.0,Sherbourne St / Wellesley St E
+7043,14303,0.981,0.0,0.019,12.0,Queens Quay W / Lower Simcoe St
+7044,14303,0.983,0.0,0.017,64.0,Church St / Alexander St
+7045,14303,0.978,0.003,0.019,9.0,Bond St / Queen St E
+7046,14303,0.996,0.004,0.0,28.0,Niagara St / Richmond St W
+7048,14303,0.986,0.011,0.003,24.0,Front St W / Yonge St (Hockey Hall of Fame)
+7049,14303,0.954,0.001,0.046,6.0,Portland St / Queen St W
+7052,14303,0.958,0.03,0.012,12.0,Wellington St W / Bay St
+7055,14303,0.951,0.0,0.049,8.0,Jarvis St / Carlton St
+7057,14303,0.974,0.01,0.017,7.0,Simcoe St / Wellington St W South
+7063,14303,0.973,0.004,0.023,5.0,Queen's Park / Bloor St W
+7065,14303,0.905,0.0,0.095,5.0,Dundas St E / Parliament St
+7073,14303,0.958,0.001,0.042,8.0,Spadina Ave / Fort York Blvd
+7075,14303,0.907,0.093,0.001,34.0,Queens Quay W / Dan Leckie Way
+7076,14303,0.981,0.0,0.019,35.0,York St / Queens Quay W
+7077,14303,0.958,0.014,0.028,4.0,College Park South
+7078,14303,0.97,0.004,0.026,9.0,College St / Major St
+7079,14303,0.929,0.003,0.068,5.0,McGill St / Church St
+7089,14303,0.986,0.0,0.014,29.0,Church St  / Wood St
+7100,14303,0.893,0.0,0.107,9.0,Dundas St E / Regent Park Blvd
+7101,14303,0.952,0.0,0.048,12.0,Lower Sherbourne St / The Esplanade
+7102,14303,0.974,0.0,0.026,12.0,Nelson St / Duncan St
+7104,14303,0.895,0.0,0.105,5.0,King St E / River St
+7107,14303,0.971,0.005,0.024,4.0,Cherry St / Distillery Ln
+7114,14303,0.928,0.003,0.068,6.0,Carlton St / Parliament St
+7121,14303,0.909,0.003,0.088,6.0,Jarvis St / Dundas St E
+7123,14303,0.952,0.0,0.048,9.0,420 Wellington St W
+7126,14303,0.947,0.004,0.049,6.0,Yonge St / Yorkville Ave
+7135,14303,0.987,0.013,0.0,19.0,Hanna Ave / Liberty St
+7153,14303,0.944,0.001,0.055,6.0,Bloor St W / Christie St
+7160,14303,0.935,0.003,0.062,4.0,King St W / Tecumseth St
+7164,14303,0.944,0.025,0.032,6.0,Gould St / Yonge St (TMU)
+7168,14303,0.979,0.007,0.014,23.0,Queens Quay / Yonge St
+7175,14303,0.947,0.0,0.053,22.0,HTO Park (Queens Quay W)
+7199,14303,0.868,0.0,0.132,10.0,College St / Markham St
+7203,14303,0.991,0.0,0.009,24.0,Bathurst St/Queens Quay(Billy Bishop Airport)
+7204,14045,0.972,0.005,0.023,6.0,College St / Crawford St
+7207,14040,0.983,0.0,0.017,22.0,Dundas St W / Crawford St
+7208,14303,0.942,0.002,0.056,6.0,80 Clinton St
+7216,14303,0.937,0.001,0.062,7.0,Ordnance Park
+7217,14303,0.976,0.0,0.024,9.0,Soho St / Queen St W
+7235,14303,0.964,0.009,0.027,3.0,Bay St / College St (West Side) - SMART
+7239,14303,0.988,0.0,0.012,48.0,Bloor St W / Manning Ave - SMART
+7240,14303,0.993,0.0,0.007,40.0,Bloor St W / Shaw St - SMART
+7246,14303,0.975,0.0,0.025,8.0,Yonge St / Bloor St
+7248,14303,0.958,0.02,0.022,4.0,Baldwin St / Spadina Ave - SMART
+7252,14303,0.945,0.002,0.054,7.0,Robert St / Bloor St W - SMART
+7253,14303,0.932,0.01,0.058,5.0,John St  / Mercer St - SMART
+7257,14101,0.939,0.0,0.061,6.0,Dundas St W / St. Patrick St
+7260,14303,0.974,0.002,0.024,8.0,Spadina Ave / Adelaide St W
+7261,14303,0.965,0.0,0.035,12.0,Queens Quay E / Lower Sherbourne St
+7264,14303,0.967,0.0,0.033,7.0,Bloor St E / Huntley St - SMART
+7269,14303,0.964,0.004,0.032,5.0,Toronto Eaton Centre (Yonge St) - SMART
+7271,14303,0.842,0.001,0.157,6.0,Yonge St / Alexander St - SMART
+7272,14286,0.969,0.0,0.031,8.0,Yonge St / Dundonald St
+7273,14303,0.981,0.0,0.019,17.0,Bay St / Charles St W - SMART
+7281,14303,0.965,0.0,0.035,29.0,Charles St W / Balmuto St - SMART
+7282,14302,0.782,0.007,0.211,15.0,Adelaide St W / Bay St
+7283,14303,0.792,0.0,0.208,34.0,Front St W / Bay St (South Side)
+7285,14303,0.993,0.0,0.007,28.0,Spadina Ave / Harbord St - SMART
+7292,14299,0.981,0.001,0.018,12.0,Granby St / Church St - SMART
+7298,14303,0.982,0.001,0.017,7.0,Bathurst St / Adelaide St W
+7299,14303,0.983,0.003,0.014,4.0,Mill St / Parliament St
+7311,14303,0.954,0.003,0.042,6.0,Sherbourne St / Isabella St
+7321,14303,0.988,0.0,0.012,9.0,Front St W / University Ave (2)
+7322,14303,0.96,0.009,0.03,4.0,East Liberty St / Western Battery Rd
+7324,14303,0.912,0.001,0.087,6.0,King St W / Charlotte St
+7333,13771,0.984,0.0,0.016,6.0,King St E / Victoria St
+7354,14303,0.988,0.0,0.012,15.0,Tommy Thompson Park (Leslie Street Spit)
+7356,14303,0.988,0.005,0.007,12.0,King St E / Berkeley St
+7389,14303,0.984,0.002,0.014,5.0,College Park - Gerrard Entrance
+7391,14303,0.981,0.0,0.019,12.0,Yonge St / Dundas Sq
+7398,14303,0.995,0.001,0.004,6.0,York St / Lake Shore Blvd W
+7399,14303,0.977,0.0,0.023,8.0,Lower Jarvis St / Queens Quay E
+7409,14303,0.981,0.0,0.019,33.0,Isabella St / Church St
+7416,14303,0.96,0.004,0.036,9.0,Spadina Ave / Blue Jays Way
+7418,14303,0.953,0.001,0.047,9.0,College Park - Yonge St Entrance
+7430,14303,0.984,0.001,0.015,8.0,Marilyn Bell Park Tennis Court
+7432,14303,0.994,0.001,0.005,22.0,Frederick St / King St E
+7458,14303,0.977,0.0,0.023,7.0,Church St / Lombard St
+7462,14303,0.941,0.005,0.054,5.0,Richmond St E / Yonge St
+7467,14303,0.955,0.003,0.043,5.0,Lower Simcoe St / Bremner Blvd
+7474,14303,0.961,0.023,0.016,5.0,Clarence Square
+7475,14303,0.964,0.008,0.028,5.0,Jarvis St / Richmond St E
+7502,14303,0.985,0.0,0.015,4.0,University Ave / College St (East)
+7505,14303,0.855,0.001,0.143,6.0,Ontario St / Adelaide St E -SMART
+7523,14303,0.876,0.0,0.123,5.0,Lynn Williams St / East Liberty St
+7524,14303,0.957,0.009,0.035,8.0,Lisgar Park
+7533,14303,0.939,0.001,0.061,6.0,Housey St / Dan Leckie Way
+7536,14303,0.968,0.0,0.032,7.0,Palmerston Ave / Dundas St W
+7542,14303,0.973,0.009,0.019,9.0,Queen St W / John St
+7543,14303,0.984,0.0,0.015,5.0,Nassau St / Bellevue Ave
+7545,14303,0.982,0.006,0.012,4.0,Baldwin St / Henry St
+7682,14303,0.937,0.001,0.062,8.0,Bathurst St / Front St W
+7685,14303,0.972,0.001,0.027,7.0,King St W / Brant St
+7693,14293,0.876,0.0,0.124,8.0,Mutual St / Shuter St
+7707,14303,0.981,0.006,0.013,6.0,Coronation Park (Martin Goodman Trail)
+7712,14303,0.997,0.0,0.003,10.0,Queen St W / Shaw St
+7718,14303,0.982,0.0,0.018,5.0,St. Andrew's Playground Park
+7720,14303,0.987,0.002,0.011,9.0,King St W / Portland St
+7721,14303,0.906,0.0,0.094,11.0,Widmer St / King St W
+7757,14303,0.27,0.73,0.0,10.0,The Well
+7768,14303,0.966,0.004,0.03,4.0,Armoury St / Chestnut St
+7770,14303,0.987,0.001,0.013,8.0,Spadina Ave / Sullivan St
+7772,14303,0.983,0.007,0.01,4.0,Simcoe St / King St W
+7788,14293,0.986,0.002,0.012,9.0,Queens Quay E / Lower Jarvis St
+7796,14303,0.974,0.001,0.025,6.0,Dundas St E / River St
+7810,14303,0.937,0.005,0.058,4.0,Avenue Rd / Cumberland St
+7816,14303,0.97,0.014,0.016,8.0,Bay St / Dundas St W
+7817,14303,0.965,0.015,0.02,3.0,Shaw St / King St W
+7850,14303,0.975,0.004,0.021,5.0,Maud St / Adelaide St W - SMART
+7913,14303,0.993,0.005,0.002,41.0,St. George St / Willcocks St
+7927,14303,0.899,0.0,0.101,14.0,Strachan Ave / East Liberty St - SMART
+7933,14303,0.743,0.003,0.254,7.0,Elizabeth St / Elm St
+7937,14303,0.982,0.013,0.005,4.0,Adelaide St W / Yonge St
+7938,14303,0.987,0.001,0.012,5.0,Portland St / Wellington St W
+7943,14303,0.977,0.017,0.006,15.0,OCAD University
+7945,14299,0.987,0.006,0.007,7.0,Front St W / Spadina Ave
+7946,14303,0.995,0.001,0.004,5.0,Richmond St W / Bathurst St
+7948,14303,0.964,0.002,0.035,5.0,Bathurst St / Housey St
+7951,14303,0.961,0.01,0.029,4.0,Fort York Blvd / Grand Magazine St
+7953,14303,0.949,0.032,0.019,3.0,Church St / Shuter St
+8014,14303,0.966,0.001,0.032,8.0,Wellington St W / Blue Jays Way
+8015,14303,0.989,0.0,0.011,5.0,Spadina Ave / Dundas St W - SMART
+8016,14303,0.941,0.0,0.059,14.0,Queens Quay E / Freeland St
