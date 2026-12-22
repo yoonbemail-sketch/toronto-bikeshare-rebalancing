@@ -5,6 +5,8 @@ station_mornings,4397.0
 no_bike_share,0.07547627911493825
 no_dock_share,0.04804065974976125
 capped_share,0.12316084233016623
+near_cap_share_1,0.2531198912286949
+near_cap_share_2,0.3604668101843609
 no_bike_share_test,0.08597227521302302
 no_dock_share_test,0.06515748865996863
 station_mornings_no_bike,0.33045258130543553

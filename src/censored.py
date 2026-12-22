@@ -73,6 +73,8 @@ def time_at_cap(st, snap, days, test):
         "snapshots": len(s), "mornings": s.day.nunique(), "station_mornings": len(sm),
         "no_bike_share": s.no_bike.mean(), "no_dock_share": s.no_dock.mean(),
         "capped_share": s.capped.mean(),
+        "near_cap_share_1": ((s.bikes <= 1) | (s.docks <= 1)).mean(),   # 1 or fewer bikes or docks left
+        "near_cap_share_2": ((s.bikes <= 2) | (s.docks <= 2)).mean(),
         "no_bike_share_test": s[s.test].no_bike.mean(), "no_dock_share_test": s[s.test].no_dock.mean(),
         "station_mornings_no_bike": sm.no_bike.mean(), "station_mornings_no_dock": sm.no_dock.mean(),
         "station_mornings_capped": sm.capped.mean(),
