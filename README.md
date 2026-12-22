@@ -1,8 +1,8 @@
 # Toronto Bike Share: Overnight Rebalancing with Optimization
 
-> **Status:** complete through Phase 5 (data → analysis → optimization →
+> **Status:** complete through Phase 6 (data → analysis → optimization →
 > evaluation → check against observed station counts → demand the trip data
-> misses → where the operator moves bikes). Every number below is reproduced
+> misses → where the operator moves bikes → which stations to fix first). Every number below is reproduced
 > by `./run_all.sh`.
 
 ## The problem in one paragraph
@@ -35,6 +35,14 @@ because what those riders did next is not recorded:
 | **Optimised plan (MIP)** | 50 | **29.7 (−22% vs the operator)** | **142–160 (−26%)** |
 | Rule of thumb: fill every station to 50% | 50 | 73.8 (worse than no moves) | 204–230 (no better than no moves) |
 
+- **A few stations are wrong almost every morning, and 10 more bikes a night
+  help.** At 6am in Sep–Oct, waterfront stations on Queens Quay hold far too
+  many bikes and Bay St / Wellesley St W far too few (a median of 5, against a
+  best range of 25–29). Moving 10 more bikes a night, on top of what the
+  operator did, cuts failures from 37.9 to 30.0 per morning on recorded trips
+  (−21%, better on 35 of 43 mornings), and by about 8% with missing riders
+  added back (better on all 43)
+  ([Phase 6](#which-stations-to-fix-first)).
 - **Half of all station-mornings run out of bikes or docks.** Measured
   straight from the 2025 station snapshots, with no model: the 37 stations had
   no rentable bike or no free dock 12.3% of the 6–10am time, and 51.6% of
@@ -169,6 +177,9 @@ Each issue is handled in [src/clean.py](src/clean.py) and counted in
 7. **Where moved bikes go (Phase 5):** chain each bike's trips by bike ID to
    find operator moves with both ends, and build a station ledger that puts
    trips, moves and snapshots on one timeline.
+8. **Which stations to fix first (Phase 6):** find the stations that start the
+   morning wrong almost every day, and test a few extra moves between them on
+   top of what the operator did.
 
 The full plan, with the formulations in mathematical notation, is in
 [docs/PLAN.md](docs/PLAN.md). How Bike Share Toronto rebalances today, and how
@@ -724,10 +735,56 @@ Results: [moves_summary.csv](outputs/tables/moves_summary.csv), by kind:
 [moves_check_phase4.csv](outputs/tables/moves_check_phase4.csv),
 [moves_inventory_check.csv](outputs/tables/moves_inventory_check.csv).
 
+### Which stations to fix first
+
+The plans above say how many bikes to move. This step asks where the operator's
+real 6am counts are furthest off, and what a small addition would fix. Script:
+[src/focus.py](src/focus.py).
+
+**Method.** A station's best range is every 6am level whose expected failures,
+from the May–Aug mornings, are within 0.25 of the lowest. A station is picked if
+it was outside that range in the same direction on at least 60% of May–Aug
+mornings, by 4 bikes or more on average. That gives four stations with too many
+bikes and three with too few. On each Sep–Oct test morning, bikes are then moved
+one at a time from the first group to the second, starting from the count the
+operator really left at 6am.
+
+| Station | Role | Median bikes at 6am, Sep–Oct | Best range | Mornings outside it (too many / too few) | Net change with 10 extra bikes |
+|---|---|---|---|---|---|
+| Queens Quay E / Lower Jarvis St | too many | 20 | 2–7 | 98% / 0% | −2.3 |
+| York St / Queens Quay W | too many | 26 | 3–9 | 91% / 0% | −2.1 |
+| Queens Quay / Yonge St | too many | 40 | 1–14 | 84% / 0% | −4.6 |
+| Bay St / Queens Quay W (Ferry Terminal) | too many | 8 | 1–4 | 65% / 9% | −1.0 |
+| Bay St / Wellesley St W | too few | 5 | 25–29 | 0% / 95% | +8.4 |
+| King St W / Charlotte St | too few | 15 | 13–16 | 47% / 23% | +0.8 |
+| King St W / Portland St | too few | 17 | 17–25 | 12% / 47% | +0.8 |
+
+Failed pickups + returns per morning, 43 test mornings:
+
+| Extra bikes moved, on top of the operator | Recorded trips | Filled in, nothing removed | Filled in, moved from nearby | Mornings better (recorded / filled in) |
+|---|---|---|---|---|
+| 0 | 37.9 | 216.3 | 192.1 | |
+| 10 | 30.0 (−21%) | 199.7 (−8%) | 176.5 (−8%) | 35 / 43 |
+| 20 | 26.0 (−31%) | 187.5 (−13%) | 166.4 (−13%) | 36 / 43 |
+
+- **It is mostly one fix:** take bikes from Queens Quay and leave them at
+  Bay St / Wellesley St W. The two King St W stations needed bikes in May–Aug but
+  were mostly in range by Sep–Oct.
+- **What this does not show.** The stations come from May–Aug data only, but the
+  60% and 4-bike cut-offs were set after a first look at Sep–Oct, so read the
+  result as a strong lead, not a clean test. Van time and cost are not
+  modelled, and the operator may have reasons to keep bikes on the waterfront.
+
+Results: [focus_stations.csv](outputs/tables/focus_stations.csv),
+[focus_results.csv](outputs/tables/focus_results.csv), per morning:
+[focus_by_morning.csv](outputs/tables/focus_by_morning.csv).
+
 ### What an operator could take from this
 
 1. **Set station-specific targets from history, not a uniform fill level.**
    This is the single biggest gain, and it costs nothing but analysis.
+   Start with the waterfront and Bay St / Wellesley St W: 10 more bikes a night
+   there is the smallest change tested that helps on nearly every morning.
 2. **Move at least 50 bikes per night** for this downtown group, about 20 more
    than the operator moved at these stations overnight in 2025. That cuts
    replayed morning failures by about a fifth on recorded trips, and by about
@@ -851,7 +908,7 @@ Every assumption is set in [src/config.py](src/config.py) and can be changed the
 
 ```bash
 .venv/bin/pip install -r requirements.txt
-./run_all.sh          # download → clean → EDA → optimise and evaluate → route → check against observed counts → missing demand → bike-ID moves
+./run_all.sh          # download → clean → EDA → optimise and evaluate → route → check against observed counts → missing demand → bike-ID moves → stations to fix first
 ```
 
 **Solver.** The models are written once in PuLP ([src/solver.py](src/solver.py)).
