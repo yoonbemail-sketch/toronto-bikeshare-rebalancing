@@ -202,9 +202,10 @@ def nearby(st):
             for j, sid in enumerate(ids)}
 
 
-def fill(ev, st, days, empty, full, rng_seed, near):
+def fill(ev, st, days, empty, full, rng_seed, near, with_times=False):
     """FILL_DRAWS filled-in versions of every morning, in both versions.
-    Returns {version: {day: [event dict per draw]}} and per-morning fill statistics."""
+    Returns {version: {day: [event dict per draw]}} and per-morning fill statistics.
+    with_times: each station's events are (times, +1/-1) instead of +1/-1 only."""
     pick, ret = minute_counts(ev, st, days)
     rate_pick, rate_ret = demand_rate(pick, empty), demand_rate(ret, full)
     mu_pick, mu_ret = rate_pick * empty, rate_ret * full
@@ -264,7 +265,8 @@ def fill(ev, st, days, empty, full, rng_seed, near):
                 e = pd.concat([rec[keep][["station_id", "time", "d"]],
                                pd.DataFrame(extra, columns=["station_id", "time", "d"])], ignore_index=True)
                 e = e.sort_values("time", kind="stable")
-                out[version][day].append({s: g.d.to_numpy() for s, g in e.groupby("station_id")})
+                out[version][day].append({s: (g.time.to_numpy(), g.d.to_numpy()) if with_times else g.d.to_numpy()
+                                          for s, g in e.groupby("station_id")})
                 stats.append(dict(version=version, draw=k, day=day, recorded=len(rec),
                                   added_pickups=int(n_pick[i].sum()), added_returns=int(n_ret[i].sum()),
                                   moved_from_nearby=moved, trip_returns_added=trips_added,

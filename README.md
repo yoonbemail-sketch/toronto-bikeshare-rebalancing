@@ -35,13 +35,13 @@ because what those riders did next is not recorded:
 | **Optimised plan (MIP)** | 50 | **29.7 (−22% vs the operator)** | **142–160 (−26%)** |
 | Rule of thumb: fill every station to 50% | 50 | 73.8 (worse than no moves) | 204–230 (no better than no moves) |
 
-- **A few stations are wrong almost every morning, and 10 more bikes a night
-  help.** At 6am in Sep–Oct, waterfront stations on Queens Quay hold far too
-  many bikes and Bay St / Wellesley St W far too few (a median of 5, against a
-  best range of 25–29). Moving 10 more bikes a night, on top of what the
-  operator did, cuts failures from 37.9 to 30.0 per morning on recorded trips
-  (−21%, better on 35 of 43 mornings), and by about 8% with missing riders
-  added back (better on all 43)
+- **A few stations are wrong almost every morning.** At 6am in Sep–Oct,
+  waterfront stations on Queens Quay hold far too many bikes and Bay St /
+  Wellesley St W far too few (a median of 5, against a best range of 25–29). The
+  operator adds about 21 bikes there between 6 and 10am, yet it still has no bike
+  24% of that time. Moving 10 more bikes overnight is estimated to avoid 12–14
+  failures a morning (−7%), with the operator's morning moves replayed and
+  missing riders added back. Recorded trips alone cannot confirm this
   ([Phase 6](#which-stations-to-fix-first)).
 - **Half of all station-mornings run out of bikes or docks.** Measured
   straight from the 2025 station snapshots, with no model: the 37 stations had
@@ -759,7 +759,24 @@ operator really left at 6am.
 | King St W / Charlotte St | too few | 15 | 13–16 | 47% / 23% | +0.8 |
 | King St W / Portland St | too few | 17 | 17–25 | 12% / 47% | +0.8 |
 
-Failed pickups + returns per morning, 43 test mornings:
+**With the operator's own morning moves (the main result).** The operator also
+moves bikes between 6 and 10am, including about 21 a morning into Bay St /
+Wellesley St W. Leaving those out, as Phases 3 and 4 do, overstates what extra
+overnight bikes add, so they are replayed here. Failed pickups + returns per
+morning, 43 test mornings, each move placed midway between its two snapshots:
+
+| Extra bikes moved overnight | Filled in, nothing removed | Filled in, moved from nearby | Recorded trips |
+|---|---|---|---|
+| 0 | 188.3 | 168.6 | 12.6 |
+| 10 | 174.8 (−7%) | 156.8 (−7%) | 11.9 |
+| 20 | 166.5 (−12%) | 150.5 (−11%) | 12.3 |
+
+With 10 extra bikes, 12–14 failures are avoided wherever in the gap the moves are
+placed, and 42–43 of 43 mornings improve. Recorded trips show almost no gain
+(0.4–1.4), and could not: they are the trips that succeeded under exactly those
+moves. So the gain rests on the estimate of missing riders.
+
+**Without morning moves,** as in Phase 4:
 
 | Extra bikes moved, on top of the operator | Recorded trips | Filled in, nothing removed | Filled in, moved from nearby | Mornings better (recorded / filled in) |
 |---|---|---|---|---|
@@ -770,6 +787,9 @@ Failed pickups + returns per morning, 43 test mornings:
 - **It is mostly one fix:** take bikes from Queens Quay and leave them at
   Bay St / Wellesley St W. The two King St W stations needed bikes in May–Aug but
   were mostly in range by Sep–Oct.
+- **The operator already knows about Bay St / Wellesley St W:** it tops it up
+  during the rush. The test keeps those top-ups and adds bikes the night
+  before.
 - **What this does not show.** The stations come from May–Aug data only, but the
   60% and 4-bike cut-offs were set after a first look at Sep–Oct, so read the
   result as a strong lead, not a clean test. Van time and cost are not
@@ -777,14 +797,16 @@ Failed pickups + returns per morning, 43 test mornings:
 
 Results: [focus_stations.csv](outputs/tables/focus_stations.csv),
 [focus_results.csv](outputs/tables/focus_results.csv), per morning:
-[focus_by_morning.csv](outputs/tables/focus_by_morning.csv).
+[focus_by_morning.csv](outputs/tables/focus_by_morning.csv), with morning moves:
+[focus_daytime.csv](outputs/tables/focus_daytime.csv),
+[focus_morning_moves.csv](outputs/tables/focus_morning_moves.csv).
 
 ### What an operator could take from this
 
 1. **Set station-specific targets from history, not a uniform fill level.**
    This is the single biggest gain, and it costs nothing but analysis.
    Start with the waterfront and Bay St / Wellesley St W: 10 more bikes a night
-   there is the smallest change tested that helps on nearly every morning.
+   there is the smallest change tested, and is estimated to avoid 12–14 failures a morning.
 2. **Move at least 50 bikes per night** for this downtown group, about 20 more
    than the operator moved at these stations overnight in 2025. That cuts
    replayed morning failures by about a fifth on recorded trips, and by about

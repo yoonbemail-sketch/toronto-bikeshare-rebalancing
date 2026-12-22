@@ -1,0 +1,10 @@
+version,move_timing,failures_plus_0,failures_plus_10,failures_plus_20,fewer_with_10,change_pct_10,mornings_better_10,mornings_worse_10
+"Filled in, moved from nearby",early,168.4,156.7,150.6,11.7,-6.9,42,0
+"Filled in, moved from nearby",late,171.4,159.1,152.6,12.2,-7.1,42,0
+"Filled in, moved from nearby",midway,168.6,156.8,150.5,11.8,-7.0,42,0
+"Filled in, nothing removed",early,188.0,174.7,166.6,13.3,-7.1,43,0
+"Filled in, nothing removed",late,191.2,177.5,168.8,13.8,-7.2,43,0
+"Filled in, nothing removed",midway,188.3,174.8,166.5,13.5,-7.2,43,0
+Recorded,early,11.8,11.4,11.9,0.4,-3.1,15,6
+Recorded,late,15.3,13.9,14.3,1.4,-9.1,25,4
+Recorded,midway,12.6,11.9,12.3,0.7,-5.2,19,4
