@@ -1,0 +1,388 @@
+day,version,extra_bikes,failures
+2025-09-02,Recorded,0,34.0
+2025-09-02,Recorded,10,24.0
+2025-09-02,Recorded,20,17.0
+2025-09-02,"Filled in, nothing removed",0,291.0
+2025-09-02,"Filled in, nothing removed",10,276.6
+2025-09-02,"Filled in, nothing removed",20,263.2
+2025-09-02,"Filled in, moved from nearby",0,270.3
+2025-09-02,"Filled in, moved from nearby",10,250.6
+2025-09-02,"Filled in, moved from nearby",20,236.5
+2025-09-03,Recorded,0,45.0
+2025-09-03,Recorded,10,45.0
+2025-09-03,Recorded,20,45.0
+2025-09-03,"Filled in, nothing removed",0,252.8
+2025-09-03,"Filled in, nothing removed",10,232.8
+2025-09-03,"Filled in, nothing removed",20,218.2
+2025-09-03,"Filled in, moved from nearby",0,226.7
+2025-09-03,"Filled in, moved from nearby",10,206.7
+2025-09-03,"Filled in, moved from nearby",20,192.6
+2025-09-04,Recorded,0,2.0
+2025-09-04,Recorded,10,2.0
+2025-09-04,Recorded,20,2.0
+2025-09-04,"Filled in, nothing removed",0,54.5
+2025-09-04,"Filled in, nothing removed",10,41.0
+2025-09-04,"Filled in, nothing removed",20,37.0
+2025-09-04,"Filled in, moved from nearby",0,49.7
+2025-09-04,"Filled in, moved from nearby",10,36.4
+2025-09-04,"Filled in, moved from nearby",20,32.5
+2025-09-05,Recorded,0,12.0
+2025-09-05,Recorded,10,16.0
+2025-09-05,Recorded,20,17.0
+2025-09-05,"Filled in, nothing removed",0,193.1
+2025-09-05,"Filled in, nothing removed",10,182.2
+2025-09-05,"Filled in, nothing removed",20,174.1
+2025-09-05,"Filled in, moved from nearby",0,168.5
+2025-09-05,"Filled in, moved from nearby",10,167.7
+2025-09-05,"Filled in, moved from nearby",20,162.4
+2025-09-08,Recorded,0,65.0
+2025-09-08,Recorded,10,45.0
+2025-09-08,Recorded,20,40.0
+2025-09-08,"Filled in, nothing removed",0,265.5
+2025-09-08,"Filled in, nothing removed",10,245.5
+2025-09-08,"Filled in, nothing removed",20,232.6
+2025-09-08,"Filled in, moved from nearby",0,241.0
+2025-09-08,"Filled in, moved from nearby",10,225.3
+2025-09-08,"Filled in, moved from nearby",20,214.8
+2025-09-09,Recorded,0,80.0
+2025-09-09,Recorded,10,68.0
+2025-09-09,Recorded,20,59.0
+2025-09-09,"Filled in, nothing removed",0,313.9
+2025-09-09,"Filled in, nothing removed",10,293.9
+2025-09-09,"Filled in, nothing removed",20,273.9
+2025-09-09,"Filled in, moved from nearby",0,293.8
+2025-09-09,"Filled in, moved from nearby",10,273.8
+2025-09-09,"Filled in, moved from nearby",20,256.5
+2025-09-10,Recorded,0,47.0
+2025-09-10,Recorded,10,47.0
+2025-09-10,Recorded,20,36.0
+2025-09-10,"Filled in, nothing removed",0,309.4
+2025-09-10,"Filled in, nothing removed",10,290.7
+2025-09-10,"Filled in, nothing removed",20,274.1
+2025-09-10,"Filled in, moved from nearby",0,259.3
+2025-09-10,"Filled in, moved from nearby",10,241.9
+2025-09-10,"Filled in, moved from nearby",20,231.8
+2025-09-11,Recorded,0,61.0
+2025-09-11,Recorded,10,53.0
+2025-09-11,Recorded,20,53.0
+2025-09-11,"Filled in, nothing removed",0,266.7
+2025-09-11,"Filled in, nothing removed",10,247.2
+2025-09-11,"Filled in, nothing removed",20,231.7
+2025-09-11,"Filled in, moved from nearby",0,244.6
+2025-09-11,"Filled in, moved from nearby",10,226.4
+2025-09-11,"Filled in, moved from nearby",20,214.1
+2025-09-12,Recorded,0,21.0
+2025-09-12,Recorded,10,21.0
+2025-09-12,Recorded,20,21.0
+2025-09-12,"Filled in, nothing removed",0,155.7
+2025-09-12,"Filled in, nothing removed",10,145.4
+2025-09-12,"Filled in, nothing removed",20,137.1
+2025-09-12,"Filled in, moved from nearby",0,134.2
+2025-09-12,"Filled in, moved from nearby",10,124.5
+2025-09-12,"Filled in, moved from nearby",20,117.4
+2025-09-15,Recorded,0,40.0
+2025-09-15,Recorded,10,26.0
+2025-09-15,Recorded,20,25.0
+2025-09-15,"Filled in, nothing removed",0,195.6
+2025-09-15,"Filled in, nothing removed",10,178.1
+2025-09-15,"Filled in, nothing removed",20,169.0
+2025-09-15,"Filled in, moved from nearby",0,171.5
+2025-09-15,"Filled in, moved from nearby",10,156.0
+2025-09-15,"Filled in, moved from nearby",20,150.1
+2025-09-16,Recorded,0,44.0
+2025-09-16,Recorded,10,34.0
+2025-09-16,Recorded,20,24.0
+2025-09-16,"Filled in, nothing removed",0,306.7
+2025-09-16,"Filled in, nothing removed",10,286.7
+2025-09-16,"Filled in, nothing removed",20,266.7
+2025-09-16,"Filled in, moved from nearby",0,273.0
+2025-09-16,"Filled in, moved from nearby",10,253.0
+2025-09-16,"Filled in, moved from nearby",20,233.2
+2025-09-17,Recorded,0,63.0
+2025-09-17,Recorded,10,44.0
+2025-09-17,Recorded,20,38.0
+2025-09-17,"Filled in, nothing removed",0,284.6
+2025-09-17,"Filled in, nothing removed",10,264.6
+2025-09-17,"Filled in, nothing removed",20,246.0
+2025-09-17,"Filled in, moved from nearby",0,225.9
+2025-09-17,"Filled in, moved from nearby",10,205.9
+2025-09-17,"Filled in, moved from nearby",20,188.0
+2025-09-18,Recorded,0,63.0
+2025-09-18,Recorded,10,53.0
+2025-09-18,Recorded,20,43.0
+2025-09-18,"Filled in, nothing removed",0,259.5
+2025-09-18,"Filled in, nothing removed",10,241.5
+2025-09-18,"Filled in, nothing removed",20,226.1
+2025-09-18,"Filled in, moved from nearby",0,242.9
+2025-09-18,"Filled in, moved from nearby",10,225.9
+2025-09-18,"Filled in, moved from nearby",20,210.3
+2025-09-19,Recorded,0,32.0
+2025-09-19,Recorded,10,22.0
+2025-09-19,Recorded,20,13.0
+2025-09-19,"Filled in, nothing removed",0,188.9
+2025-09-19,"Filled in, nothing removed",10,173.9
+2025-09-19,"Filled in, nothing removed",20,161.1
+2025-09-19,"Filled in, moved from nearby",0,155.1
+2025-09-19,"Filled in, moved from nearby",10,140.1
+2025-09-19,"Filled in, moved from nearby",20,129.6
+2025-09-22,Recorded,0,49.0
+2025-09-22,Recorded,10,38.0
+2025-09-22,Recorded,20,27.0
+2025-09-22,"Filled in, nothing removed",0,150.9
+2025-09-22,"Filled in, nothing removed",10,139.9
+2025-09-22,"Filled in, nothing removed",20,128.9
+2025-09-22,"Filled in, moved from nearby",0,160.8
+2025-09-22,"Filled in, moved from nearby",10,149.8
+2025-09-22,"Filled in, moved from nearby",20,138.8
+2025-09-23,Recorded,0,42.0
+2025-09-23,Recorded,10,32.0
+2025-09-23,Recorded,20,31.0
+2025-09-23,"Filled in, nothing removed",0,304.6
+2025-09-23,"Filled in, nothing removed",10,285.6
+2025-09-23,"Filled in, nothing removed",20,270.8
+2025-09-23,"Filled in, moved from nearby",0,278.7
+2025-09-23,"Filled in, moved from nearby",10,260.1
+2025-09-23,"Filled in, moved from nearby",20,249.1
+2025-09-24,Recorded,0,32.0
+2025-09-24,Recorded,10,29.0
+2025-09-24,Recorded,20,29.0
+2025-09-24,"Filled in, nothing removed",0,309.3
+2025-09-24,"Filled in, nothing removed",10,289.4
+2025-09-24,"Filled in, nothing removed",20,275.6
+2025-09-24,"Filled in, moved from nearby",0,270.6
+2025-09-24,"Filled in, moved from nearby",10,255.0
+2025-09-24,"Filled in, moved from nearby",20,245.1
+2025-09-25,Recorded,0,27.0
+2025-09-25,Recorded,10,17.0
+2025-09-25,Recorded,20,9.0
+2025-09-25,"Filled in, nothing removed",0,101.5
+2025-09-25,"Filled in, nothing removed",10,85.4
+2025-09-25,"Filled in, nothing removed",20,75.2
+2025-09-25,"Filled in, moved from nearby",0,92.8
+2025-09-25,"Filled in, moved from nearby",10,77.1
+2025-09-25,"Filled in, moved from nearby",20,66.9
+2025-09-26,Recorded,0,35.0
+2025-09-26,Recorded,10,19.0
+2025-09-26,Recorded,20,10.0
+2025-09-26,"Filled in, nothing removed",0,199.2
+2025-09-26,"Filled in, nothing removed",10,183.2
+2025-09-26,"Filled in, nothing removed",20,169.0
+2025-09-26,"Filled in, moved from nearby",0,137.7
+2025-09-26,"Filled in, moved from nearby",10,121.7
+2025-09-26,"Filled in, moved from nearby",20,108.3
+2025-09-29,Recorded,0,53.0
+2025-09-29,Recorded,10,42.0
+2025-09-29,Recorded,20,36.0
+2025-09-29,"Filled in, nothing removed",0,191.5
+2025-09-29,"Filled in, nothing removed",10,172.5
+2025-09-29,"Filled in, nothing removed",20,161.6
+2025-09-29,"Filled in, moved from nearby",0,194.5
+2025-09-29,"Filled in, moved from nearby",10,175.5
+2025-09-29,"Filled in, moved from nearby",20,163.4
+2025-09-30,Recorded,0,59.0
+2025-09-30,Recorded,10,51.0
+2025-09-30,Recorded,20,55.0
+2025-09-30,"Filled in, nothing removed",0,244.9
+2025-09-30,"Filled in, nothing removed",10,233.9
+2025-09-30,"Filled in, nothing removed",20,234.9
+2025-09-30,"Filled in, moved from nearby",0,249.8
+2025-09-30,"Filled in, moved from nearby",10,238.6
+2025-09-30,"Filled in, moved from nearby",20,239.4
+2025-10-01,Recorded,0,42.0
+2025-10-01,Recorded,10,38.0
+2025-10-01,Recorded,20,36.0
+2025-10-01,"Filled in, nothing removed",0,351.8
+2025-10-01,"Filled in, nothing removed",10,338.8
+2025-10-01,"Filled in, nothing removed",20,327.1
+2025-10-01,"Filled in, moved from nearby",0,302.3
+2025-10-01,"Filled in, moved from nearby",10,289.4
+2025-10-01,"Filled in, moved from nearby",20,283.0
+2025-10-02,Recorded,0,40.0
+2025-10-02,Recorded,10,24.0
+2025-10-02,Recorded,20,21.0
+2025-10-02,"Filled in, nothing removed",0,252.1
+2025-10-02,"Filled in, nothing removed",10,232.1
+2025-10-02,"Filled in, nothing removed",20,216.1
+2025-10-02,"Filled in, moved from nearby",0,216.4
+2025-10-02,"Filled in, moved from nearby",10,196.4
+2025-10-02,"Filled in, moved from nearby",20,184.0
+2025-10-03,Recorded,0,33.0
+2025-10-03,Recorded,10,23.0
+2025-10-03,Recorded,20,18.0
+2025-10-03,"Filled in, nothing removed",0,209.0
+2025-10-03,"Filled in, nothing removed",10,194.4
+2025-10-03,"Filled in, nothing removed",20,183.4
+2025-10-03,"Filled in, moved from nearby",0,164.0
+2025-10-03,"Filled in, moved from nearby",10,149.4
+2025-10-03,"Filled in, moved from nearby",20,138.8
+2025-10-06,Recorded,0,4.0
+2025-10-06,Recorded,10,0.0
+2025-10-06,Recorded,20,0.0
+2025-10-06,"Filled in, nothing removed",0,160.8
+2025-10-06,"Filled in, nothing removed",10,142.8
+2025-10-06,"Filled in, nothing removed",20,129.0
+2025-10-06,"Filled in, moved from nearby",0,141.9
+2025-10-06,"Filled in, moved from nearby",10,123.9
+2025-10-06,"Filled in, moved from nearby",20,112.7
+2025-10-07,Recorded,0,16.0
+2025-10-07,Recorded,10,15.0
+2025-10-07,Recorded,20,12.0
+2025-10-07,"Filled in, nothing removed",0,215.8
+2025-10-07,"Filled in, nothing removed",10,196.5
+2025-10-07,"Filled in, nothing removed",20,179.5
+2025-10-07,"Filled in, moved from nearby",0,176.7
+2025-10-07,"Filled in, moved from nearby",10,159.7
+2025-10-07,"Filled in, moved from nearby",20,152.9
+2025-10-08,Recorded,0,59.0
+2025-10-08,Recorded,10,49.0
+2025-10-08,Recorded,20,42.0
+2025-10-08,"Filled in, nothing removed",0,315.7
+2025-10-08,"Filled in, nothing removed",10,295.7
+2025-10-08,"Filled in, nothing removed",20,278.8
+2025-10-08,"Filled in, moved from nearby",0,291.2
+2025-10-08,"Filled in, moved from nearby",10,271.2
+2025-10-08,"Filled in, moved from nearby",20,254.8
+2025-10-09,Recorded,0,33.0
+2025-10-09,Recorded,10,24.0
+2025-10-09,Recorded,20,23.0
+2025-10-09,"Filled in, nothing removed",0,240.7
+2025-10-09,"Filled in, nothing removed",10,221.7
+2025-10-09,"Filled in, nothing removed",20,208.5
+2025-10-09,"Filled in, moved from nearby",0,228.9
+2025-10-09,"Filled in, moved from nearby",10,209.7
+2025-10-09,"Filled in, moved from nearby",20,197.2
+2025-10-10,Recorded,0,29.0
+2025-10-10,Recorded,10,19.0
+2025-10-10,Recorded,20,13.0
+2025-10-10,"Filled in, nothing removed",0,103.0
+2025-10-10,"Filled in, nothing removed",10,89.6
+2025-10-10,"Filled in, nothing removed",20,78.4
+2025-10-10,"Filled in, moved from nearby",0,83.8
+2025-10-10,"Filled in, moved from nearby",10,70.5
+2025-10-10,"Filled in, moved from nearby",20,63.7
+2025-10-14,Recorded,0,44.0
+2025-10-14,Recorded,10,34.0
+2025-10-14,Recorded,20,32.0
+2025-10-14,"Filled in, nothing removed",0,230.9
+2025-10-14,"Filled in, nothing removed",10,220.7
+2025-10-14,"Filled in, nothing removed",20,218.9
+2025-10-14,"Filled in, moved from nearby",0,191.7
+2025-10-14,"Filled in, moved from nearby",10,181.7
+2025-10-14,"Filled in, moved from nearby",20,179.7
+2025-10-15,Recorded,0,30.0
+2025-10-15,Recorded,10,25.0
+2025-10-15,Recorded,20,25.0
+2025-10-15,"Filled in, nothing removed",0,216.1
+2025-10-15,"Filled in, nothing removed",10,204.1
+2025-10-15,"Filled in, nothing removed",20,202.2
+2025-10-15,"Filled in, moved from nearby",0,200.1
+2025-10-15,"Filled in, moved from nearby",10,189.4
+2025-10-15,"Filled in, moved from nearby",20,188.3
+2025-10-16,Recorded,0,39.0
+2025-10-16,Recorded,10,29.0
+2025-10-16,Recorded,20,20.0
+2025-10-16,"Filled in, nothing removed",0,178.6
+2025-10-16,"Filled in, nothing removed",10,158.6
+2025-10-16,"Filled in, nothing removed",20,140.2
+2025-10-16,"Filled in, moved from nearby",0,179.1
+2025-10-16,"Filled in, moved from nearby",10,159.1
+2025-10-16,"Filled in, moved from nearby",20,142.9
+2025-10-17,Recorded,0,14.0
+2025-10-17,Recorded,10,6.0
+2025-10-17,Recorded,20,7.0
+2025-10-17,"Filled in, nothing removed",0,99.0
+2025-10-17,"Filled in, nothing removed",10,82.6
+2025-10-17,"Filled in, nothing removed",20,78.3
+2025-10-17,"Filled in, moved from nearby",0,86.1
+2025-10-17,"Filled in, moved from nearby",10,71.7
+2025-10-17,"Filled in, moved from nearby",20,68.7
+2025-10-20,Recorded,0,13.0
+2025-10-20,Recorded,10,13.0
+2025-10-20,Recorded,20,12.0
+2025-10-20,"Filled in, nothing removed",0,139.2
+2025-10-20,"Filled in, nothing removed",10,127.5
+2025-10-20,"Filled in, nothing removed",20,117.8
+2025-10-20,"Filled in, moved from nearby",0,111.8
+2025-10-20,"Filled in, moved from nearby",10,101.5
+2025-10-20,"Filled in, moved from nearby",20,97.9
+2025-10-21,Recorded,0,40.0
+2025-10-21,Recorded,10,28.0
+2025-10-21,Recorded,20,21.0
+2025-10-21,"Filled in, nothing removed",0,297.3
+2025-10-21,"Filled in, nothing removed",10,277.3
+2025-10-21,"Filled in, nothing removed",20,260.5
+2025-10-21,"Filled in, moved from nearby",0,253.1
+2025-10-21,"Filled in, moved from nearby",10,234.7
+2025-10-21,"Filled in, moved from nearby",20,225.6
+2025-10-22,Recorded,0,45.0
+2025-10-22,Recorded,10,35.0
+2025-10-22,Recorded,20,25.0
+2025-10-22,"Filled in, nothing removed",0,286.3
+2025-10-22,"Filled in, nothing removed",10,266.3
+2025-10-22,"Filled in, nothing removed",20,246.4
+2025-10-22,"Filled in, moved from nearby",0,259.2
+2025-10-22,"Filled in, moved from nearby",10,239.2
+2025-10-22,"Filled in, moved from nearby",20,219.3
+2025-10-23,Recorded,0,40.0
+2025-10-23,Recorded,10,34.0
+2025-10-23,Recorded,20,34.0
+2025-10-23,"Filled in, nothing removed",0,225.5
+2025-10-23,"Filled in, nothing removed",10,206.4
+2025-10-23,"Filled in, nothing removed",20,197.0
+2025-10-23,"Filled in, moved from nearby",0,209.1
+2025-10-23,"Filled in, moved from nearby",10,201.3
+2025-10-23,"Filled in, moved from nearby",20,199.7
+2025-10-24,Recorded,0,29.0
+2025-10-24,Recorded,10,21.0
+2025-10-24,Recorded,20,19.0
+2025-10-24,"Filled in, nothing removed",0,106.0
+2025-10-24,"Filled in, nothing removed",10,86.0
+2025-10-24,"Filled in, nothing removed",20,67.0
+2025-10-24,"Filled in, moved from nearby",0,80.3
+2025-10-24,"Filled in, moved from nearby",10,60.5
+2025-10-24,"Filled in, moved from nearby",20,43.0
+2025-10-27,Recorded,0,43.0
+2025-10-27,Recorded,10,31.0
+2025-10-27,Recorded,20,25.0
+2025-10-27,"Filled in, nothing removed",0,254.7
+2025-10-27,"Filled in, nothing removed",10,234.7
+2025-10-27,"Filled in, nothing removed",20,218.8
+2025-10-27,"Filled in, moved from nearby",0,207.9
+2025-10-27,"Filled in, moved from nearby",10,187.9
+2025-10-27,"Filled in, moved from nearby",20,171.4
+2025-10-28,Recorded,0,70.0
+2025-10-28,Recorded,10,51.0
+2025-10-28,Recorded,20,39.0
+2025-10-28,"Filled in, nothing removed",0,219.5
+2025-10-28,"Filled in, nothing removed",10,199.5
+2025-10-28,"Filled in, nothing removed",20,179.7
+2025-10-28,"Filled in, moved from nearby",0,198.2
+2025-10-28,"Filled in, moved from nearby",10,178.4
+2025-10-28,"Filled in, moved from nearby",20,159.2
+2025-10-29,Recorded,0,42.0
+2025-10-29,Recorded,10,41.0
+2025-10-29,Recorded,20,45.0
+2025-10-29,"Filled in, nothing removed",0,203.4
+2025-10-29,"Filled in, nothing removed",10,192.7
+2025-10-29,"Filled in, nothing removed",20,187.0
+2025-10-29,"Filled in, moved from nearby",0,191.8
+2025-10-29,"Filled in, moved from nearby",10,179.5
+2025-10-29,"Filled in, moved from nearby",20,179.3
+2025-10-30,Recorded,0,19.0
+2025-10-30,Recorded,10,19.0
+2025-10-30,Recorded,20,19.0
+2025-10-30,"Filled in, nothing removed",0,127.4
+2025-10-30,"Filled in, nothing removed",10,110.7
+2025-10-30,"Filled in, nothing removed",20,106.7
+2025-10-30,"Filled in, moved from nearby",0,119.1
+2025-10-30,"Filled in, moved from nearby",10,105.2
+2025-10-30,"Filled in, moved from nearby",20,101.5
+2025-10-31,Recorded,0,1.0
+2025-10-31,Recorded,10,1.0
+2025-10-31,Recorded,20,1.0
+2025-10-31,"Filled in, nothing removed",0,28.2
+2025-10-31,"Filled in, nothing removed",10,18.5
+2025-10-31,"Filled in, nothing removed",20,13.2
+2025-10-31,"Filled in, moved from nearby",0,24.5
+2025-10-31,"Filled in, moved from nearby",10,15.9
+2025-10-31,"Filled in, moved from nearby",20,12.0

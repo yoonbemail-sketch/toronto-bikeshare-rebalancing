@@ -1,0 +1,10 @@
+version,extra_bikes,failures,mornings_better,mornings_worse,change_pct
+Recorded,0,37.9,0,0,0.0
+Recorded,10,30.0,35,1,-21.0
+Recorded,20,26.0,36,2,-31.4
+"Filled in, nothing removed",0,216.3,0,0,0.0
+"Filled in, nothing removed",10,199.7,43,0,-7.7
+"Filled in, nothing removed",20,187.5,43,0,-13.3
+"Filled in, moved from nearby",0,192.1,0,0,0.0
+"Filled in, moved from nearby",10,176.5,43,0,-8.1
+"Filled in, moved from nearby",20,166.4,43,0,-13.3

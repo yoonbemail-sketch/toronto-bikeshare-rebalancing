@@ -70,3 +70,8 @@ MOVE_IDLE_MAX_H = 24            # ASSUMPTION: a bike idle longer than this betwe
                                 # probably repaired or stored, not rebalanced; reported separately
 MOVE_DEPOT_STATIONS = (7400, 7681)  # ASSUMPTION: Polson Pier and 25 Booth Ave (the depot) send out
                                     # repaired bikes; moves touching them are left out of "likely rebalancing"
+
+# --- Phase 6: stations that are wrong almost every morning (focus.py) --------------
+FOCUS_TOLERANCE = 0.25          # failures per morning: levels this close to the best count as in range
+FOCUS_BIKES = 4                 # a focus station is out of range by at least this many bikes on average
+FOCUS_DAYS = 0.6                # ... and on at least this share of May-Aug mornings
