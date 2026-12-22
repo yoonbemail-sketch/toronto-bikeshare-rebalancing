@@ -545,7 +545,10 @@ reruns the comparison with the missing riders added back. Script:
 **Measured: stations run out every morning.** This comes straight from the
 snapshots, with no replay. On working-day mornings, May–Oct 2025, the 37
 stations had no rentable bike at 7.5% of 6–10am snapshots and no free dock at
-4.8%, so one or the other 12.3% of the time. Half of station-mornings (51.6%)
+4.8%, so one or the other 12.3% of the time. Counting times with two or fewer
+bikes or docks left, it was 36.0% (25.3% with one or fewer). Low is not always
+bad, since office stations should start the morning nearly empty, so 12.3% stays
+the main measure. Half of station-mornings (51.6%)
 hit one at least once, and 34 of the 37 stations spend 5% or more of the
 morning at one. Bikes are already gone at 6am at stations that ended the night
 low, and run out again around 8:30. Docks run out after 8:30 as the office core
