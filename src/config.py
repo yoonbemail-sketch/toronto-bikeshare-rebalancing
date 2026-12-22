@@ -75,3 +75,4 @@ MOVE_DEPOT_STATIONS = (7400, 7681)  # ASSUMPTION: Polson Pier and 25 Booth Ave (
 FOCUS_TOLERANCE = 0.25          # failures per morning: levels this close to the best count as in range
 FOCUS_BIKES = 4                 # a focus station is out of range by at least this many bikes on average
 FOCUS_DAYS = 0.6                # ... and on at least this share of May-Aug mornings
+NATURAL_MIN_EMPTY = 0.08        # natural.py: average only stations with no bike this share of the morning

@@ -804,6 +804,50 @@ Results: [focus_stations.csv](outputs/tables/focus_stations.csv),
 [focus_daytime.csv](outputs/tables/focus_daytime.csv),
 [focus_morning_moves.csv](outputs/tables/focus_morning_moves.csv).
 
+### Do more bikes mean more riders?
+
+The missing-rider estimate assumes that people keep coming at the usual rate
+while a station is empty. The 2025 data allows a check, because the same station
+started some mornings with more bikes than others. Script:
+[src/natural.py](src/natural.py).
+
+**Method.** Each station's mornings are split at its median observed 6am count,
+separately for May–Aug and Sep–Oct. Pickups are adjusted for how busy the other
+stations were that morning. If the estimate is right, recorded pickups should
+rise by about as much as estimated missed pickups fall.
+
+Bay St / Wellesley St W, Sep–Oct, averages per morning, 6–10am:
+
+| | Mornings with fewer bikes (21) | Mornings with more bikes (20) |
+|---|---|---|
+| Bikes at 6am | 1.0 | 15.3 |
+| Time with no bike | 43% | 9% |
+| Recorded pickups | 29.7 | 39.4 |
+| Missed pickups (estimated) | 14.4 | 6.1 |
+| Total | 44.1 | 45.5 |
+
+Average change from fewer to more bikes, at the 16 stations with no bike at least
+8% of the time (± standard error across stations):
+
+| | May–Aug | Sep–Oct |
+|---|---|---|
+| Recorded pickups | +4.4 ± 0.5 | +4.2 ± 0.7 |
+| Missed pickups (estimated) | −3.3 ± 0.3 | −3.9 ± 0.5 |
+| Total | +1.0 ± 0.5 | +0.3 ± 0.6 |
+
+- **More bikes went with more recorded rides,** at all 16 stations in May–Aug and
+  15 of 16 in Sep–Oct. This part is measured, not estimated.
+- **The rise is about the size the estimate predicts,** slightly larger in
+  May–Aug. Total demand stays close to level, so the extra rides look like
+  riders who would otherwise have been missed.
+- **What this does not show.** The mornings were not chosen at random: the
+  operator may leave more bikes when it expects more riders. It also cannot show
+  whether new riders would come over months if a station became reliable. Only a
+  trial could.
+
+Results: [natural_stations.csv](outputs/tables/natural_stations.csv),
+[natural_summary.csv](outputs/tables/natural_summary.csv).
+
 ### What an operator could take from this
 
 1. **Set station-specific targets from history, not a uniform fill level.**

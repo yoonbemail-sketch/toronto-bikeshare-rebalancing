@@ -18,6 +18,7 @@ $PY snapshots.py  # Phase 4: observed station counts for 2025 (926 MB archive, d
 $PY observed.py   # Phase 4: validate the replay; compare plans with what the operator did
 $PY censored.py   # Phase 4b: time at the cap; fill in missing riders and rerun Phase 4
 $PY focus.py      # Phase 6: stations wrong almost every morning; 10-20 extra bikes a night
+$PY natural.py    # Phase 6b: do more bikes at 6am mean more recorded pickups?
 $PY moves.py      # Phase 5: operator moves from bike IDs; station ledger; checks vs snapshots
 $PY moves_web.py  # Phase 5: data for the interactive map (outputs/web/rebalancing_map.html)
 $PY solver_check.py  # HiGHS vs Gurobi on a sample (skipped if Gurobi is absent)

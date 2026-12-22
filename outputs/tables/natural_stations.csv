@@ -1,0 +1,149 @@
+period,station_id,name,start,bikes_6am,empty_share,recorded_pickups,missed_pickups,total_pickups,mornings,often_empty
+May-Aug,7000,Fort York  Blvd / Capreol Ct,fewer,30.857,0.072,37.26,3.286,40.547,28,False
+May-Aug,7000,Fort York  Blvd / Capreol Ct,more,43.25,0.014,39.006,0.468,39.474,32,False
+May-Aug,7001,Wellesley Station Green P,fewer,7.071,0.108,21.556,3.153,24.709,28,False
+May-Aug,7001,Wellesley Station Green P,more,16.379,0.029,23.753,0.816,24.569,29,False
+May-Aug,7002,St. George St / Bloor St W,fewer,0.0,0.339,16.51,4.127,20.638,21,True
+May-Aug,7002,St. George St / Bloor St W,more,5.839,0.038,19.185,1.049,20.234,31,True
+May-Aug,7006,Bay St / College St (East Side),fewer,1.333,0.195,31.824,3.155,34.979,24,True
+May-Aug,7006,Bay St / College St (East Side),more,9.087,0.003,32.975,0.128,33.104,23,True
+May-Aug,7007,College St / Huron St,fewer,0.6,0.246,17.835,3.341,21.176,25,True
+May-Aug,7007,College St / Huron St,more,4.903,0.027,20.416,0.844,21.26,31,True
+May-Aug,7016,Bay St / Queens Quay W (Ferry Terminal),fewer,3.839,0.029,16.339,0.237,16.576,31,False
+May-Aug,7016,Bay St / Queens Quay W (Ferry Terminal),more,16.667,0.0,15.302,0.0,15.302,30,False
+May-Aug,7017,Widmer St / Adelaide St W,fewer,1.677,0.292,29.031,10.773,39.804,31,True
+May-Aug,7017,Widmer St / Adelaide St W,more,6.667,0.148,33.143,7.129,40.272,30,True
+May-Aug,7018,Bremner Blvd / Rees St,fewer,6.645,0.009,9.594,0.013,9.606,31,False
+May-Aug,7018,Bremner Blvd / Rees St,more,24.312,0.0,8.638,0.0,8.638,32,False
+May-Aug,7021,Bay St / Albert St,fewer,0.357,0.124,4.12,0.157,4.277,28,False
+May-Aug,7021,Bay St / Albert St,more,16.793,0.0,4.034,0.0,4.034,29,False
+May-Aug,7030,Bay St / Wellesley St W,fewer,10.097,0.167,29.924,7.539,37.463,31,True
+May-Aug,7030,Bay St / Wellesley St W,more,26.094,0.029,36.712,1.453,38.165,32,True
+May-Aug,7033,Union Station,fewer,3.25,0.005,23.88,0.062,23.942,24,False
+May-Aug,7033,Union Station,more,11.364,0.0,24.023,0.0,24.023,22,False
+May-Aug,7038,Dundas St W / Yonge St,fewer,0.0,0.252,5.833,0.784,6.618,19,False
+May-Aug,7038,Dundas St W / Yonge St,more,9.857,0.0,6.562,0.004,6.566,28,False
+May-Aug,7043,Queens Quay W / Lower Simcoe St,fewer,2.9,0.186,12.243,3.013,15.255,30,True
+May-Aug,7043,Queens Quay W / Lower Simcoe St,more,12.516,0.0,16.034,0.0,16.034,31,True
+May-Aug,7076,York St / Queens Quay W,fewer,9.233,0.011,27.606,0.146,27.753,30,False
+May-Aug,7076,York St / Queens Quay W,more,32.5,0.0,25.962,0.0,25.962,32,False
+May-Aug,7078,College St / Major St,fewer,1.04,0.234,19.807,6.229,26.037,25,True
+May-Aug,7078,College St / Major St,more,6.433,0.061,25.844,2.312,28.156,30,True
+May-Aug,7100,Dundas St E / Regent Park Blvd,fewer,15.083,0.13,35.186,6.513,41.699,24,True
+May-Aug,7100,Dundas St E / Regent Park Blvd,more,22.323,0.075,38.197,3.293,41.49,31,True
+May-Aug,7102,Nelson St / Duncan St,fewer,3.312,0.149,17.982,2.966,20.948,32,False
+May-Aug,7102,Nelson St / Duncan St,more,18.062,0.004,23.514,0.15,23.664,32,False
+May-Aug,7123,420 Wellington St W,fewer,4.036,0.036,25.815,1.67,27.485,28,False
+May-Aug,7123,420 Wellington St W,more,10.719,0.008,29.202,0.408,29.609,32,False
+May-Aug,7168,Queens Quay / Yonge St,fewer,11.688,0.005,11.313,0.049,11.361,32,False
+May-Aug,7168,Queens Quay / Yonge St,more,34.688,0.0,9.707,0.0,9.707,32,False
+May-Aug,7217,Soho St / Queen St W,fewer,3.5,0.172,16.467,4.057,20.525,28,True
+May-Aug,7217,Soho St / Queen St W,more,11.129,0.017,24.326,0.734,25.059,31,True
+May-Aug,7246,Yonge St / Bloor St,fewer,0.677,0.138,20.75,1.701,22.451,31,True
+May-Aug,7246,Yonge St / Bloor St,more,4.684,0.014,27.087,0.561,27.649,19,True
+May-Aug,7253,John St  / Mercer St - SMART,fewer,1.643,0.225,27.363,6.325,33.688,28,True
+May-Aug,7253,John St  / Mercer St - SMART,more,7.483,0.045,31.094,1.399,32.493,29,True
+May-Aug,7260,Spadina Ave / Adelaide St W,fewer,0.643,0.077,26.903,1.335,28.238,28,False
+May-Aug,7260,Spadina Ave / Adelaide St W,more,7.5,0.003,24.795,0.18,24.975,30,False
+May-Aug,7261,Queens Quay E / Lower Sherbourne St,fewer,17.438,0.0,17.553,0.0,17.553,32,False
+May-Aug,7261,Queens Quay E / Lower Sherbourne St,more,23.207,0.0,15.221,0.0,15.221,29,False
+May-Aug,7285,Spadina Ave / Harbord St - SMART,fewer,7.613,0.11,19.961,2.876,22.838,31,False
+May-Aug,7285,Spadina Ave / Harbord St - SMART,more,21.467,0.001,22.907,0.03,22.938,30,False
+May-Aug,7324,King St W / Charlotte St,fewer,4.968,0.155,29.041,7.379,36.42,31,True
+May-Aug,7324,King St W / Charlotte St,more,16.226,0.044,36.006,2.568,38.574,31,True
+May-Aug,7391,Yonge St / Dundas Sq,fewer,1.5,0.026,11.0,0.121,11.121,30,False
+May-Aug,7391,Yonge St / Dundas Sq,more,12.259,0.0,9.233,0.0,9.233,27,False
+May-Aug,7418,College Park - Yonge St Entrance,fewer,0.545,0.218,19.851,5.03,24.882,22,True
+May-Aug,7418,College Park - Yonge St Entrance,more,6.125,0.061,23.705,2.079,25.785,32,True
+May-Aug,7432,Frederick St / King St E,fewer,27.594,0.0,39.219,0.037,39.256,32,False
+May-Aug,7432,Frederick St / King St E,more,43.516,0.0,38.345,0.0,38.345,31,False
+May-Aug,7462,Richmond St E / Yonge St,fewer,2.136,0.002,18.901,0.002,18.903,22,False
+May-Aug,7462,Richmond St E / Yonge St,more,6.92,0.0,18.698,0.0,18.698,25,False
+May-Aug,7542,Queen St W / John St,fewer,3.0,0.084,20.733,1.496,22.229,32,False
+May-Aug,7542,Queen St W / John St,more,14.355,0.004,18.859,0.1,18.958,31,False
+May-Aug,7682,Bathurst St / Front St W,fewer,25.821,0.123,35.344,5.405,40.749,28,True
+May-Aug,7682,Bathurst St / Front St W,more,32.31,0.072,37.708,2.43,40.138,29,True
+May-Aug,7720,King St W / Portland St,fewer,6.567,0.082,32.126,4.079,36.205,30,False
+May-Aug,7720,King St W / Portland St,more,21.094,0.012,39.082,0.46,39.542,32,False
+May-Aug,7788,Queens Quay E / Lower Jarvis St,fewer,9.48,0.0,8.32,0.0,8.32,25,False
+May-Aug,7788,Queens Quay E / Lower Jarvis St,more,19.5,0.0,7.817,0.0,7.817,32,False
+May-Aug,7816,Bay St / Dundas St W,fewer,0.625,0.175,7.948,0.61,8.558,32,True
+May-Aug,7816,Bay St / Dundas St W,more,15.793,0.007,10.003,0.044,10.046,29,True
+May-Aug,7850,Maud St / Adelaide St W - SMART,fewer,3.5,0.251,20.147,8.307,28.454,32,True
+May-Aug,7850,Maud St / Adelaide St W - SMART,more,11.143,0.092,26.775,4.214,30.989,28,True
+May-Aug,8014,Wellington St W / Blue Jays Way,fewer,6.31,0.074,22.35,2.755,25.105,29,False
+May-Aug,8014,Wellington St W / Blue Jays Way,more,17.938,0.0,26.648,0.027,26.675,32,False
+Sep-Oct,7000,Fort York  Blvd / Capreol Ct,fewer,29.75,0.095,36.397,4.944,41.341,16,False
+Sep-Oct,7000,Fort York  Blvd / Capreol Ct,more,42.0,0.04,40.385,1.379,41.764,21,False
+Sep-Oct,7001,Wellesley Station Green P,fewer,5.667,0.306,24.85,13.472,38.322,18,True
+Sep-Oct,7001,Wellesley Station Green P,more,15.429,0.152,33.673,7.507,41.179,21,True
+Sep-Oct,7002,St. George St / Bloor St W,fewer,0.476,0.189,24.553,2.224,26.776,21,True
+Sep-Oct,7002,St. George St / Bloor St W,more,4.6,0.015,24.481,0.173,24.653,15,True
+Sep-Oct,7006,Bay St / College St (East Side),fewer,0.0,0.431,29.003,4.44,33.442,10,True
+Sep-Oct,7006,Bay St / College St (East Side),more,6.8,0.063,29.868,1.423,31.291,10,True
+Sep-Oct,7007,College St / Huron St,fewer,0.0,0.295,18.056,2.119,20.175,14,True
+Sep-Oct,7007,College St / Huron St,more,4.0,0.006,20.345,0.077,20.422,16,True
+Sep-Oct,7016,Bay St / Queens Quay W (Ferry Terminal),fewer,2.7,0.052,14.226,0.259,14.485,20,False
+Sep-Oct,7016,Bay St / Queens Quay W (Ferry Terminal),more,17.6,0.0,15.91,0.0,15.91,20,False
+Sep-Oct,7017,Widmer St / Adelaide St W,fewer,1.476,0.308,32.764,13.32,46.084,21,True
+Sep-Oct,7017,Widmer St / Adelaide St W,more,7.55,0.169,34.723,9.253,43.975,20,True
+Sep-Oct,7018,Bremner Blvd / Rees St,fewer,5.667,0.027,10.3,0.096,10.396,21,False
+Sep-Oct,7018,Bremner Blvd / Rees St,more,27.0,0.0,8.803,0.0,8.803,21,False
+Sep-Oct,7021,Bay St / Albert St,fewer,1.1,0.081,5.438,0.066,5.504,20,False
+Sep-Oct,7021,Bay St / Albert St,more,18.714,0.0,4.821,0.0,4.821,21,False
+Sep-Oct,7030,Bay St / Wellesley St W,fewer,0.952,0.426,29.656,14.435,44.091,21,True
+Sep-Oct,7030,Bay St / Wellesley St W,more,15.3,0.092,39.352,6.107,45.46,20,True
+Sep-Oct,7033,Union Station,fewer,3.0,0.005,21.587,0.044,21.632,20,False
+Sep-Oct,7033,Union Station,more,9.667,0.0,19.517,0.0,19.517,15,False
+Sep-Oct,7038,Dundas St W / Yonge St,fewer,0.0,0.142,7.223,0.242,7.465,12,False
+Sep-Oct,7038,Dundas St W / Yonge St,more,7.929,0.0,8.41,0.0,8.41,14,False
+Sep-Oct,7043,Queens Quay W / Lower Simcoe St,fewer,4.19,0.1,13.829,1.677,15.506,21,False
+Sep-Oct,7043,Queens Quay W / Lower Simcoe St,more,13.25,0.0,17.403,0.0,17.403,16,False
+Sep-Oct,7076,York St / Queens Quay W,fewer,14.952,0.0,26.449,0.0,26.449,21,False
+Sep-Oct,7076,York St / Queens Quay W,more,40.579,0.0,23.202,0.0,23.202,19,False
+Sep-Oct,7078,College St / Major St,fewer,0.278,0.343,17.724,7.79,25.514,18,True
+Sep-Oct,7078,College St / Major St,more,5.714,0.14,23.256,4.947,28.203,21,True
+Sep-Oct,7100,Dundas St E / Regent Park Blvd,fewer,16.7,0.217,33.259,11.115,44.374,20,True
+Sep-Oct,7100,Dundas St E / Regent Park Blvd,more,23.889,0.113,36.8,5.078,41.879,18,True
+Sep-Oct,7102,Nelson St / Duncan St,fewer,4.095,0.132,23.051,3.043,26.094,21,False
+Sep-Oct,7102,Nelson St / Duncan St,more,18.6,0.0,25.852,0.0,25.852,20,False
+Sep-Oct,7123,420 Wellington St W,fewer,3.19,0.039,26.922,1.855,28.778,21,False
+Sep-Oct,7123,420 Wellington St W,more,10.842,0.011,26.729,0.604,27.333,19,False
+Sep-Oct,7168,Queens Quay / Yonge St,fewer,21.381,0.0,9.232,0.0,9.232,21,False
+Sep-Oct,7168,Queens Quay / Yonge St,more,44.368,0.0,5.157,0.0,5.157,19,False
+Sep-Oct,7217,Soho St / Queen St W,fewer,3.667,0.161,21.635,4.466,26.101,21,True
+Sep-Oct,7217,Soho St / Queen St W,more,10.353,0.038,25.826,1.991,27.817,17,True
+Sep-Oct,7246,Yonge St / Bloor St,fewer,1.9,0.154,33.578,7.095,40.674,20,True
+Sep-Oct,7246,Yonge St / Bloor St,more,7.294,0.061,36.358,3.263,39.621,17,True
+Sep-Oct,7253,John St  / Mercer St - SMART,fewer,1.2,0.238,30.647,7.17,37.817,20,True
+Sep-Oct,7253,John St  / Mercer St - SMART,more,8.4,0.049,34.56,2.475,37.035,20,True
+Sep-Oct,7260,Spadina Ave / Adelaide St W,fewer,1.2,0.153,25.32,5.392,30.712,20,True
+Sep-Oct,7260,Spadina Ave / Adelaide St W,more,7.7,0.021,28.491,1.307,29.798,20,True
+Sep-Oct,7261,Queens Quay E / Lower Sherbourne St,fewer,19.667,0.0,17.797,0.0,17.797,18,False
+Sep-Oct,7261,Queens Quay E / Lower Sherbourne St,more,24.941,0.0,18.362,0.0,18.362,17,False
+Sep-Oct,7285,Spadina Ave / Harbord St - SMART,fewer,0.0,0.159,22.914,3.145,26.059,16,True
+Sep-Oct,7285,Spadina Ave / Harbord St - SMART,more,10.722,0.031,28.424,1.565,29.989,18,True
+Sep-Oct,7324,King St W / Charlotte St,fewer,8.875,0.161,30.848,8.418,39.266,16,False
+Sep-Oct,7324,King St W / Charlotte St,more,18.737,0.003,36.925,0.2,37.125,19,False
+Sep-Oct,7391,Yonge St / Dundas Sq,fewer,0.55,0.079,10.435,0.457,10.892,20,False
+Sep-Oct,7391,Yonge St / Dundas Sq,more,13.692,0.0,9.715,0.0,9.715,13,False
+Sep-Oct,7418,College Park - Yonge St Entrance,fewer,0.611,0.31,22.001,9.207,31.208,18,True
+Sep-Oct,7418,College Park - Yonge St Entrance,more,6.0,0.071,25.445,2.917,28.362,10,True
+Sep-Oct,7432,Frederick St / King St E,fewer,39.952,0.0,42.554,0.0,42.554,21,False
+Sep-Oct,7432,Frederick St / King St E,more,45.846,0.0,37.008,0.0,37.008,13,False
+Sep-Oct,7462,Richmond St E / Yonge St,fewer,2.19,0.002,21.037,0.011,21.048,21,False
+Sep-Oct,7462,Richmond St E / Yonge St,more,6.389,0.0,20.84,0.0,20.84,18,False
+Sep-Oct,7542,Queen St W / John St,fewer,2.389,0.132,26.037,3.41,29.447,18,False
+Sep-Oct,7542,Queen St W / John St,more,13.476,0.001,28.173,0.054,28.227,21,False
+Sep-Oct,7682,Bathurst St / Front St W,fewer,25.857,0.116,32.422,4.737,37.159,21,True
+Sep-Oct,7682,Bathurst St / Front St W,more,31.95,0.083,35.837,3.498,39.335,20,True
+Sep-Oct,7720,King St W / Portland St,fewer,10.381,0.045,34.823,2.191,37.014,21,False
+Sep-Oct,7720,King St W / Portland St,more,22.714,0.009,44.373,0.907,45.28,21,False
+Sep-Oct,7788,Queens Quay E / Lower Jarvis St,fewer,16.4,0.003,7.098,0.011,7.11,15,False
+Sep-Oct,7788,Queens Quay E / Lower Jarvis St,more,21.381,0.0,6.689,0.0,6.689,21,False
+Sep-Oct,7816,Bay St / Dundas St W,fewer,0.667,0.118,13.279,0.954,14.233,15,False
+Sep-Oct,7816,Bay St / Dundas St W,more,19.0,0.0,12.6,0.0,12.6,20,False
+Sep-Oct,7850,Maud St / Adelaide St W - SMART,fewer,4.125,0.174,24.532,7.346,31.878,16,True
+Sep-Oct,7850,Maud St / Adelaide St W - SMART,more,12.667,0.078,32.428,3.688,36.116,21,True
+Sep-Oct,8014,Wellington St W / Blue Jays Way,fewer,5.65,0.123,30.261,4.621,34.882,20,False
+Sep-Oct,8014,Wellington St W / Blue Jays Way,more,17.857,0.006,35.293,0.384,35.677,21,False
