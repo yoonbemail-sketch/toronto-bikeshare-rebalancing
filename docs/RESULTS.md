@@ -1064,7 +1064,7 @@ added:
   43 nights and at Wellesley Station, 300 m away, on 27 to 30. The operator brought bikes to
   Bay / Wellesley on 16 nights ([Phase 7](#other-years-and-other-stations)).
 - **A bigger van helps up to about 20 bikes.** On the same two trips, going from 10 to 20 avoids
-  8–12 more failures and going from 20 to 30 about 1 more. The real van size is not public. The
+  8–12 more failures and going from 20 to 30 about 1 more. A third trip avoids about 9 more, for two more stops. The real van size is not public. The
   operator left 20 to 26 more bikes at one station on 9 nights, so 20 looks possible.
 - **The trips are about as long.** A trip is 2.5 km in a straight line. The operator's bikes come
   from 2.2 km away (median). No route, driving time or cost is modelled here.

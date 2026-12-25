@@ -44,7 +44,8 @@ from the trip data. On recorded trips alone, the plan does not beat the operator
 
 It needs no extra stops or bikes, so it only has to beat the present routine. Bike Share Toronto
 earned about $2.19 a trip in 2025, so 13–17 fewer failures are worth at most $29–38 a morning. A
-van bigger than 20 bikes adds only about 1. I would try it on nights picked at random first.
+van bigger than 20 bikes adds only about 1, and a third trip about 9. I would try it on nights
+picked at random first.
 
 ## How sure is this?
 
