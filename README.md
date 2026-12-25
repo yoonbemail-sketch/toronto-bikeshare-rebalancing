@@ -27,14 +27,15 @@ The chart and the table are measured from station counts, with no model.
 
 **I recommend putting about 8 more bikes there the night before, taken from Queens Quay.** In
 fall 2025, two stations there started the same mornings nearly full. I simulated 10 more bikes a
-night, 8 of them to Bay / Wellesley, on 43 working days. That avoids an estimated 12–14 failed
-pickups and returns each morning, about 7%.
+night, about 8 of them to Bay / Wellesley, on 43 working days, using only what is known at 9pm.
+That avoids an estimated 10–12 failed pickups and returns each morning, about 6%.
 
 ## Is it worth it?
 
-Not as a separate van run. Bike Share Toronto earned about $2.19 a trip in 2025, so 12–14
-failures are worth $26–30 a morning at the very most. The case is to change a drop the operator
-already makes, or to value a station people can count on.
+Not as a separate van run. Bike Share Toronto earned about $2.19 a trip in 2025, so 10–12
+failures are worth $22–26 a morning at the very most. The operator brought bikes there overnight
+on 16 of the 43 nights, so the case is to make that drop bigger and regular. Only bringing the
+morning drop forward, with no extra bikes, avoids about 4.
 
 ## How sure is this?
 
@@ -42,8 +43,8 @@ already makes, or to value a station people can count on.
 | --- | --- |
 | Bay / Wellesley runs out more each fall | Measured. 95% ranges: 7–14%, 17–32%, 29–46% |
 | Starting with more bikes means less time empty | Measured in three separate falls. The mornings were not chosen at random |
-| 10 more bikes avoid 12–14 failures | Simulated, and it depends on an estimate of riders who left without a bike |
-| A full plan for all 37 stations beats the operator | **Upper estimate.** The plan was given that night's real trips, which nobody knows in advance. A version without that is [written and waiting for a rerun](docs/RESULTS.md#a-plan-without-hindsight) |
+| 10 more bikes avoid 10–12 failures | Simulated, and it depends on an estimate of riders who left without a bike |
+| A full plan for all 37 stations beats the operator | **Only if missing riders are counted.** Then it has 10% fewer failures with the same number of bikes, but makes about 13 stops instead of 4. On recorded trips alone it does not beat the operator ([details](docs/RESULTS.md#a-plan-without-hindsight)) |
 
 - **Nobody records a rider who gives up.** I estimate them from each station's usual demand, then
   check the estimate: on mornings with more bikes, recorded rides rise by about as much as the

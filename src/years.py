@@ -245,7 +245,9 @@ def main():
     s["period"] = year.astype(str) + np.select([month.between(5, 6), month.isin(config.FALL)], [" May-Jun", " Sep-Oct"], "")
     s = s[s.period.isin(["2024 Sep-Oct", "2025 May-Jun", "2025 Sep-Oct"])]
     big = s[(s.rise >= config.FILL_BLOCK) & (s.when != "other")]
-    out = big.groupby(["period", "when"]).rise.sum().unstack(fill_value=0).div(s.groupby("period").morning.nunique(), axis=0)
+    nights = s.groupby("period").morning.nunique()
+    out = big.groupby(["period", "when"]).rise.sum().unstack(fill_value=0).div(nights, axis=0)
+    out["nights"], out["nights_with_a_delivery"] = nights, big[big.when == "9pm-6am"].groupby("period").morning.nunique()
     e = daily_shares(con, f"station_id = {config.FOCUS_STATION}").merge(
         six_am(con, [config.FOCUS_STATION]), on=["station_id", "day"])
     e["period"] = e.day.dt.year.astype(str) + np.select(

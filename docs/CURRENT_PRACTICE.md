@@ -83,7 +83,8 @@ the 37 modelled downtown stations, on May–Oct 2025 working days:
 - Scored like any other policy, the operator's overnight result cut replayed
   morning failures from 60.3 (no overnight moves) to 37.9. The optimised plan at
   the same number of bikes reaches 37.3, and at 50 bikes 29.7 (RESULTS.md, Phase 4). That
-  plan had hindsight, so its lead is an upper estimate.
+  plan had hindsight. Planned with what is known at 9pm, it has 42.5 and 37.0, so on recorded
+  trips it does not beat the operator (Phase 8).
 
 The decisions (where, how many, when) are now visible in data. Van routes,
 van capacity and crew numbers still are not.

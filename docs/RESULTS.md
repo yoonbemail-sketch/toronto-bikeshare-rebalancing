@@ -4,31 +4,37 @@ The [README](../README.md) has the short version. This page keeps every phase in
 order it was done, including the results that later phases corrected. Data, assumptions
 and limits are in [METHODS.md](METHODS.md).
 
-**Read the plan's lead over the operator as an upper estimate.** Phases 3 to 4b give the
-optimised plan two advantages the operator did not have. It starts from a 6am count that
-already includes that night's real trips, and it is replayed as if no van worked after
-6am. [Phase 8](#a-plan-without-hindsight) removes both. Its code is ready, and its
-results are not in yet, because the rerun is still to be done.
+**Phases 3 to 4b flatter the plan.** They give it two advantages the operator did not have.
+It starts from a 6am count that already includes that night's real trips, and it is
+replayed as if no van worked after 6am. [Phase 8](#a-plan-without-hindsight) removes both.
+With missing riders added, the plan's lead at the same number of bikes falls from 16% to 10%.
+On recorded trips alone, the plan no longer beats the operator.
 
 ## Summary
 
-The test set is 43 held-out working-day mornings in Sep–Oct 2025, at the 37
-downtown stations that overnight repositioning can help. Each night starts from
-the station counts actually observed in 2025
-([Phase 4](#checked-against-observed-station-counts)), and every policy is
-replayed against the same real 6–10am trips, with no vans after 6am. The trip data leaves out riders
-who found a station empty or full, so the last column adds them back
-([Phase 4b](#missing-demand-how-much-and-do-the-results-hold)). It is a range,
-because what those riders did next is not recorded:
+The test set is 43 held-out working-day mornings in Sep–Oct 2025, at the 37 downtown
+stations that overnight repositioning can help. Each night starts from the station counts
+actually observed in 2025 ([Phase 4](#checked-against-observed-station-counts)), and the plan
+knows only what is known at 9pm ([Phase 8](#a-plan-without-hindsight)). Failures are failed
+pickups plus failed returns per morning, 6–10am. The trip data leaves out riders who found a
+station empty or full, so the last column adds them back
+([Phase 4b](#missing-demand-how-much-and-do-the-results-hold)). It is a range, because what
+those riders did next is not recorded:
 
-| Overnight policy (9pm–6am) | Bikes moved per night | Failed pickups + returns, 6–10am (replayed, recorded trips) | Same, with missing riders added back |
-|---|---|---|---|
-| No overnight moves | 0 | 60.3 per morning | 204–229 |
-| **What the operator actually did** | about 31 | **37.9** | **192–216** |
-| Optimised plan (MIP), same number of bikes | about 31 | 37.3 | 161–182 (−16% vs the operator) |
-| **Optimised plan (MIP)** | 50 | **29.7 (−22% vs the operator)** | **142–160 (−26%)** |
-| Rule of thumb: fill every station to 50% | 50 | 73.8 (worse than no moves) | 204–230 (no better than no moves) |
+| Overnight policy (9pm–6am) | Bikes moved | Stops | Recorded trips only, no morning moves | Missing riders added, operator's morning moves replayed |
+|---|---|---|---|---|
+| No overnight moves | 0 | 0 | 60.3 | 181–202 |
+| **What the operator actually did** | about 31 | about 4 | **37.9** | **169–188** |
+| **Plan (MIP), at most the operator's bikes** | about 27 | about 13 | 42.5 (+12%, worse) | **152–169 (−10%)** |
+| Plan (MIP), at most the operator's bikes and stops | about 23 | about 4 | 42.9 (+13%, worse) | 157–175 (−7%) |
+| Plan (MIP), up to 50 bikes | about 43 | about 18 | 37.0 (−2%, level) | 140–154 (−17% to −18%) |
 
+Filling every station to 50% is worse than doing nothing on recorded trips (73.8 with 50 bikes
+moved) and no better with missing riders added (Phase 4b).
+
+- **The case for the plan rests on the missing riders.** Recorded trips lean toward the
+  operator, because they are the rides that worked under what it did. With missing riders added,
+  the plan does better, but it also makes three times as many stops.
 - **Bay St / Wellesley St W runs short, and it is getting worse.** Between 6 and
   10am it had no bike 10% of the time in fall 2024, 24% in fall 2025 and 37% in
   fall 2026. In all three falls, mornings that started with 10 or more bikes ran
@@ -38,8 +44,9 @@ because what those riders did next is not recorded:
   2025.** Stations on Queens Quay held far too many bikes at 6am and Bay St /
   Wellesley St W far too few (a median of 5). The operator added about 21 bikes
   there between 6 and 10am, and it still had no bike 24% of that time. Moving 10
-  more bikes overnight is estimated to avoid 12–14 failures a morning (−7%), with
-  the operator's morning moves replayed and missing riders added back. Recorded
+  more bikes overnight, picked with what is known at 9pm, is estimated to avoid 10–12
+  failures a morning (−6%), with the operator's morning moves replayed and missing riders
+  added back. Recorded
   trips alone cannot confirm this ([Phase 6](#which-stations-to-fix-first)).
 - **Half of all station-mornings run out of bikes or docks.** Measured
   straight from the 2025 station snapshots, with no model: the 37 stations had
@@ -50,8 +57,8 @@ because what those riders did next is not recorded:
 - **The trip data misses about 190 riders a morning, and adding them back
   favours the plan.** About 112 pickups and 80 returns per
   test morning are missing, 10% on top of the recorded ones. With them added
-  back, the plan beats the operator on all 43 mornings with the same number of
-  bikes (an upper estimate, see the top of this page), and each station's best starting level hardly changes (correlation
+  back, the plan beats the operator on 39 of 43 mornings with the same number of
+  bikes, and each station's best starting level hardly changes (correlation
   0.94–0.95 with recorded trips). Replayed failure counts on recorded trips are about
   five times too low, so compare policies, not absolute counts.
 - **The replay matches real station counts.** Started from the observed 6am
@@ -59,16 +66,14 @@ because what those riders did next is not recorded:
   the time: 98.9% in the first hour, falling to 78.0% in the fourth as
   unrecorded changes such as daytime van moves build up. Guessing that the count
   never changes after 6am is right 41% of the time, and 18% in the fourth hour.
-- **On recorded trips, the plan only ties the operator with the same number of
-  bikes** (37.3 vs 37.9, better on 21 of 43 mornings), and beats it on 33 of 43
-  with 50 bikes a night. The 50-bike lead is 8.2 failures a morning, with a 95%
-  range of 5.3 to 11.2. The tie is 0.6, with a range from 3.1 better to 2.0 worse
-  ([checks_intervals.csv](../outputs/tables/checks_intervals.csv)). Those ranges
-  cover day-to-day variation, not the two advantages above. Recorded trips show little gain beyond about 50 bikes.
-  With the missing riders added back, the plan wins every morning at that
-  effort and failures keep falling up to 100 bikes, the largest budget tested
-  (−39% to −41% vs the operator). The 50-bike ceiling partly comes from
-  demand the trip data hides.
+- **On recorded trips alone, the plan does not beat the operator.** With at most the
+  operator's number of bikes it has 4.6 more failures a morning (95% range 1.4 to 7.6). With
+  up to 50 bikes it is level (0.9 fewer, range from 4.6 fewer to 2.7 more). Phase 4's earlier
+  figures, a tie at the operator's number of bikes and 22% fewer failures with 50, came from
+  hindsight.
+- **How many bikes to move is still open.** Recorded trips show little gain beyond about 50
+  bikes. With missing riders added, failures keep falling up to 100, the largest budget tested
+  (Phase 4b, with hindsight). The 50-bike ceiling partly comes from demand the trip data hides.
 - **Phase 3's simulated starting state was off.** Without station counts,
   Phase 3 simulated the 6am state. It was within 3 bikes of the observed count
   on only 44% of station-mornings, and its baseline (73.7 failures) and
@@ -223,7 +228,7 @@ and [Phase 8](#a-plan-without-hindsight) uses both.
 
 The failure curves never use the test mornings. The starting count does: step 1 replays
 that night's real trips, which a planner could not know at 9pm.
-[Phase 8](#a-plan-without-hindsight) replaces it with a forecast.
+[Phase 8](#a-plan-without-hindsight) replaces it with a forecast, from the observed counts.
 
 > These Phase 3 results start from a *simulated* 6am state, because the open
 > data has no station counts. [Phase 4](#checked-against-observed-station-counts)
@@ -432,13 +437,14 @@ shows that the operator's morning moves cut its failures from 192–216 to 169�
 | Optimised, same number of bikes as the operator | 31 | 21.8 | 15.5 | 37.3 | 21 |
 | Optimised | 25 | 23.7 | 15.4 | 39.1 | 19 |
 | Optimised | 50 | 15.3 | 14.4 | 29.7 | 33 |
-| Optimised | 75 | 13.2 | 15.6 | 28.8 | 33 |
+| Optimised | 75 | 13.2 | 15.7 | 28.9 | 33 |
 | Optimised | 100 | 13.7 | 18.4 | 32.2 | 28 |
 | Fill to 50% rule | 50 | 48.6 | 25.3 | 73.8 | 2 |
 
 - **The operator's overnight work pays off:** from 60.3 to 37.9 failures per
   morning.
-- **With the same number of bikes, the plan only ties it.** The plan gains by moving more:
+- **With the same number of bikes, the plan only ties it,** even with hindsight. Without it,
+  the plan is 12% worse ([Phase 8](#a-plan-without-hindsight)). The plan gains by moving more:
   with 50 bikes it reaches 29.7 (−22%). 75 bikes adds little and 100 is worse,
   because the plan fits May–Aug patterns that don't fully hold in Sep–Oct. From
   observed states, the diminishing-returns point is about 50 bikes, not 75 as in
@@ -574,8 +580,8 @@ places.
   operator on only 13 of 43 mornings.
 - **Recorded trips understated the plan.** With the operator's number of bikes the
   plan only tied it on recorded trips; with the missing riders it wins on every
-  test morning, by about 16%. That is an upper estimate until
-  [Phase 8](#a-plan-without-hindsight) is run.
+  test morning, by about 16%. [Phase 8](#a-plan-without-hindsight) takes out the hindsight and
+  adds the operator's morning moves: the lead falls to 10%, on 39 of 43 mornings.
 - **The 50-bike ceiling does not hold.** On recorded trips, gains stop at about
   50 bikes. Filled in, failures keep falling to 100 bikes, the largest budget
   tested. Part of this may come from the fill-in itself: the plan learns from
@@ -703,16 +709,15 @@ and [Phase 7](#other-years-and-other-stations) finds emptier stations outside th
 [src/focus.py](../src/focus.py).
 
 **Method.** A station's best range is every 6am level whose expected failures,
-from the May–Aug mornings, are within 0.25 of the lowest. It assumes nobody adds bikes
-after 6am, so it is higher than a station needs if the operator tops it up during the
-rush, as it does at Bay St / Wellesley St W. A station is picked if
+from the May–Aug mornings, are within 0.25 of the lowest. It assumes nobody moves bikes
+after 6am; adding the operator's morning moves changes it little (below). A station is picked if
 it was outside that range in the same direction on at least 60% of May–Aug
 mornings, by 4 bikes or more on average. That gives four stations with too many
 bikes and three with too few. On each Sep–Oct test morning, bikes are then moved
 one at a time from the first group to the second, starting from the count the
 operator really left at 6am.
 
-| Station | Role | Median bikes at 6am, Sep–Oct | Best range if nobody adds bikes after 6am | Mornings outside it (too many / too few) | Net change with 10 extra bikes |
+| Station | Role | Median bikes at 6am, Sep–Oct | Best range if nobody moves bikes after 6am | Mornings outside it (too many / too few) | Net change with 10 extra bikes |
 |---|---|---|---|---|---|
 | Queens Quay E / Lower Jarvis St | too many | 20 | 2–7 | 98% / 0% | −2.3 |
 | York St / Queens Quay W | too many | 26 | 3–9 | 91% / 0% | −2.1 |
@@ -728,16 +733,44 @@ Wellesley St W. Leaving those out, as Phases 3 and 4 do, overstates what extra
 overnight bikes add, so they are replayed here. Failed pickups + returns per
 morning, 43 test mornings, each move placed midway between its two snapshots:
 
-| Extra bikes moved overnight | Filled in, nothing removed | Filled in, moved from nearby | Recorded trips |
-|---|---|---|---|
-| 0 | 188.3 | 168.6 | 12.6 |
-| 10 | 174.8 (−7%) | 156.8 (−7%) | 11.9 |
-| 20 | 166.5 (−12%) | 150.5 (−11%) | 12.3 |
+| Overnight change, on top of the operator | Bikes really moved | Filled in, nothing removed | Filled in, moved from nearby | Mornings better |
+|---|---|---|---|---|
+| None | 0 | 188.4 | 168.7 | |
+| **10 more bikes, picked at 9pm** | 9.4 | **176.4 (−6%)** | **158.6 (−6%)** | **43 / 43** |
+| 20 more bikes, picked at 9pm | 17.4 | 170.5 (−9%) | 155.0 (−8%) | 43 / 43 |
+| 10 more bikes, the same order every night | 9.0 | 177.6 (−6%) | 159.9 (−5%) | 43 / 43 |
+| 10 more bikes, picked from the real 6am count | 10 | 174.9 (−7%) | 156.9 (−7%) | 43 / 42 |
+| The same, without the Ferry Terminal | 10 | 174.9 (−7%) | 157.0 (−7%) | 43 / 42 |
+| **No extra bikes: part of the morning delivery to Bay St / Wellesley St W comes before 6am** | 8.2 | 184.4 (−2%) | 164.8 (−2%) | 29 / 29 |
 
-With 10 extra bikes, 12–14 failures are avoided wherever in the gap the moves are
-placed, and 42–43 of 43 mornings improve. Recorded trips show almost no gain
-(0.4–1.4), and could not: they are the trips that succeeded under exactly those
-moves. So the gain rests on the estimate of missing riders.
+- **Ten more bikes avoid 10–12 failures a morning** (95% ranges 8.7–11.5 and 10.5–13.4). They
+  are picked at 9pm from the count then plus each station's average overnight change, so
+  nothing in them needs hindsight. Picking from the real 6am count, which nobody has the night
+  before, gives 12–14.
+- **A drop that is only earlier is not enough.** Bringing about 8 of the operator's own
+  morning bikes forward avoids about 4 failures. The gain needs more bikes, not only an
+  earlier van.
+- **The rule can be simple.** The same moves every night, fixed in advance from May–August, keep
+  most of the gain.
+- **The Ferry Terminal is not needed.** Leaving it out changes the result by 0.1.
+- **Recorded trips show almost no gain** (0.8 failures, 95% range 0.4–1.3), and could not: they are the
+  trips that succeeded under exactly those moves. So the gain rests on the estimate of missing
+  riders.
+
+**The best starting level hardly depends on the morning moves.** The operator adds about 21
+bikes to Bay St / Wellesley St W during the rush, but counting them barely lowers how many it
+needs at 6am. Best range on the Sep–Oct mornings, over both versions of missing riders:
+
+| Station | Usual bikes at 6am | Without morning moves | With the operator's morning moves |
+|---|---|---|---|
+| Queens Quay E / Lower Jarvis St | 20 | 0–3 | 1–4 |
+| Queens Quay / Yonge St | 40 | 1–18 | 1–18 |
+| York St / Queens Quay W | 26 | 2–13 | 2–14 |
+| Bay St / Wellesley St W | 5 | 29–31 | 26–31 |
+
+The morning bikes lower the cost of a bad start more than they move the best one: at its usual
+5 bikes the station has 10–13 failures a morning with them and 18–24 without, against about 1
+from its best level. Eight more bikes fix part of that, not all of it.
 
 **Without morning moves,** as in Phase 4:
 
@@ -754,8 +787,8 @@ moves. So the gain rests on the estimate of missing riders.
   Spadina Ave / Harbord St, College Park and Wellesley Station as short of bikes, and
   neither King St W station. A plan that learns from recent weeks would follow this;
   Phase 8 tests one.
-- **Leave the Ferry Terminal out.** It gives about 1 of the 10 bikes, and it is the one
-  donor that runs short later: in fall 2025 it had no bike 12% of the time after 7pm. The
+- **Leave the Ferry Terminal out.** It gives about 1 of the 10 bikes, leaving it out costs
+  nothing, and it is the one donor that runs short later: in fall 2025 it had no bike 12% of the time after 7pm. The
   other three had no bike less than 2% of the time in every part of the day
   ([years_time_of_day.csv](../outputs/tables/years_time_of_day.csv)).
 - **The operator already knows about Bay St / Wellesley St W:** it tops it up
@@ -763,32 +796,28 @@ moves. So the gain rests on the estimate of missing riders.
   before.
 - **What this does not show.** The stations come from May–Aug data only, but the
   60% and 4-bike cut-offs were set after a first look at Sep–Oct, so read the
-  result as a strong lead, not a clean test. The 10 moves are picked each night from
-  the real 6am count, which nobody has the night before. Van time and cost are not
+  result as a strong lead, not a clean test. Van time and cost are not
   modelled, and the operator may have reasons to keep bikes on the waterfront.
-- **A small double count.** When a delivery fell between the last snapshot before 6am and
-  the first one after it, the replay above could count it twice: in the 6am count and
-  again as a morning move. [src/focus.py](../src/focus.py) no longer does. The tables here
-  are from before that fix. At most about 50 of the 1,580 station-mornings are affected, and
-  the rerun will show by how much.
+- **A small double count, now fixed.** When a delivery fell between the last snapshot before
+  6am and the first one after it, the replay could count it twice: in the 6am count and again
+  as a morning move. That was 5 deliveries and 24 bikes over 43 mornings, and fixing it moved
+  the results by 0.1.
 
 **Is it worth it?** Van and staff costs are not public, but there is an upper limit on the
 fares. Bike Share Toronto earned $17.1 million on 7.8 million trips in 2025
 ([annual report](https://parking.greenp.com/app/uploads/2026/06/TPA_2025_Annual_Report.pdf)),
-about $2.19 a trip. If every avoided failure were a lost trip, 12–14 of them are worth $26–30
+about $2.19 a trip. If every avoided failure were a lost trip, 10–12 of them are worth $22–26
 a morning. Most morning riders are members, who bring in less per trip, so the real figure is
-lower. That is unlikely to pay for a separate van run. The case is to change a drop the
-operator already makes, or to value a station people can rely on.
-
-**Ready to run: three more checks** (`focus_variants.csv` and `focus_ranges.csv`, waiting for
-the rerun). Without the Ferry Terminal; with one fixed order for every night, decided in
-advance; and with 10 of the morning's own bikes arriving before 6am instead, so no extra
-bikes are needed. The best range is also worked out again with the morning moves included.
+lower. That is unlikely to pay for a separate van run. The operator brought
+bikes to Bay St / Wellesley St W overnight on 16 of the 43 nights, so the case is to make that
+drop bigger and regular, or to value a station people can rely on.
 
 Results: [focus_stations.csv](../outputs/tables/focus_stations.csv),
 [focus_results.csv](../outputs/tables/focus_results.csv), per morning:
 [focus_by_morning.csv](../outputs/tables/focus_by_morning.csv), with morning moves:
 [focus_daytime.csv](../outputs/tables/focus_daytime.csv),
+[focus_variants.csv](../outputs/tables/focus_variants.csv),
+[focus_ranges.csv](../outputs/tables/focus_ranges.csv),
 [focus_morning_moves.csv](../outputs/tables/focus_morning_moves.csv).
 
 ### Do more bikes mean more riders?
@@ -882,8 +911,11 @@ about 18 bikes to this station overnight and 2 during the rush, and the station 
 of the time. In September–October it brought 7 overnight and 15 during the rush, and the
 station was empty 24% of the time. That looks like a case for delivering earlier. But fall
 2024 had the same split as fall 2025 (7 and 16) and the station was empty only 10% of the time.
-So delivering earlier is worth testing, and the spring shows it can be done, but the counts
-don't show that timing alone caused the rise. (Deliveries are rises of 5 or more bikes between
+So the counts don't show that timing alone caused the rise. The simulation agrees: bringing
+part of the morning delivery forward, with no extra bikes, avoids about 4 failures a morning,
+against 10–12 for 10 extra bikes ([Phase 6](#which-stations-to-fix-first)). The operator delivered
+overnight on 23 of 42 nights in fall 2024, 34 of 42 in spring 2025 and 16 of 43 in fall 2025.
+(Deliveries are rises of 5 or more bikes between
 two snapshots, not adjusted for rides:
 [years_deliveries.csv](../outputs/tables/years_deliveries.csv).)
 
@@ -933,32 +965,67 @@ Results: [years_stations.csv](../outputs/tables/years_stations.csv),
 
 ### A plan without hindsight
 
-**Status: the code is written and tested, and the results are waiting for a full rerun.** No
-number from this phase is quoted anywhere yet. Script: [src/planner.py](../src/planner.py).
+Phases 3 to 4b let the plan see that night's real trips and replayed mornings without vans.
+This phase takes both away. Script: [src/planner.py](../src/planner.py).
 
-A plan "known at 9pm" uses only the bikes and docks at 9pm, each station's average overnight
-change over the last 20 working nights, and failure curves from mornings that had already
-happened. Its moves are then applied to the counts that were really there at 6am, and each
-morning is replayed with the operator's own 6–10am moves. It is scored beside:
+**Method.** A plan "known at 9pm" uses only the bikes and docks at 9pm, each station's average
+overnight change over the last 20 working nights, and failure curves from May–August mornings.
+Its moves are then applied to the counts that were really there at 6am, and each morning is
+replayed with the operator's own 6–10am moves. [Tests](../tests/test_no_hindsight.py) change
+everything after 9pm and check that the forecast stays the same.
 
-- the plan with hindsight, as in Phases 4 and 4b, to show how much the hindsight was worth;
-- a version that learns from the last 40 working mornings instead of May–August, to follow the
-  season;
-- a version limited to the number of stops the operator made that night, and a sweep of costs
-  per stop.
+**The result depends on whether missing riders are counted.** Failures per morning, with the
+change against the operator:
 
-Expect the plan's lead to shrink. The direction is clear from Phase 6, where adding the morning
-moves cut the operator's failures by about 12%. The size is not known until the rerun.
+| Policy | Stops | Recorded trips, no morning moves | Missing riders added, morning moves replayed | Mornings better (same column) |
+|---|---|---|---|---|
+| What the operator did | 4 | 37.9 | 169–188 | |
+| At most the operator's bikes, with hindsight | 12–13 | 37.9 (level) | 143–159 (−15%) | 43 / 43 |
+| **At most the operator's bikes, known at 9pm** | 13 | **42.5 (+12%)** | **152–169 (−10%)** | 39 / 39 |
+| At most the operator's bikes and stops, known at 9pm | 4 | 42.9 (+13%) | 157–175 (−7%) | 34 / 33 |
+| Up to 50 bikes, with hindsight | 18 | 30.0 (−21%) | 127–140 (−25% to −26%) | 43 / 43 |
+| **Up to 50 bikes, known at 9pm** | 18 | **37.0 (−2%)** | **140–154 (−17% to −18%)** | 42 / 42 |
+
+- **Hindsight was worth more than the morning moves.** At the operator's number of bikes, adding
+  the morning moves alone leaves the plan's lead at 15%. Taking away the hindsight as well brings
+  it to 10%.
+- **With missing riders added, the lead is larger than day-to-day noise.** It is 12 to 25 failures
+  a morning at the operator's number of bikes, and 24 to 40 with up to 50 (95% ranges over
+  mornings, both versions).
+- **On recorded trips alone, the plan does not beat the operator.** It has 1.4 to 7.6 more
+  failures at the operator's number of bikes, and is level with up to 50. Those trips lean toward
+  the operator, because they are the rides that worked under what it did.
+- **One comparison to leave alone:** recorded trips with the morning moves replayed. The operator
+  has 12.6 failures there and the plan 24.3. Those are the trips that succeeded under exactly
+  those moves, so the comparison is stacked for the operator.
+- **The plan makes about 13 stops, the operator 4.** Held to the operator's stops, its lead is
+  7%. A small cost per stop helps: at half a failure per stop, the 50-bike plan drops from about
+  18 stops to 12 and loses at most 0.6 failures. This is where the integer program is needed.
+- **The nights are hard to forecast.** The 9pm forecast misses by 134 bikes a night over 37
+  stations, 3.6 each. Assuming no change overnight misses by 164.
+- **Learning from recent weeks helps a little.** Curves from the last 40 working mornings instead
+  of May–August lower the plan's failures by about 2 to 3 a morning. (One small piece of
+  hindsight is left in this version, worth 0.4 or less: see the note in
+  [src/planner.py](../src/planner.py).)
+- **What the ranges leave out.** Both versions use the same estimate of missing riders. If it is
+  off, every figure with missing riders moves with it.
+
+Results: [planner_results.csv](../outputs/tables/planner_results.csv), per morning:
+[planner_by_morning.csv](../outputs/tables/planner_by_morning.csv), costs per stop:
+[planner_stops.csv](../outputs/tables/planner_stops.csv), forecast errors:
+[planner_forecast.csv](../outputs/tables/planner_forecast.csv).
 
 ### What an operator could take from this
 
 1. **Start with Bay St / Wellesley St W.** Put about 8 more bikes there before 6am, taken from
    Queens Quay / Yonge St, York St and Lower Jarvis St. The test also sent about one bike a night
-   to each of two King St W stations. All 10 together are estimated to avoid 12–14 failures a
-   morning. Change a drop the van already makes: the gain is too small to pay for a new run.
+   to each of two King St W stations. All 10 together are estimated to avoid 10–12 failures a
+   morning. Make the overnight drop there bigger and regular: the gain is too small to pay for a
+   new run, and only bringing the morning drop forward gives about 4.
 2. **Set targets station by station, not one fill level for all.** Filling every station to half
    is no better than doing nothing. How many bikes to move in total is the least certain number
-   here: 50 a night looks better than 31, and that is an upper estimate until Phase 8 is run.
+   here: up to 50 a night looks better than 31 only once missing riders are added, and it takes
+   about 18 stops instead of 4.
 3. **Three stations need a daytime answer, and get one.** King/Bay, Temperance
    St and Front/Bay receive several times their dock count every morning, which
    no overnight plan can fix. The 2025 counts show staff clearing about 470

@@ -79,8 +79,8 @@ Each issue is handled in [src/clean.py](../src/clean.py) and counted in
    top of what the operator did.
 9. **Other years and other stations (Phase 7):** check the finding in fall 2024 and
    fall 2026, and measure every downtown station, with station counts alone.
-10. **A plan without hindsight (Phase 8, waiting for a rerun):** build the full plan from
-    what is known at 9pm, and replay it with the operator's morning moves.
+10. **A plan without hindsight (Phase 8):** build the full plan from what is known at 9pm, and
+    replay it with the operator's morning moves.
 
 The full plan, with the formulations in mathematical notation, is in
 [docs/PLAN.md](PLAN.md). How Bike Share Toronto rebalances today, and how
@@ -166,10 +166,12 @@ Every number in this table is set in [src/config.py](../src/config.py) and can b
   pickup at the neighbouring station, which takes a bike it would otherwise
   have kept. Likewise, a rider turned away from a full dock leaves the bike at a
   neighbour, and that extra return is not added there.
-- **The plan has had hindsight so far.** In Phases 3 to 4b the plan starts from a count that
-  includes that night's real trips, and no vans run after 6am in the replay. Both help the
-  plan, so its lead over the operator is an upper estimate until
-  [Phase 8](RESULTS.md#a-plan-without-hindsight) is run.
+- **Phases 3 to 4b have hindsight.** Their plan starts from a count that includes that night's
+  real trips, and no vans run after 6am in the replay. Both help the plan. Quote
+  [Phase 8](RESULTS.md#a-plan-without-hindsight) when comparing with the operator.
+- **The operator's morning moves stay fixed.** Phases 6 and 8 replay them as they happened, though
+  a crew would react to a different start. A van can then load a bike that the plan already
+  took, about one a morning more than under the operator.
 - **Only 6–10am is scored.** Nothing counts what a move does to the rest of the day.
   [Phase 7](RESULTS.md#other-years-and-other-stations) checks the donor stations' afternoons
   and evenings from the counts.
@@ -232,13 +234,14 @@ When Gurobi is available, [src/solver_check.py](../src/solver_check.py) solves a
 sample with both solvers. HiGHS and Gurobi reached the same optimal objective on
 24/24 overnight instances and 3/3 routing instances
 ([solver_check.csv](../outputs/tables/solver_check.csv)). When two plans tie on
-expected failures, the solvers may pick different ones, so per-morning results can
-differ by a fraction of a failure.
+expected failures, the solvers may pick different ones. A full rerun on the pinned versions
+returned another equally good plan in 60 of 989 cases: single mornings moved by 1 to 5
+failures, and no average by more than 0.3.
 
 The first run downloads about 1.6 GB, of which 1.3 GB is the station-count
-archive for Phases 4 and 7. The full pipeline takes about 15 minutes,
-most of it the wide-network evaluation, plus Phase 8, which has not been timed on real
-data. The archive's maintainer refreshes the
+archive for Phases 4 and 7. Before Phases 7 and 8 were
+added, the full pipeline took about 15 minutes, most of it the wide-network evaluation.
+The archive's maintainer refreshes the
 file daily; its 2025 rows are history and should not change, but if they were
 corrected, Phase 4 numbers could move slightly.
 
