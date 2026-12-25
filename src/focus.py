@@ -21,11 +21,14 @@ the 2025 operation, not a replacement. No van route or cost is modelled. With th
 operator's morning moves in, recorded trips alone cannot show a gain: they are the
 trips that succeeded under exactly those moves.
 
-5. Three checks on step 4, all with the operator's morning moves replayed:
+5. Checks on step 4, all with the operator's morning moves replayed. Step 3 picks its
+   moves from the real 6am count, which nobody has the night before. Two versions don't:
+     picked at 9pm                the 10 (or 20) moves are picked from the 9pm count plus the average
+                                  overnight change, operator included, of the last
+                                  FORECAST_NIGHTS nights, then applied to the real counts;
+     same order every night       the 10 moves are fixed once, from May-Aug mornings.
+   The other two:
      without the Ferry Terminal   that donor runs short of bikes in the evening;
-     same order every night       step 3 picks its moves from the real 6am count, which
-                                  nobody has the night before. Here the 10 moves are
-                                  fixed once, from May-Aug mornings;
      earlier, not more            10 of the bikes the operator brings to Bay / Wellesley
                                   that morning arrive before 6am instead. No extra bikes.
 6. The best 6am range with the operator's morning moves replayed. The range in step 1
@@ -33,7 +36,7 @@ trips that succeeded under exactly those moves.
 
 Outputs: outputs/tables/focus_stations.csv, focus_results.csv, focus_by_morning.csv,
 focus_daytime.csv, focus_daytime_by_morning.csv, focus_morning_moves.csv,
-focus_variants.csv, focus_ranges.csv
+focus_variants.csv, focus_variants_by_morning.csv, focus_ranges.csv
 """
 import numpy as np
 import pandas as pd
@@ -231,7 +234,14 @@ def earlier(ops, station, n, y, cap):
     return {**ops, station: moves}, y
 
 
-def variants(st, ev, snap, trips, test, plans, filled, curve, levels, donors, receivers, moves, n=10):
+def picked_at_9pm(nights, day, curve, donors, receivers, n):
+    """The n extra moves as they could have been picked at 9pm. Returns {station: change}."""
+    guess = O.forecast(nights, day, end="observed_6am")
+    states = extra_moves(curve, nights[day].usable_9pm, guess, donors, receivers)
+    return states[min(n, len(states) - 1)] - guess
+
+
+def variants(st, ev, snap, trips, test, plans, filled, curve, levels, donors, receivers, moves, nights, n=10):
     """Step 5, midway timing. One row per morning, version of demand and variant."""
     w = ev[ev.station_id.isin(st.index)]
     order = nightly_order(curve, levels, donors, receivers, n)
@@ -245,8 +255,10 @@ def variants(st, ev, snap, trips, test, plans, filled, curve, levels, donors, re
         cases = {
             "What the operator did": (ops, base),
             "10 more bikes, picked from the 6am count": (ops, states[min(n, len(states) - 1)]),
-            "Same, without the Ferry Terminal": (ops, without[min(n, len(without) - 1)]),
-            "Same order every night": (ops, carry_out(base, cap, order)),
+            "10 more bikes, picked at 9pm": (ops, carry_out(base, cap, picked_at_9pm(nights, day, curve, donors, receivers, n))),
+            "20 more bikes, picked at 9pm": (ops, carry_out(base, cap, picked_at_9pm(nights, day, curve, donors, receivers, 2 * n))),
+            "10 more bikes, same order every night": (ops, carry_out(base, cap, order)),
+            "Picked from the 6am count, without the Ferry Terminal": (ops, without[min(n, len(without) - 1)]),
             "Earlier, not more": earlier(ops, config.FOCUS_STATION, n, base, cap),
         }
         for version in C.VERSIONS:
@@ -278,21 +290,26 @@ def summarise_variants(res):
 # --- 6. Best range with the operator's morning moves ----------------------------------
 def ranges_with_moves(st, ev, snap, trips, test, filled, moves):
     """Best 6am range on the Sep-Oct mornings, with and without the operator's own morning
-    moves replayed, on filled-in demand. It describes those mornings, so it is a label for
-    the observed counts and not a tested target."""
-    usable = pd.DataFrame({d: O.state_at(snap, trips, d + 6 * H).usable for d in test}).median(axis=1).round().astype(int)
+    moves replayed, and the failures at the usual (median) start. It describes those
+    mornings, so it is a label for the observed counts and not a tested target. On recorded
+    trips the range leans toward what the operator did: those trips succeeded under it."""
+    six = {d: O.state_at(snap, trips, d + 6 * H) for d in test}
+    usable, usual = (pd.DataFrame({d: s[c] for d, s in six.items()}).median(axis=1).round().astype(int)
+                     for c in ("usable", "bikes"))
+    demand = {"Recorded": {d: [recorded_morning(ev, d)] for d in test}, **filled}
     ops = {d: moves_by_station(moves, d, 0.5) for d in test}
     none = (np.array([], "datetime64[ns]"), np.array([], int))
     rows = []
     for i in st.index:
         cap, y = int(usable[i]), np.arange(int(usable[i]) + 1)
-        for version in C.VERSIONS[1:]:
+        for version in C.VERSIONS:
             for label, use in (("without morning moves", False), ("with morning moves", True)):
                 g = np.mean([failures_with_moves(*e.get(i, none), ops[d].get(i, []) if use else [], cap, y)
-                             for d in test for e in filled[version][d]], axis=0)
+                             for d in test for e in demand[version][d]], axis=0)
                 good = np.flatnonzero(g <= g.min() + config.FOCUS_TOLERANCE)
                 rows.append(dict(station_id=i, name=st.name[i], version=version, replay=label, usable=cap,
-                                 best_low=good.min(), best_high=good.max(), failures_at_best=g.min()))
+                                 best_low=good.min(), best_high=good.max(), failures_at_best=g.min(),
+                                 usual_start=min(int(usual[i]), cap), failures_at_usual=g[min(int(usual[i]), cap)]))
     return pd.DataFrame(rows)
 
 
@@ -353,15 +370,18 @@ def main():
 
     print("With the operator's own 6-10am moves replayed")
     day_out, day_moves, by_morning, moves = daytime_check(st, ev, snap, trips, test, plans, timed)
-    by_morning.round(2).to_csv(config.TABLES / "focus_daytime_by_morning.csv", index=False)
+    by_morning.round({"failures": 2}).to_csv(config.TABLES / "focus_daytime_by_morning.csv", index=False)
     day_out.to_csv(config.TABLES / "focus_daytime.csv")
     day_moves.to_csv(config.TABLES / "focus_morning_moves.csv", index_label="station_id")
     print(day_out.to_string())
     print(day_moves.loc[per.index[per.role != ""]].to_string())
 
     print("Checks on the 10-bike test")
-    v = summarise_variants(variants(st, ev, snap, trips, test, plans, timed, curve,
-                                    start_levels(st, snap, trips, curve, train), donors, receivers, moves))
+    nights = {d: O.overnight(st, snap, trips, d) for d in days[cov[days].values]}
+    v = variants(st, ev, snap, trips, test, plans, timed, curve,
+                 start_levels(st, snap, trips, curve, train), donors, receivers, moves, nights)
+    v.round({"failures": 2}).to_csv(config.TABLES / "focus_variants_by_morning.csv", index=False)
+    v = summarise_variants(v)
     v.round(2).to_csv(config.TABLES / "focus_variants.csv", index=False)
     print(v.round(1).to_string(index=False))
     ranges = ranges_with_moves(st, ev, snap, trips, test, timed, moves)

@@ -17,8 +17,13 @@ The planned moves are then applied to the counts that were really there at 6am
 (focus.carry_out: a van can't load bikes that aren't there), and each morning is replayed
 with and without the operator's own 6-10am moves.
 
-The operator's morning moves are kept as they were for every policy. They answered the
-start the operator itself left, so if anything this favours the operator.
+The operator's morning moves are kept as they were for every policy, though they answered
+the start the operator itself left. Under another start a van may find fewer bikes to load
+or fewer docks to fill than it did that day; the count then stops at 0 or at capacity.
+
+One small piece of hindsight is left, in the "last 40 mornings" plans with missing riders
+added only: their Sep-Oct riders are estimated from all of Sep-Oct. Estimating them from the
+40 past mornings alone changes those rows by 0.4 failures or less.
 
 It also counts stops. "Same effort" in Phase 4 means the same number of bikes, but the
 operator makes a few large drops and the plan many small ones. One version of the plan may
@@ -42,29 +47,6 @@ import rebalance as R
 H = pd.Timedelta(hours=1)
 OPERATOR = "What the operator did"
 FIXED, RECENT = "May-Aug mornings", f"last {config.RECENT_MORNINGS} mornings"
-
-
-def overnight(st, snap, trips, day):
-    """One night: counts and usable docks at 9pm and 6am, and the 6am count with no vans."""
-    six, nine_pm = day + 6 * H, day - 24 * H + config.NIGHT_START * H
-    s6, s21 = O.state_at(snap, trips, six), O.state_at(snap, trips, nine_pm)
-    ids = st.index.intersection(s6.index).intersection(s21.index)
-    cap = s6.usable[ids].astype(int)
-    none = pd.Series({i: int(M.replay(trips.events(i, nine_pm, six)[1], int(cap[i]),
-                                      min(int(s21.bikes[i]), int(cap[i])))[2]) for i in ids})
-    return pd.DataFrame({"bikes_9pm": s21.bikes[ids].astype(int), "usable_9pm": s21.usable[ids].astype(int),
-                         "usable_6am": cap, "no_moves_6am": none,
-                         "observed_6am": np.minimum(s6.bikes[ids].astype(int), cap)})
-
-
-def forecast(nights, day):
-    """Expected 6am count without moves, from what is known at 9pm the evening before `day`:
-    the 9pm count plus the average overnight change of the last FORECAST_NIGHTS nights."""
-    past = [d for d in nights if d < day][-config.FORECAST_NIGHTS:]
-    change = pd.DataFrame({d: nights[d].no_moves_6am - nights[d].bikes_9pm for d in past}).mean(axis=1)
-    now = nights[day]
-    guess = now.bikes_9pm + change.reindex(now.index).fillna(0)
-    return guess.round().clip(lower=0).astype(int).clip(upper=now.usable_9pm)
 
 
 def make_curves(mornings):
@@ -130,7 +112,7 @@ def main():
     cov = O.covered_mornings(pd.Series(np.sort(snap.t.unique())), days)
     days = days[cov[days].values]
     train, test = days[days.month <= 8], days[days.month >= 9]
-    nights = {d: overnight(st, snap, trips, d) for d in days}
+    nights = {d: O.overnight(st, snap, trips, d) for d in days}
 
     # Demand: recorded, and with missing riders added. Test mornings use the same draws as focus.py.
     near, demand = C.nearby(st), {"Recorded": {d: [F.recorded_morning(ev, d)] for d in days}}
@@ -144,7 +126,7 @@ def main():
     for version, mornings in demand.items():
         curve = make_curves({d: [{i: x for i, (_, x) in e.items()} for e in m] for d, m in mornings.items()})
         for day in test:
-            night, guess = nights[day], forecast(nights, day)
+            night, guess = nights[day], O.forecast(nights, day)
             if version == "Recorded":
                 gap = (guess - night.no_moves_6am).abs()
                 errors.append(dict(day=day, stations=len(gap), forecast_error=gap.sum(),
@@ -164,14 +146,14 @@ def main():
                                      moved=moved, stops=visited, failures=f))
         print(f"{version}: done")
     df = pd.DataFrame(rows)
-    df.round(2).to_csv(config.TABLES / "planner_by_morning.csv", index=False)
+    df.round({"failures": 2}).to_csv(config.TABLES / "planner_by_morning.csv", index=False)
     out = summarise(df)
     sweep = out.policy.str.contains("stop cost") | ((out.policy == "Plan known at 9pm") & (out.budget == 50))
     out[sweep].round(2).to_csv(config.TABLES / "planner_stops.csv", index=False)
     out = out[~out.policy.str.contains("stop cost")]
     out.round(2).to_csv(config.TABLES / "planner_results.csv", index=False)
     err = pd.DataFrame(errors)
-    err.round(3).to_csv(config.TABLES / "planner_forecast.csv", index=False)
+    err.round({"within_3": 3}).to_csv(config.TABLES / "planner_forecast.csv", index=False)
     print(out.round(1).to_string(index=False))
     print(f"forecast: off by {err.forecast_error.mean():.0f} bikes a night across {err.stations.mean():.0f} stations "
           f"(assuming no change overnight: {err.no_change_error.mean():.0f})")

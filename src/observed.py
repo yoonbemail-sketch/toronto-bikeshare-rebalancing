@@ -94,6 +94,31 @@ def state_at(snap, trips, when):
     return pd.DataFrame.from_dict(rows, orient="index", columns=["bikes", "usable"])
 
 
+def overnight(st, snap, trips, day):
+    """One night: counts and usable docks at 9pm and 6am, and the 6am count with no vans."""
+    six, nine_pm = day + 6 * H, day - 24 * H + config.NIGHT_START * H
+    s6, s21 = state_at(snap, trips, six), state_at(snap, trips, nine_pm)
+    ids = st.index.intersection(s6.index).intersection(s21.index)
+    cap = s6.usable[ids].astype(int)
+    none = pd.Series({i: int(M.replay(trips.events(i, nine_pm, six)[1], int(cap[i]),
+                                      min(int(s21.bikes[i]), int(cap[i])))[2]) for i in ids})
+    return pd.DataFrame({"bikes_9pm": s21.bikes[ids].astype(int), "usable_9pm": s21.usable[ids].astype(int),
+                         "usable_6am": cap, "no_moves_6am": none,
+                         "observed_6am": np.minimum(s6.bikes[ids].astype(int), cap)})
+
+
+def forecast(nights, day, end="no_moves_6am"):
+    """Expected 6am count from what is known at 9pm the evening before `day`: the 9pm count
+    plus the average overnight change of the last FORECAST_NIGHTS nights. nights: {day:
+    overnight()}. end: "no_moves_6am", if no van came, or "observed_6am", with the
+    operator's usual night in it."""
+    past = [d for d in nights if d < day][-config.FORECAST_NIGHTS:]
+    change = pd.DataFrame({d: nights[d][end] - nights[d].bikes_9pm for d in past}).mean(axis=1)
+    now = nights[day]
+    guess = now.bikes_9pm + change.reindex(now.index).fillna(0)
+    return guess.round().clip(lower=0).astype(int).clip(upper=now.usable_9pm)
+
+
 def replay_path(times, deltas, capacity, start, at):
     """Same rule as morning.replay, but returns the count at each time in `at`."""
     inv, path = start, [start]

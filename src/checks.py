@@ -73,8 +73,8 @@ def break_even(out):
     """What the avoided failures are worth at most, if every one was a lost trip."""
     per_trip = config.REVENUE_2025 / config.RIDES_2025
     out["revenue_per_trip"] = per_trip
-    d = pd.read_csv(T / "focus_daytime.csv")
-    d = d[d.version != "Recorded"].fewer_with_10      # both versions of demand, all three move timings
+    d = pd.read_csv(T / "focus_variants.csv")          # moves picked with what is known at 9pm
+    d = d[(d.version != "Recorded") & (d.case == "10 more bikes, picked at 9pm")].fewer
     out["failures_avoided_low"], out["failures_avoided_high"] = d.min(), d.max()
     out["value_per_morning_low"], out["value_per_morning_high"] = d.min() * per_trip, d.max() * per_trip
 
