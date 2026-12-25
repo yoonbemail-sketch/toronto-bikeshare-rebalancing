@@ -1,0 +1,7 @@
+comparison,mornings,difference,low,high,mornings_better
+"Optimised, same bikes as the operator, vs the operator (recorded trips, no morning moves)",43,-0.58,-3.07,2.02,21
+"Optimised, 50 bikes, vs the operator (recorded trips, no morning moves)",43,-8.19,-11.21,-5.26,33
+"The operator vs no overnight moves (recorded trips, no morning moves)",43,-22.35,-26.74,-18.33,42
+"10 extra bikes vs none (Filled in, moved from nearby, no morning moves)",43,-15.59,-16.82,-14.23,43
+"10 extra bikes vs none (Filled in, nothing removed, no morning moves)",43,-16.6,-17.65,-15.5,43
+"10 extra bikes vs none (Recorded, no morning moves)",43,-7.98,-9.7,-6.28,35
