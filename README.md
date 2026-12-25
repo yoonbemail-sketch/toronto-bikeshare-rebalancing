@@ -25,17 +25,26 @@ fall 2026.
 
 The chart and the table are measured from station counts, with no model.
 
-**I recommend putting about 8 more bikes there the night before, taken from Queens Quay.** In
-fall 2025, two stations there started the same mornings nearly full. I simulated 10 more bikes a
-night, about 8 of them to Bay / Wellesley, on 43 working days, using only what is known at 9pm.
-That avoids an estimated 10–12 failed pickups and returns each morning, about 6%.
+**I recommend changing where the van loads, not how much it moves.** Load on Queens Quay, where
+docks fill up, and drop at Bay / Wellesley and the subway station next to it. One bike then helps
+twice: it frees a dock where riders can't return one and is there where riders can't find one.
+
+| Overnight work, 4 stops a night | Bikes | Failures avoided a morning | Per bike |
+| --- | ---: | ---: | ---: |
+| What the operator did | 29 | 15–17 | 0.5–0.6 |
+| Two trips, van of 10 bikes | 16 | 20–23 | 1.2–1.4 |
+| **Two trips, van of 20 bikes** | **about 30** | **28–34** | **1.0–1.1** |
+| Two trips, van of 30 bikes | about 34 | 29–36 | 0.9–1.0 |
+
+A failure is a rider who finds no bike or no free dock. I simulated 43 working mornings in fall
+2025, planning only with what is known at 9pm. **These gains rest on riders I estimate are missing
+from the trip data. On recorded trips alone, the plan does not beat the operator.**
 
 ## Is it worth it?
 
-Not as a separate van run. Bike Share Toronto earned about $2.19 a trip in 2025, so 10–12
-failures are worth $22–26 a morning at the very most. The operator brought bikes there overnight
-on 16 of the 43 nights, so the case is to make that drop bigger and regular. Only bringing the
-morning drop forward, with no extra bikes, avoids about 4.
+It needs no extra stops or bikes, so it only has to beat the present routine. Bike Share Toronto
+earned about $2.19 a trip in 2025, so 13–17 fewer failures are worth at most $29–38 a morning. A
+van bigger than 20 bikes adds only about 1. I would try it on nights picked at random first.
 
 ## How sure is this?
 
@@ -43,8 +52,8 @@ morning drop forward, with no extra bikes, avoids about 4.
 | --- | --- |
 | Bay / Wellesley runs out more each fall | Measured. 95% ranges: 7–14%, 17–32%, 29–46% |
 | Starting with more bikes means less time empty | Measured in three separate falls. The mornings were not chosen at random |
-| 10 more bikes avoid 10–12 failures | Simulated, and it depends on an estimate of riders who left without a bike |
-| A full plan for all 37 stations beats the operator | **Only if missing riders are counted.** Then it has 10% fewer failures with the same number of bikes, but makes about 13 stops instead of 4. On recorded trips alone it does not beat the operator ([details](docs/RESULTS.md#a-plan-without-hindsight)) |
+| The same 4 stops avoid 13–17 more failures | Simulated, and **only if missing riders are counted** (95% range 8–23). On recorded trips alone the plan has 41 failures and the operator 38 ([details](docs/RESULTS.md#same-stops-better-places)) |
+| One more trip of 10 bikes on top avoids 8–10 | Simulated, with missing riders. It changes nothing on recorded trips |
 
 - **Nobody records a rider who gives up.** I estimate them from each station's usual demand, then
   check the estimate: on mornings with more bikes, recorded rides rise by about as much as the
@@ -54,16 +63,17 @@ morning drop forward, with no extra bikes, avoids about 4.
   shortage covers the north side of downtown.
 - **The simulation tracks real counts.** Started from the real 6am count, it stays within one bike
   89.5% of the time. Guessing that the count never changes gets 41%.
-- **Costs and reasons are missing.** Van costs are not public, and the operator may have a reason
-  to keep bikes on the waterfront.
+- **Costs and reasons are missing.** Van costs and sizes are not public, and the operator may have
+  a reason to load elsewhere or keep bikes on the waterfront.
 
 ## How it works
 
 1. **Data.** 7.8 million trips from 2025, and station counts from April 2024 to now.
 2. **Failure curve.** For each station and each number of bikes at 6am, replay past mornings and
    count the riders who would find no bike or no free dock.
-3. **Plan.** An integer program picks how many bikes each station should start with, within a limit
-   on bikes moved. A second one routes the vans.
+3. **Plan.** Pick the best place to load and the best place to drop, then the next best. An integer
+   program confirms this reaches 99% of the best possible gain. Others set every station's stock
+   and route the vans.
 4. **Check.** Replay 43 mornings the curves have never seen, beside what the operator really did.
 
 Python, pandas, DuckDB, and PuLP with HiGHS (checked against Gurobi).

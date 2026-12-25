@@ -24,5 +24,6 @@ $PY moves.py      # Phase 5: operator moves from bike IDs; station ledger; check
 $PY moves_web.py  # Phase 5: data for the interactive map (outputs/web/rebalancing_map.html)
 $PY years.py      # Phase 7: the same stations in fall 2024 and 2026; every downtown station (measured only)
 $PY planner.py    # Phase 8: the full plan with only what is known at 9pm, and the operator's morning moves
+$PY trips.py      # Phase 9: whole van trips at the operator's number of stops; van size
 $PY checks.py     # error ranges, stops, no-change baseline, break-even
 $PY solver_check.py  # HiGHS vs Gurobi on a sample (skipped if Gurobi is absent)

@@ -103,6 +103,9 @@ FILL_BLOCK = 5                  # bikes: a rise this large between two snapshots
 FORECAST_NIGHTS = 20            # ASSUMPTION: average overnight change over this many past working nights
 RECENT_MORNINGS = 40            # ASSUMPTION: failure curves from this many past working mornings
 
+# --- Phase 9: whole van trips, one load and one drop each (trips.py) ----------------------
+VAN_TRIPS = (1, 2, 3, 4)        # trips a night, with vans of VAN_CAPACITIES
+
 # --- Break-even (checks.py) ------------------------------------------------------------------
 # Toronto Parking Authority 2025 Annual Report: Bike Share revenue (note 10) and customer trips
 REVENUE_2025 = 17.056e6

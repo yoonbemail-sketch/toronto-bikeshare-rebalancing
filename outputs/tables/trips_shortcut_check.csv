@@ -1,0 +1,130 @@
+day,version,van,trips,gain,best_possible_gain
+2025-09-02,Recorded,20,2,43.0,43.431
+2025-09-03,Recorded,20,2,41.0,41.046
+2025-09-04,Recorded,20,2,29.015,29.938
+2025-09-05,Recorded,20,2,21.031,21.4
+2025-09-08,Recorded,20,2,51.046,51.046
+2025-09-09,Recorded,20,2,34.062,34.062
+2025-09-10,Recorded,20,2,44.646,44.646
+2025-09-11,Recorded,20,2,41.954,43.554
+2025-09-12,Recorded,20,2,34.785,34.785
+2025-09-15,Recorded,20,2,57.785,57.785
+2025-09-16,Recorded,20,2,50.2,50.2
+2025-09-17,Recorded,20,2,32.0,32.4
+2025-09-18,Recorded,20,2,28.123,28.123
+2025-09-19,Recorded,20,2,37.354,37.354
+2025-09-22,Recorded,20,2,53.8,53.8
+2025-09-23,Recorded,20,2,43.446,43.446
+2025-09-24,Recorded,20,2,50.077,50.077
+2025-09-25,Recorded,20,2,50.477,50.862
+2025-09-26,Recorded,20,2,33.831,33.831
+2025-09-29,Recorded,20,2,32.662,33.385
+2025-09-30,Recorded,20,2,34.185,34.369
+2025-10-01,Recorded,20,2,42.692,42.692
+2025-10-02,Recorded,20,2,42.662,42.662
+2025-10-03,Recorded,20,2,35.523,36.092
+2025-10-06,Recorded,20,2,32.169,34.877
+2025-10-07,Recorded,20,2,35.877,35.877
+2025-10-08,Recorded,20,2,41.138,41.138
+2025-10-09,Recorded,20,2,43.708,43.708
+2025-10-10,Recorded,20,2,41.892,41.892
+2025-10-14,Recorded,20,2,54.631,54.631
+2025-10-15,Recorded,20,2,34.969,35.031
+2025-10-16,Recorded,20,2,31.462,32.954
+2025-10-17,Recorded,20,2,37.446,38.923
+2025-10-20,Recorded,20,2,32.015,32.215
+2025-10-21,Recorded,20,2,35.538,35.538
+2025-10-22,Recorded,20,2,44.815,44.815
+2025-10-23,Recorded,20,2,59.462,59.462
+2025-10-24,Recorded,20,2,50.138,50.138
+2025-10-27,Recorded,20,2,53.985,54.108
+2025-10-28,Recorded,20,2,50.477,50.477
+2025-10-29,Recorded,20,2,44.308,44.308
+2025-10-30,Recorded,20,2,47.369,47.369
+2025-10-31,Recorded,20,2,47.062,47.415
+2025-09-02,"Filled in, nothing removed",20,2,48.572,48.829
+2025-09-03,"Filled in, nothing removed",20,2,48.277,48.277
+2025-09-04,"Filled in, nothing removed",20,2,35.928,36.905
+2025-09-05,"Filled in, nothing removed",20,2,26.435,27.037
+2025-09-08,"Filled in, nothing removed",20,2,55.772,55.772
+2025-09-09,"Filled in, nothing removed",20,2,40.078,40.078
+2025-09-10,"Filled in, nothing removed",20,2,51.14,51.14
+2025-09-11,"Filled in, nothing removed",20,2,47.934,49.922
+2025-09-12,"Filled in, nothing removed",20,2,41.652,41.652
+2025-09-15,"Filled in, nothing removed",20,2,62.806,62.806
+2025-09-16,"Filled in, nothing removed",20,2,55.535,55.535
+2025-09-17,"Filled in, nothing removed",20,2,39.006,39.206
+2025-09-18,"Filled in, nothing removed",20,2,33.782,34.06
+2025-09-19,"Filled in, nothing removed",20,2,44.077,44.077
+2025-09-22,"Filled in, nothing removed",20,2,59.843,59.843
+2025-09-23,"Filled in, nothing removed",20,2,49.965,49.965
+2025-09-24,"Filled in, nothing removed",20,2,55.498,55.498
+2025-09-25,"Filled in, nothing removed",20,2,55.577,55.64
+2025-09-26,"Filled in, nothing removed",20,2,39.985,39.985
+2025-09-29,"Filled in, nothing removed",20,2,40.212,40.212
+2025-09-30,"Filled in, nothing removed",20,2,42.137,42.289
+2025-10-01,"Filled in, nothing removed",20,2,48.543,48.543
+2025-10-02,"Filled in, nothing removed",20,2,48.874,48.874
+2025-10-03,"Filled in, nothing removed",20,2,42.102,44.74
+2025-10-06,"Filled in, nothing removed",20,2,38.991,39.658
+2025-10-07,"Filled in, nothing removed",20,2,43.505,43.505
+2025-10-08,"Filled in, nothing removed",20,2,47.858,47.858
+2025-10-09,"Filled in, nothing removed",20,2,49.76,49.76
+2025-10-10,"Filled in, nothing removed",20,2,47.488,47.488
+2025-10-14,"Filled in, nothing removed",20,2,58.468,58.468
+2025-10-15,"Filled in, nothing removed",20,2,39.686,39.802
+2025-10-16,"Filled in, nothing removed",20,2,35.737,37.468
+2025-10-17,"Filled in, nothing removed",20,2,41.886,43.295
+2025-10-20,"Filled in, nothing removed",20,2,39.242,39.358
+2025-10-21,"Filled in, nothing removed",20,2,40.851,40.851
+2025-10-22,"Filled in, nothing removed",20,2,51.286,51.286
+2025-10-23,"Filled in, nothing removed",20,2,64.286,64.286
+2025-10-24,"Filled in, nothing removed",20,2,55.222,55.222
+2025-10-27,"Filled in, nothing removed",20,2,61.323,61.323
+2025-10-28,"Filled in, nothing removed",20,2,55.395,55.395
+2025-10-29,"Filled in, nothing removed",20,2,50.774,50.774
+2025-10-30,"Filled in, nothing removed",20,2,51.911,51.949
+2025-10-31,"Filled in, nothing removed",20,2,50.695,51.085
+2025-09-02,"Filled in, moved from nearby",20,2,46.545,46.872
+2025-09-03,"Filled in, moved from nearby",20,2,45.863,45.863
+2025-09-04,"Filled in, moved from nearby",20,2,33.434,34.585
+2025-09-05,"Filled in, moved from nearby",20,2,24.326,24.469
+2025-09-08,"Filled in, moved from nearby",20,2,54.497,54.497
+2025-09-09,"Filled in, moved from nearby",20,2,33.662,34.945
+2025-09-10,"Filled in, moved from nearby",20,2,48.549,48.549
+2025-09-11,"Filled in, moved from nearby",20,2,45.732,47.726
+2025-09-12,"Filled in, moved from nearby",20,2,36.094,36.542
+2025-09-15,"Filled in, moved from nearby",20,2,61.545,61.545
+2025-09-16,"Filled in, moved from nearby",20,2,50.834,50.834
+2025-09-17,"Filled in, moved from nearby",20,2,36.617,36.934
+2025-09-18,"Filled in, moved from nearby",20,2,32.988,32.988
+2025-09-19,"Filled in, moved from nearby",20,2,41.858,41.858
+2025-09-22,"Filled in, moved from nearby",20,2,58.605,58.605
+2025-09-23,"Filled in, moved from nearby",20,2,44.718,44.718
+2025-09-24,"Filled in, moved from nearby",20,2,51.275,51.4
+2025-09-25,"Filled in, moved from nearby",20,2,52.646,52.646
+2025-09-26,"Filled in, moved from nearby",20,2,37.462,37.462
+2025-09-29,"Filled in, moved from nearby",20,2,38.118,38.769
+2025-09-30,"Filled in, moved from nearby",20,2,40.206,40.389
+2025-10-01,"Filled in, moved from nearby",20,2,45.155,45.169
+2025-10-02,"Filled in, moved from nearby",20,2,44.283,44.283
+2025-10-03,"Filled in, moved from nearby",20,2,40.309,42.745
+2025-10-06,"Filled in, moved from nearby",20,2,38.492,38.917
+2025-10-07,"Filled in, moved from nearby",20,2,42.234,42.234
+2025-10-08,"Filled in, moved from nearby",20,2,44.728,44.728
+2025-10-09,"Filled in, moved from nearby",20,2,45.609,45.609
+2025-10-10,"Filled in, moved from nearby",20,2,44.062,44.062
+2025-10-14,"Filled in, moved from nearby",20,2,56.665,56.665
+2025-10-15,"Filled in, moved from nearby",20,2,35.571,35.595
+2025-10-16,"Filled in, moved from nearby",20,2,33.003,34.002
+2025-10-17,"Filled in, moved from nearby",20,2,40.291,40.328
+2025-10-20,"Filled in, moved from nearby",20,2,35.625,35.674
+2025-10-21,"Filled in, moved from nearby",20,2,37.8,37.8
+2025-10-22,"Filled in, moved from nearby",20,2,47.471,47.471
+2025-10-23,"Filled in, moved from nearby",20,2,60.948,60.948
+2025-10-24,"Filled in, moved from nearby",20,2,50.862,50.862
+2025-10-27,"Filled in, moved from nearby",20,2,59.969,59.969
+2025-10-28,"Filled in, moved from nearby",20,2,51.414,51.414
+2025-10-29,"Filled in, moved from nearby",20,2,47.523,47.523
+2025-10-30,"Filled in, moved from nearby",20,2,47.818,48.492
+2025-10-31,"Filled in, moved from nearby",20,2,48.848,49.035

@@ -26,6 +26,7 @@ How much better is that than doing nothing, or than a simple rule of thumb?
 | 6 Stations to fix first | `src/focus.py`, `src/natural.py` | 10 to 20 extra bikes a night; do more bikes mean more riders |
 | 7 Other years, other stations | `src/years.py` | fall 2024 to 2026 and every downtown station, measured only |
 | 8 No hindsight | `src/planner.py` | the plan with only what is known at 9pm, morning moves replayed, stops counted |
+| 9 Same stops, better places | `src/trips.py` | whole van trips against the operator at the same number of stops; van size |
 
 `run_all.sh` runs the pipeline end to end.
 

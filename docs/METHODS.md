@@ -81,6 +81,8 @@ Each issue is handled in [src/clean.py](../src/clean.py) and counted in
    fall 2026, and measure every downtown station, with station counts alone.
 10. **A plan without hindsight (Phase 8):** build the full plan from what is known at 9pm, and
     replay it with the operator's morning moves.
+11. **Same stops, better places (Phase 9):** plan whole van trips, one load and one drop each, and
+    compare them with the operator at the same number of stops, for vans of 10, 20 and 30 bikes.
 
 The full plan, with the formulations in mathematical notation, is in
 [docs/PLAN.md](PLAN.md). How Bike Share Toronto rebalances today, and how
@@ -111,6 +113,8 @@ Every number in this table is set in [src/config.py](../src/config.py) and can b
 | Cost per bike moved | 0.001 of a failure | Only breaks ties, so a bike is never moved for nothing |
 | Cost per stop | None in Phases 3 to 6; Phase 8 also tries 0.1, 0.25 and 0.5 of a failure | No public figure exists, so it is run as scenarios |
 | Known at 9pm (Phase 8) | The 9pm count, plus the average overnight change of the last 20 working nights; curves from May–Aug, or from the last 40 working mornings | What a planner could have had that evening |
+| Van trips (Phase 9) | Each trip loads at one station and drops at one other; 1 to 4 trips a night; the best trip is chosen first, then the next | How a dispatcher would hand out work. It reaches 99.4% of the best possible expected gain, checked with an integer program ([trips_shortcut_check.csv](../outputs/tables/trips_shortcut_check.csv)) |
+| Operator's bikes that can't be traced (Phase 9) | They matter as much, per bike, as the 69% that bike IDs trace | No other information |
 | Overnight window (Phase 4) | 9pm the evening before to 6am | After the evening peak. Every test night has a snapshot within 16 minutes of 9pm; 10pm has gaps in the archive |
 | Observed state (Phase 4) | Nearest snapshot within 16 minutes, moved to the exact time with the recorded trips | Snapshots arrive about every 16 minutes |
 | Usable capacity (Phase 4) | Rentable bikes + free docks at 6am, per station and morning, for every policy | Disabled bikes and docks, and docks the feed doesn't account for, cannot be used |

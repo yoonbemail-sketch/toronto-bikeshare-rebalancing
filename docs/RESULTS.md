@@ -28,6 +28,7 @@ those riders did next is not recorded:
 | **Plan (MIP), at most the operator's bikes** | about 27 | about 13 | 42.5 (+12%, worse) | **152–169 (−10%)** |
 | Plan (MIP), at most the operator's bikes and stops | about 23 | about 4 | 42.9 (+13%, worse) | 157–175 (−7%) |
 | Plan (MIP), up to 50 bikes | about 43 | about 18 | 37.0 (−2%, level) | 140–154 (−17% to −18%) |
+| **Two whole van trips, 20 bikes each** ([Phase 9](#same-stops-better-places)) | about 30 | about 4 | 41.1 (+8%, within noise) | **156–171 (−8% to −9%)** |
 
 Filling every station to 50% is worse than doing nothing on recorded trips (73.8 with 50 bikes
 moved) and no better with missing riders added (Phase 4b).
@@ -35,6 +36,10 @@ moved) and no better with missing riders added (Phase 4b).
 - **The case for the plan rests on the missing riders.** Recorded trips lean toward the
   operator, because they are the rides that worked under what it did. With missing riders added,
   the plan does better, but it also makes three times as many stops.
+- **The same number of stops goes further when the van loads where docks are full.** Two trips a
+  night, mostly from Queens Quay to Bay / Wellesley and the station next to it, avoid an estimated
+  28–34 failures a morning. The operator's moves avoid 15–17 with the same stops and bikes. A van
+  bigger than 20 bikes adds about 1 ([Phase 9](#same-stops-better-places)).
 - **Bay St / Wellesley St W runs short, and it is getting worse.** Between 6 and
   10am it had no bike 10% of the time in fall 2024, 24% in fall 2025 and 37% in
   fall 2026. In all three falls, mornings that started with 10 or more bikes ran
@@ -1015,13 +1020,79 @@ Results: [planner_results.csv](../outputs/tables/planner_results.csv), per morni
 [planner_stops.csv](../outputs/tables/planner_stops.csv), forecast errors:
 [planner_forecast.csv](../outputs/tables/planner_forecast.csv).
 
+### Same stops, better places
+
+More bikes always mean fewer failures, so the useful question is what each stop and each bike
+buys. Phase 8's plan spreads its bikes over many stations. This phase plans whole van trips
+instead: load at one station, drop at one other. Script: [src/trips.py](../src/trips.py).
+
+**Method.** With only what is known at 9pm, find the station that suffers least from giving up
+some bikes and the one that gains most from getting them, for every load up to the van's
+capacity. Send the van on the best trip, then repeat. The trips replace all of the operator's
+overnight moves, and each morning is replayed with the operator's own 6–10am moves. Two trips are
+four stops, the operator's average in these 37 stations.
+
+**Two things are charged to the plan, to make the comparison fair.**
+
+- **Small overnight changes.** Counts also drift by a bike or two, mostly bikes breaking down or
+  coming back. The operator's real counts include that drift, so the plan gets the same drift. It
+  costs the plan about 2.3 failures. (Phase 8 leaves this out, so its leads are about that much
+  too large.)
+- **The other end of the operator's moves.** The operator loads most of its bikes outside the 37.
+  Without its moves, those bikes would stay where they were, and the stations outside that it
+  supplies would miss theirs. Bike IDs trace 69% of the moved bikes. I replayed the stations at
+  the other end without them and scaled up for the rest: 0.3 to 1.4 failures.
+
+**Failures avoided per morning**, against no overnight van, on 43 mornings with missing riders
+added:
+
+| Overnight van work | Stops | Bikes | Failures avoided | Per bike | Fewer than the operator (95% range) | Mornings better |
+|---|---|---|---|---|---|---|
+| What the operator did | 4 | 29 | 15–17 | 0.5–0.6 | | |
+| Two trips, van of 10 | 4 | 16 | 20–23 | 1.2–1.4 | 5 (0 to 10) | 30–32 |
+| **Two trips, van of 20** | **4** | **29–31** | **28–34** | **1.0–1.1** | **13–17 (8 to 23)** | **37–39** |
+| Two trips, van of 30 | 4 | 33–36 | 29–36 | 0.9–1.0 | 14–18 (9 to 24) | 37–38 |
+| Three trips, van of 20 | 6 | 42–43 | 37–44 | 0.9–1.0 | 22–26 (17 to 32) | 40–41 |
+
+- **The same stops and bikes avoid about twice as many failures.** That is 13–17 fewer than the
+  operator, or 8–9%.
+- **The difference is mostly where the van loads.** Three loads in four are on Queens Quay, where
+  riders can't find a free dock. Loading avoids 10–13 failures by itself, before any bike is
+  dropped. The operator brings only about 1% of its overnight bikes from there, and its loading
+  inside the 37 avoids 1 to 2. Drops matter less: 18–21 failures for the plan and about 14 for the operator.
+- **The drops are places the operator already goes.** The plan drops at Bay / Wellesley on 36 of
+  43 nights and at Wellesley Station, 300 m away, on 27 to 30. The operator brought bikes to
+  Bay / Wellesley on 16 nights ([Phase 7](#other-years-and-other-stations)).
+- **A bigger van helps up to about 20 bikes.** On the same two trips, going from 10 to 20 avoids
+  8–12 more failures and going from 20 to 30 about 1 more. The real van size is not public. The
+  operator left 20 to 26 more bikes at one station on 9 nights, so 20 looks possible.
+- **The trips are about as long.** A trip is 2.5 km in a straight line. The operator's bikes come
+  from 2.2 km away (median). No route, driving time or cost is modelled here.
+- **The shortcut costs almost nothing.** Taking the best trip first reaches 99.4% of the expected
+  gain an integer program finds possible (92% on the worst night).
+
+**On recorded trips alone, the plan does not win.** Without the operator's morning moves, it has
+41.1 failures and the operator 37.9, which is within day-to-day noise (3.2 more, −1.8 to 8.6).
+With those moves replayed, the operator is far ahead, 12.6 to 25.8. Recorded trips are the ones
+that worked under exactly what the operator did, so they lean its way, the second case most of all.
+But it means the gain rests on the riders I estimate are missing.
+
+**One more trip on top of what the operator does** avoids 8–10 more failures with a load of up to
+10 bikes, and 11–13 with up to 20. This needs no guess about what would happen without the
+operator's moves. On recorded trips it makes no difference (0.0 and −0.5).
+
+Results: [trips_results.csv](../outputs/tables/trips_results.csv), per morning:
+[trips_by_morning.csv](../outputs/tables/trips_by_morning.csv), every trip:
+[trips_routes.csv](../outputs/tables/trips_routes.csv), stations outside the 37:
+[trips_outside.csv](../outputs/tables/trips_outside.csv).
+
 ### What an operator could take from this
 
-1. **Start with Bay St / Wellesley St W.** Put about 8 more bikes there before 6am, taken from
-   Queens Quay / Yonge St, York St and Lower Jarvis St. The test also sent about one bike a night
-   to each of two King St W stations. All 10 together are estimated to avoid 10–12 failures a
-   morning. Make the overnight drop there bigger and regular: the gain is too small to pay for a
-   new run, and only bringing the morning drop forward gives about 4.
+1. **Load on Queens Quay, drop at Bay St / Wellesley St W and Wellesley Station.** Two trips of up
+   to 20 bikes a night use the stops and bikes the operator already uses. They are estimated to
+   avoid 13–17 more failures a morning than its present moves. If those moves must stay as they
+   are, one more trip of 10 bikes avoids 8–10. Test it on nights picked at random first, because
+   recorded trips alone can't confirm the gain.
 2. **Set targets station by station, not one fill level for all.** Filling every station to half
    is no better than doing nothing. How many bikes to move in total is the least certain number
    here: up to 50 a night looks better than 31 only once missing riders are added, and it takes
