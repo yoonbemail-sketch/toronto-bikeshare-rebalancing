@@ -13,7 +13,7 @@ year, and what a few bikes moved the night before would change.
 10am on working days it had no bike 10% of the time in fall 2024, 24% in fall 2025 and 37% in
 fall 2026.
 
-![Share of 6–10am with no bike at Bay / Wellesley, by month](outputs/figures/bay_wellesley_by_month.svg)
+<img src="outputs/figures/bay_wellesley_by_month.svg" width="600" alt="Share of 6–10am with no bike at Bay / Wellesley, by month: 10% in fall 2024, 24% in fall 2025, 37% in fall 2026">
 
 **What matters is how many bikes are there at 6am.** Share of 6–10am with no bike:
 
