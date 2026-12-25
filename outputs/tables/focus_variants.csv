@@ -1,0 +1,22 @@
+version,case,bikes_moved,stops,failures,fewer,fewer_low,fewer_high,mornings_better,mornings_worse
+Recorded,What the operator did,0.0,0.0,12.56,0.0,0.0,0.0,0,0
+Recorded,"10 more bikes, picked from the 6am count",10.0,3.37,11.91,0.65,0.21,1.09,19,4
+Recorded,"10 more bikes, picked at 9pm",9.44,3.74,11.74,0.81,0.4,1.28,20,3
+Recorded,"20 more bikes, picked at 9pm",17.37,4.72,12.3,0.26,-0.37,0.86,17,9
+Recorded,"10 more bikes, same order every night",8.98,6.79,11.72,0.84,0.35,1.35,23,8
+Recorded,"Picked from the 6am count, without the Ferry Terminal",10.0,3.21,11.88,0.67,0.21,1.12,20,4
+Recorded,"Earlier, not more",8.16,0.86,12.3,0.26,0.12,0.42,9,0
+"Filled in, nothing removed",What the operator did,0.0,0.0,188.35,0.0,0.0,0.0,0,0
+"Filled in, nothing removed","10 more bikes, picked from the 6am count",10.0,3.37,174.87,13.49,12.0,14.91,43,0
+"Filled in, nothing removed","10 more bikes, picked at 9pm",9.44,3.74,176.41,11.95,10.52,13.37,43,0
+"Filled in, nothing removed","20 more bikes, picked at 9pm",17.37,4.72,170.54,17.81,15.37,20.3,43,0
+"Filled in, nothing removed","10 more bikes, same order every night",8.98,6.79,177.57,10.79,9.57,12.05,43,0
+"Filled in, nothing removed","Picked from the 6am count, without the Ferry Terminal",10.0,3.21,174.91,13.44,11.93,14.93,43,0
+"Filled in, nothing removed","Earlier, not more",8.16,0.86,184.38,3.97,2.78,5.18,29,0
+"Filled in, moved from nearby",What the operator did,0.0,0.0,168.67,0.0,0.0,0.0,0,0
+"Filled in, moved from nearby","10 more bikes, picked from the 6am count",10.0,3.37,156.86,11.81,10.24,13.36,42,0
+"Filled in, moved from nearby","10 more bikes, picked at 9pm",9.44,3.74,158.57,10.1,8.72,11.5,43,0
+"Filled in, moved from nearby","20 more bikes, picked at 9pm",17.37,4.72,154.97,13.7,11.65,15.88,43,0
+"Filled in, moved from nearby","10 more bikes, same order every night",8.98,6.79,159.91,8.76,7.79,9.79,43,0
+"Filled in, moved from nearby","Picked from the 6am count, without the Ferry Terminal",10.0,3.21,157.0,11.67,10.2,13.14,42,0
+"Filled in, moved from nearby","Earlier, not more",8.16,0.86,164.79,3.88,2.72,5.06,29,3

@@ -1,0 +1,904 @@
+day,version,case,bikes_moved,stops,failures
+2025-09-02,Recorded,What the operator did,0,0,12.0
+2025-09-02,Recorded,"10 more bikes, picked from the 6am count",10,3,12.0
+2025-09-02,Recorded,"10 more bikes, picked at 9pm",10,2,12.0
+2025-09-02,Recorded,"20 more bikes, picked at 9pm",18,4,11.0
+2025-09-02,Recorded,"10 more bikes, same order every night",7,6,11.0
+2025-09-02,Recorded,"Picked from the 6am count, without the Ferry Terminal",10,3,12.0
+2025-09-02,Recorded,"Earlier, not more",10,1,12.0
+2025-09-02,"Filled in, nothing removed",What the operator did,0,0,267.8
+2025-09-02,"Filled in, nothing removed","10 more bikes, picked from the 6am count",10,3,261.9
+2025-09-02,"Filled in, nothing removed","10 more bikes, picked at 9pm",10,2,262.9
+2025-09-02,"Filled in, nothing removed","20 more bikes, picked at 9pm",18,4,260.9
+2025-09-02,"Filled in, nothing removed","10 more bikes, same order every night",7,6,259.9
+2025-09-02,"Filled in, nothing removed","Picked from the 6am count, without the Ferry Terminal",10,3,261.9
+2025-09-02,"Filled in, nothing removed","Earlier, not more",10,1,267.8
+2025-09-02,"Filled in, moved from nearby",What the operator did,0,0,245.6
+2025-09-02,"Filled in, moved from nearby","10 more bikes, picked from the 6am count",10,3,235.5
+2025-09-02,"Filled in, moved from nearby","10 more bikes, picked at 9pm",10,2,235.8
+2025-09-02,"Filled in, moved from nearby","20 more bikes, picked at 9pm",18,4,234.2
+2025-09-02,"Filled in, moved from nearby","10 more bikes, same order every night",7,6,240.9
+2025-09-02,"Filled in, moved from nearby","Picked from the 6am count, without the Ferry Terminal",10,3,235.5
+2025-09-02,"Filled in, moved from nearby","Earlier, not more",10,1,245.6
+2025-09-03,Recorded,What the operator did,0,0,13.0
+2025-09-03,Recorded,"10 more bikes, picked from the 6am count",10,2,13.0
+2025-09-03,Recorded,"10 more bikes, picked at 9pm",5,3,13.0
+2025-09-03,Recorded,"20 more bikes, picked at 9pm",10,4,13.0
+2025-09-03,Recorded,"10 more bikes, same order every night",8,7,13.0
+2025-09-03,Recorded,"Picked from the 6am count, without the Ferry Terminal",10,2,13.0
+2025-09-03,Recorded,"Earlier, not more",5,1,13.0
+2025-09-03,"Filled in, nothing removed",What the operator did,0,0,221.3
+2025-09-03,"Filled in, nothing removed","10 more bikes, picked from the 6am count",10,2,201.3
+2025-09-03,"Filled in, nothing removed","10 more bikes, picked at 9pm",5,3,211.8
+2025-09-03,"Filled in, nothing removed","20 more bikes, picked at 9pm",10,4,205.8
+2025-09-03,"Filled in, nothing removed","10 more bikes, same order every night",8,7,213.9
+2025-09-03,"Filled in, nothing removed","Picked from the 6am count, without the Ferry Terminal",10,2,201.3
+2025-09-03,"Filled in, nothing removed","Earlier, not more",5,1,216.6
+2025-09-03,"Filled in, moved from nearby",What the operator did,0,0,210.1
+2025-09-03,"Filled in, moved from nearby","10 more bikes, picked from the 6am count",10,2,190.1
+2025-09-03,"Filled in, moved from nearby","10 more bikes, picked at 9pm",5,3,200.6
+2025-09-03,"Filled in, moved from nearby","20 more bikes, picked at 9pm",10,4,197.7
+2025-09-03,"Filled in, moved from nearby","10 more bikes, same order every night",8,7,203.8
+2025-09-03,"Filled in, moved from nearby","Picked from the 6am count, without the Ferry Terminal",10,2,190.1
+2025-09-03,"Filled in, moved from nearby","Earlier, not more",5,1,205.3
+2025-09-04,Recorded,What the operator did,0,0,2.0
+2025-09-04,Recorded,"10 more bikes, picked from the 6am count",10,4,2.0
+2025-09-04,Recorded,"10 more bikes, picked at 9pm",4,5,2.0
+2025-09-04,Recorded,"20 more bikes, picked at 9pm",9,6,2.0
+2025-09-04,Recorded,"10 more bikes, same order every night",7,7,2.0
+2025-09-04,Recorded,"Picked from the 6am count, without the Ferry Terminal",10,4,2.0
+2025-09-04,Recorded,"Earlier, not more",0,0,2.0
+2025-09-04,"Filled in, nothing removed",What the operator did,0,0,54.5
+2025-09-04,"Filled in, nothing removed","10 more bikes, picked from the 6am count",10,4,41.0
+2025-09-04,"Filled in, nothing removed","10 more bikes, picked at 9pm",4,5,51.5
+2025-09-04,"Filled in, nothing removed","20 more bikes, picked at 9pm",9,6,46.5
+2025-09-04,"Filled in, nothing removed","10 more bikes, same order every night",7,7,50.5
+2025-09-04,"Filled in, nothing removed","Picked from the 6am count, without the Ferry Terminal",10,4,41.0
+2025-09-04,"Filled in, nothing removed","Earlier, not more",0,0,54.5
+2025-09-04,"Filled in, moved from nearby",What the operator did,0,0,49.7
+2025-09-04,"Filled in, moved from nearby","10 more bikes, picked from the 6am count",10,4,36.4
+2025-09-04,"Filled in, moved from nearby","10 more bikes, picked at 9pm",4,5,46.7
+2025-09-04,"Filled in, moved from nearby","20 more bikes, picked at 9pm",9,6,41.7
+2025-09-04,"Filled in, moved from nearby","10 more bikes, same order every night",7,7,45.7
+2025-09-04,"Filled in, moved from nearby","Picked from the 6am count, without the Ferry Terminal",10,4,36.4
+2025-09-04,"Filled in, moved from nearby","Earlier, not more",0,0,49.7
+2025-09-05,Recorded,What the operator did,0,0,4.0
+2025-09-05,Recorded,"10 more bikes, picked from the 6am count",10,4,8.0
+2025-09-05,Recorded,"10 more bikes, picked at 9pm",10,5,5.0
+2025-09-05,Recorded,"20 more bikes, picked at 9pm",20,6,9.0
+2025-09-05,Recorded,"10 more bikes, same order every night",8,7,3.0
+2025-09-05,Recorded,"Picked from the 6am count, without the Ferry Terminal",10,3,8.0
+2025-09-05,Recorded,"Earlier, not more",10,1,3.0
+2025-09-05,"Filled in, nothing removed",What the operator did,0,0,185.8
+2025-09-05,"Filled in, nothing removed","10 more bikes, picked from the 6am count",10,4,174.9
+2025-09-05,"Filled in, nothing removed","10 more bikes, picked at 9pm",10,5,171.4
+2025-09-05,"Filled in, nothing removed","20 more bikes, picked at 9pm",20,6,163.7
+2025-09-05,"Filled in, nothing removed","10 more bikes, same order every night",8,7,174.9
+2025-09-05,"Filled in, nothing removed","Picked from the 6am count, without the Ferry Terminal",10,3,169.8
+2025-09-05,"Filled in, nothing removed","Earlier, not more",10,1,179.2
+2025-09-05,"Filled in, moved from nearby",What the operator did,0,0,163.2
+2025-09-05,"Filled in, moved from nearby","10 more bikes, picked from the 6am count",10,4,162.4
+2025-09-05,"Filled in, moved from nearby","10 more bikes, picked at 9pm",10,5,156.3
+2025-09-05,"Filled in, moved from nearby","20 more bikes, picked at 9pm",20,6,154.8
+2025-09-05,"Filled in, moved from nearby","10 more bikes, same order every night",8,7,156.0
+2025-09-05,"Filled in, moved from nearby","Picked from the 6am count, without the Ferry Terminal",10,3,157.4
+2025-09-05,"Filled in, moved from nearby","Earlier, not more",10,1,158.0
+2025-09-08,Recorded,What the operator did,0,0,21.0
+2025-09-08,Recorded,"10 more bikes, picked from the 6am count",10,2,17.0
+2025-09-08,Recorded,"10 more bikes, picked at 9pm",10,4,15.0
+2025-09-08,Recorded,"20 more bikes, picked at 9pm",20,4,15.0
+2025-09-08,Recorded,"10 more bikes, same order every night",10,7,19.0
+2025-09-08,Recorded,"Picked from the 6am count, without the Ferry Terminal",10,2,17.0
+2025-09-08,Recorded,"Earlier, not more",10,1,21.0
+2025-09-08,"Filled in, nothing removed",What the operator did,0,0,217.6
+2025-09-08,"Filled in, nothing removed","10 more bikes, picked from the 6am count",10,2,208.6
+2025-09-08,"Filled in, nothing removed","10 more bikes, picked at 9pm",10,4,204.7
+2025-09-08,"Filled in, nothing removed","20 more bikes, picked at 9pm",20,4,193.8
+2025-09-08,"Filled in, nothing removed","10 more bikes, same order every night",10,7,205.7
+2025-09-08,"Filled in, nothing removed","Picked from the 6am count, without the Ferry Terminal",10,2,208.6
+2025-09-08,"Filled in, nothing removed","Earlier, not more",10,1,217.6
+2025-09-08,"Filled in, moved from nearby",What the operator did,0,0,198.4
+2025-09-08,"Filled in, moved from nearby","10 more bikes, picked from the 6am count",10,2,191.0
+2025-09-08,"Filled in, moved from nearby","10 more bikes, picked at 9pm",10,4,187.9
+2025-09-08,"Filled in, moved from nearby","20 more bikes, picked at 9pm",20,4,180.7
+2025-09-08,"Filled in, moved from nearby","10 more bikes, same order every night",10,7,193.0
+2025-09-08,"Filled in, moved from nearby","Picked from the 6am count, without the Ferry Terminal",10,2,191.0
+2025-09-08,"Filled in, moved from nearby","Earlier, not more",10,1,200.0
+2025-09-09,Recorded,What the operator did,0,0,20.0
+2025-09-09,Recorded,"10 more bikes, picked from the 6am count",10,3,20.0
+2025-09-09,Recorded,"10 more bikes, picked at 9pm",10,3,20.0
+2025-09-09,Recorded,"20 more bikes, picked at 9pm",20,5,20.0
+2025-09-09,Recorded,"10 more bikes, same order every night",10,7,20.0
+2025-09-09,Recorded,"Picked from the 6am count, without the Ferry Terminal",10,4,20.0
+2025-09-09,Recorded,"Earlier, not more",10,1,20.0
+2025-09-09,"Filled in, nothing removed",What the operator did,0,0,243.1
+2025-09-09,"Filled in, nothing removed","10 more bikes, picked from the 6am count",10,3,224.1
+2025-09-09,"Filled in, nothing removed","10 more bikes, picked at 9pm",10,3,224.1
+2025-09-09,"Filled in, nothing removed","20 more bikes, picked at 9pm",20,5,214.9
+2025-09-09,"Filled in, nothing removed","10 more bikes, same order every night",10,7,225.1
+2025-09-09,"Filled in, nothing removed","Picked from the 6am count, without the Ferry Terminal",10,4,224.1
+2025-09-09,"Filled in, nothing removed","Earlier, not more",10,1,233.9
+2025-09-09,"Filled in, moved from nearby",What the operator did,0,0,227.3
+2025-09-09,"Filled in, moved from nearby","10 more bikes, picked from the 6am count",10,3,209.0
+2025-09-09,"Filled in, moved from nearby","10 more bikes, picked at 9pm",10,3,209.0
+2025-09-09,"Filled in, moved from nearby","20 more bikes, picked at 9pm",20,5,205.4
+2025-09-09,"Filled in, moved from nearby","10 more bikes, same order every night",10,7,212.3
+2025-09-09,"Filled in, moved from nearby","Picked from the 6am count, without the Ferry Terminal",10,4,209.8
+2025-09-09,"Filled in, moved from nearby","Earlier, not more",10,1,218.2
+2025-09-10,Recorded,What the operator did,0,0,18.0
+2025-09-10,Recorded,"10 more bikes, picked from the 6am count",10,2,18.0
+2025-09-10,Recorded,"10 more bikes, picked at 9pm",6,3,15.0
+2025-09-10,Recorded,"20 more bikes, picked at 9pm",8,4,15.0
+2025-09-10,Recorded,"10 more bikes, same order every night",10,7,15.0
+2025-09-10,Recorded,"Picked from the 6am count, without the Ferry Terminal",10,2,18.0
+2025-09-10,Recorded,"Earlier, not more",6,1,18.0
+2025-09-10,"Filled in, nothing removed",What the operator did,0,0,272.6
+2025-09-10,"Filled in, nothing removed","10 more bikes, picked from the 6am count",10,2,253.9
+2025-09-10,"Filled in, nothing removed","10 more bikes, picked at 9pm",6,3,260.8
+2025-09-10,"Filled in, nothing removed","20 more bikes, picked at 9pm",8,4,257.7
+2025-09-10,"Filled in, nothing removed","10 more bikes, same order every night",10,7,253.4
+2025-09-10,"Filled in, nothing removed","Picked from the 6am count, without the Ferry Terminal",10,2,253.9
+2025-09-10,"Filled in, nothing removed","Earlier, not more",6,1,266.7
+2025-09-10,"Filled in, moved from nearby",What the operator did,0,0,237.0
+2025-09-10,"Filled in, moved from nearby","10 more bikes, picked from the 6am count",10,2,219.6
+2025-09-10,"Filled in, moved from nearby","10 more bikes, picked at 9pm",6,3,226.1
+2025-09-10,"Filled in, moved from nearby","20 more bikes, picked at 9pm",8,4,224.6
+2025-09-10,"Filled in, moved from nearby","10 more bikes, same order every night",10,7,221.2
+2025-09-10,"Filled in, moved from nearby","Picked from the 6am count, without the Ferry Terminal",10,2,219.6
+2025-09-10,"Filled in, moved from nearby","Earlier, not more",6,1,231.1
+2025-09-11,Recorded,What the operator did,0,0,22.0
+2025-09-11,Recorded,"10 more bikes, picked from the 6am count",10,4,21.0
+2025-09-11,Recorded,"10 more bikes, picked at 9pm",10,3,21.0
+2025-09-11,Recorded,"20 more bikes, picked at 9pm",16,3,21.0
+2025-09-11,Recorded,"10 more bikes, same order every night",7,6,21.0
+2025-09-11,Recorded,"Picked from the 6am count, without the Ferry Terminal",10,4,21.0
+2025-09-11,Recorded,"Earlier, not more",10,1,22.0
+2025-09-11,"Filled in, nothing removed",What the operator did,0,0,223.2
+2025-09-11,"Filled in, nothing removed","10 more bikes, picked from the 6am count",10,4,204.1
+2025-09-11,"Filled in, nothing removed","10 more bikes, picked at 9pm",10,3,204.3
+2025-09-11,"Filled in, nothing removed","20 more bikes, picked at 9pm",16,3,196.0
+2025-09-11,"Filled in, nothing removed","10 more bikes, same order every night",7,6,215.2
+2025-09-11,"Filled in, nothing removed","Picked from the 6am count, without the Ferry Terminal",10,4,204.1
+2025-09-11,"Filled in, nothing removed","Earlier, not more",10,1,213.3
+2025-09-11,"Filled in, moved from nearby",What the operator did,0,0,206.6
+2025-09-11,"Filled in, moved from nearby","10 more bikes, picked from the 6am count",10,4,189.0
+2025-09-11,"Filled in, moved from nearby","10 more bikes, picked at 9pm",10,3,189.3
+2025-09-11,"Filled in, moved from nearby","20 more bikes, picked at 9pm",16,3,182.9
+2025-09-11,"Filled in, moved from nearby","10 more bikes, same order every night",7,6,198.9
+2025-09-11,"Filled in, moved from nearby","Picked from the 6am count, without the Ferry Terminal",10,4,189.0
+2025-09-11,"Filled in, moved from nearby","Earlier, not more",10,1,197.0
+2025-09-12,Recorded,What the operator did,0,0,15.0
+2025-09-12,Recorded,"10 more bikes, picked from the 6am count",10,2,15.0
+2025-09-12,Recorded,"10 more bikes, picked at 9pm",10,4,15.0
+2025-09-12,Recorded,"20 more bikes, picked at 9pm",20,6,15.0
+2025-09-12,Recorded,"10 more bikes, same order every night",10,7,15.0
+2025-09-12,Recorded,"Picked from the 6am count, without the Ferry Terminal",10,2,15.0
+2025-09-12,Recorded,"Earlier, not more",0,0,15.0
+2025-09-12,"Filled in, nothing removed",What the operator did,0,0,149.7
+2025-09-12,"Filled in, nothing removed","10 more bikes, picked from the 6am count",10,2,139.4
+2025-09-12,"Filled in, nothing removed","10 more bikes, picked at 9pm",10,4,142.4
+2025-09-12,"Filled in, nothing removed","20 more bikes, picked at 9pm",20,6,136.4
+2025-09-12,"Filled in, nothing removed","10 more bikes, same order every night",10,7,140.5
+2025-09-12,"Filled in, nothing removed","Picked from the 6am count, without the Ferry Terminal",10,2,139.4
+2025-09-12,"Filled in, nothing removed","Earlier, not more",0,0,149.7
+2025-09-12,"Filled in, moved from nearby",What the operator did,0,0,128.2
+2025-09-12,"Filled in, moved from nearby","10 more bikes, picked from the 6am count",10,2,118.5
+2025-09-12,"Filled in, moved from nearby","10 more bikes, picked at 9pm",10,4,121.2
+2025-09-12,"Filled in, moved from nearby","20 more bikes, picked at 9pm",20,6,115.9
+2025-09-12,"Filled in, moved from nearby","10 more bikes, same order every night",10,7,120.8
+2025-09-12,"Filled in, moved from nearby","Picked from the 6am count, without the Ferry Terminal",10,2,118.5
+2025-09-12,"Filled in, moved from nearby","Earlier, not more",0,0,128.2
+2025-09-15,Recorded,What the operator did,0,0,13.0
+2025-09-15,Recorded,"10 more bikes, picked from the 6am count",10,4,12.0
+2025-09-15,Recorded,"10 more bikes, picked at 9pm",10,4,12.0
+2025-09-15,Recorded,"20 more bikes, picked at 9pm",20,5,12.0
+2025-09-15,Recorded,"10 more bikes, same order every night",10,7,12.0
+2025-09-15,Recorded,"Picked from the 6am count, without the Ferry Terminal",10,4,12.0
+2025-09-15,Recorded,"Earlier, not more",10,1,13.0
+2025-09-15,"Filled in, nothing removed",What the operator did,0,0,167.1
+2025-09-15,"Filled in, nothing removed","10 more bikes, picked from the 6am count",10,4,154.5
+2025-09-15,"Filled in, nothing removed","10 more bikes, picked at 9pm",10,4,153.8
+2025-09-15,"Filled in, nothing removed","20 more bikes, picked at 9pm",20,5,150.6
+2025-09-15,"Filled in, nothing removed","10 more bikes, same order every night",10,7,151.3
+2025-09-15,"Filled in, nothing removed","Picked from the 6am count, without the Ferry Terminal",10,4,154.5
+2025-09-15,"Filled in, nothing removed","Earlier, not more",10,1,167.1
+2025-09-15,"Filled in, moved from nearby",What the operator did,0,0,141.3
+2025-09-15,"Filled in, moved from nearby","10 more bikes, picked from the 6am count",10,4,135.6
+2025-09-15,"Filled in, moved from nearby","10 more bikes, picked at 9pm",10,4,134.7
+2025-09-15,"Filled in, moved from nearby","20 more bikes, picked at 9pm",20,5,133.0
+2025-09-15,"Filled in, moved from nearby","10 more bikes, same order every night",10,7,131.3
+2025-09-15,"Filled in, moved from nearby","Picked from the 6am count, without the Ferry Terminal",10,4,135.6
+2025-09-15,"Filled in, moved from nearby","Earlier, not more",10,1,141.3
+2025-09-16,Recorded,What the operator did,0,0,9.0
+2025-09-16,Recorded,"10 more bikes, picked from the 6am count",10,3,8.0
+2025-09-16,Recorded,"10 more bikes, picked at 9pm",10,4,8.0
+2025-09-16,Recorded,"20 more bikes, picked at 9pm",20,4,8.0
+2025-09-16,Recorded,"10 more bikes, same order every night",9,7,8.0
+2025-09-16,Recorded,"Picked from the 6am count, without the Ferry Terminal",10,2,8.0
+2025-09-16,Recorded,"Earlier, not more",10,1,8.0
+2025-09-16,"Filled in, nothing removed",What the operator did,0,0,270.8
+2025-09-16,"Filled in, nothing removed","10 more bikes, picked from the 6am count",10,3,250.8
+2025-09-16,"Filled in, nothing removed","10 more bikes, picked at 9pm",10,4,253.2
+2025-09-16,"Filled in, nothing removed","20 more bikes, picked at 9pm",20,4,240.8
+2025-09-16,"Filled in, nothing removed","10 more bikes, same order every night",9,7,254.9
+2025-09-16,"Filled in, nothing removed","Picked from the 6am count, without the Ferry Terminal",10,2,250.8
+2025-09-16,"Filled in, nothing removed","Earlier, not more",10,1,260.8
+2025-09-16,"Filled in, moved from nearby",What the operator did,0,0,241.0
+2025-09-16,"Filled in, moved from nearby","10 more bikes, picked from the 6am count",10,3,222.3
+2025-09-16,"Filled in, moved from nearby","10 more bikes, picked at 9pm",10,4,231.1
+2025-09-16,"Filled in, moved from nearby","20 more bikes, picked at 9pm",20,4,225.2
+2025-09-16,"Filled in, moved from nearby","10 more bikes, same order every night",9,7,228.0
+2025-09-16,"Filled in, moved from nearby","Picked from the 6am count, without the Ferry Terminal",10,2,222.3
+2025-09-16,"Filled in, moved from nearby","Earlier, not more",10,1,232.3
+2025-09-17,Recorded,What the operator did,0,0,15.0
+2025-09-17,Recorded,"10 more bikes, picked from the 6am count",10,3,12.0
+2025-09-17,Recorded,"10 more bikes, picked at 9pm",10,3,14.0
+2025-09-17,Recorded,"20 more bikes, picked at 9pm",19,5,15.0
+2025-09-17,Recorded,"10 more bikes, same order every night",8,7,12.0
+2025-09-17,Recorded,"Picked from the 6am count, without the Ferry Terminal",10,3,12.0
+2025-09-17,Recorded,"Earlier, not more",10,1,14.0
+2025-09-17,"Filled in, nothing removed",What the operator did,0,0,234.9
+2025-09-17,"Filled in, nothing removed","10 more bikes, picked from the 6am count",10,3,221.1
+2025-09-17,"Filled in, nothing removed","10 more bikes, picked at 9pm",10,3,224.1
+2025-09-17,"Filled in, nothing removed","20 more bikes, picked at 9pm",19,5,213.5
+2025-09-17,"Filled in, nothing removed","10 more bikes, same order every night",8,7,223.2
+2025-09-17,"Filled in, nothing removed","Picked from the 6am count, without the Ferry Terminal",10,3,221.1
+2025-09-17,"Filled in, nothing removed","Earlier, not more",10,1,225.1
+2025-09-17,"Filled in, moved from nearby",What the operator did,0,0,192.0
+2025-09-17,"Filled in, moved from nearby","10 more bikes, picked from the 6am count",10,3,178.2
+2025-09-17,"Filled in, moved from nearby","10 more bikes, picked at 9pm",10,3,181.2
+2025-09-17,"Filled in, moved from nearby","20 more bikes, picked at 9pm",19,5,171.2
+2025-09-17,"Filled in, moved from nearby","10 more bikes, same order every night",8,7,183.6
+2025-09-17,"Filled in, moved from nearby","Picked from the 6am count, without the Ferry Terminal",10,3,178.2
+2025-09-17,"Filled in, moved from nearby","Earlier, not more",10,1,182.0
+2025-09-18,Recorded,What the operator did,0,0,13.0
+2025-09-18,Recorded,"10 more bikes, picked from the 6am count",10,3,13.0
+2025-09-18,Recorded,"10 more bikes, picked at 9pm",9,4,13.0
+2025-09-18,Recorded,"20 more bikes, picked at 9pm",18,4,13.0
+2025-09-18,Recorded,"10 more bikes, same order every night",7,6,14.0
+2025-09-18,Recorded,"Picked from the 6am count, without the Ferry Terminal",10,3,13.0
+2025-09-18,Recorded,"Earlier, not more",10,1,13.0
+2025-09-18,"Filled in, nothing removed",What the operator did,0,0,210.3
+2025-09-18,"Filled in, nothing removed","10 more bikes, picked from the 6am count",10,3,194.4
+2025-09-18,"Filled in, nothing removed","10 more bikes, picked at 9pm",9,4,197.8
+2025-09-18,"Filled in, nothing removed","20 more bikes, picked at 9pm",18,4,196.9
+2025-09-18,"Filled in, nothing removed","10 more bikes, same order every night",7,6,203.1
+2025-09-18,"Filled in, nothing removed","Picked from the 6am count, without the Ferry Terminal",10,3,194.4
+2025-09-18,"Filled in, nothing removed","Earlier, not more",10,1,202.4
+2025-09-18,"Filled in, moved from nearby",What the operator did,0,0,200.9
+2025-09-18,"Filled in, moved from nearby","10 more bikes, picked from the 6am count",10,3,186.7
+2025-09-18,"Filled in, moved from nearby","10 more bikes, picked at 9pm",9,4,190.0
+2025-09-18,"Filled in, moved from nearby","20 more bikes, picked at 9pm",18,4,189.4
+2025-09-18,"Filled in, moved from nearby","10 more bikes, same order every night",7,6,194.4
+2025-09-18,"Filled in, moved from nearby","Picked from the 6am count, without the Ferry Terminal",10,3,186.7
+2025-09-18,"Filled in, moved from nearby","Earlier, not more",10,1,193.7
+2025-09-19,Recorded,What the operator did,0,0,12.0
+2025-09-19,Recorded,"10 more bikes, picked from the 6am count",10,3,14.0
+2025-09-19,Recorded,"10 more bikes, picked at 9pm",10,3,14.0
+2025-09-19,Recorded,"20 more bikes, picked at 9pm",20,4,15.0
+2025-09-19,Recorded,"10 more bikes, same order every night",9,7,14.0
+2025-09-19,Recorded,"Picked from the 6am count, without the Ferry Terminal",10,3,14.0
+2025-09-19,Recorded,"Earlier, not more",10,1,12.0
+2025-09-19,"Filled in, nothing removed",What the operator did,0,0,166.7
+2025-09-19,"Filled in, nothing removed","10 more bikes, picked from the 6am count",10,3,153.8
+2025-09-19,"Filled in, nothing removed","10 more bikes, picked at 9pm",10,3,156.8
+2025-09-19,"Filled in, nothing removed","20 more bikes, picked at 9pm",20,4,153.9
+2025-09-19,"Filled in, nothing removed","10 more bikes, same order every night",9,7,160.8
+2025-09-19,"Filled in, nothing removed","Picked from the 6am count, without the Ferry Terminal",10,3,153.8
+2025-09-19,"Filled in, nothing removed","Earlier, not more",10,1,158.8
+2025-09-19,"Filled in, moved from nearby",What the operator did,0,0,138.7
+2025-09-19,"Filled in, moved from nearby","10 more bikes, picked from the 6am count",10,3,132.0
+2025-09-19,"Filled in, moved from nearby","10 more bikes, picked at 9pm",10,3,135.0
+2025-09-19,"Filled in, moved from nearby","20 more bikes, picked at 9pm",20,4,133.9
+2025-09-19,"Filled in, moved from nearby","10 more bikes, same order every night",9,7,135.1
+2025-09-19,"Filled in, moved from nearby","Picked from the 6am count, without the Ferry Terminal",10,3,132.0
+2025-09-19,"Filled in, moved from nearby","Earlier, not more",10,1,135.2
+2025-09-22,Recorded,What the operator did,0,0,10.0
+2025-09-22,Recorded,"10 more bikes, picked from the 6am count",10,3,9.0
+2025-09-22,Recorded,"10 more bikes, picked at 9pm",10,3,9.0
+2025-09-22,Recorded,"20 more bikes, picked at 9pm",20,3,9.0
+2025-09-22,Recorded,"10 more bikes, same order every night",8,6,10.0
+2025-09-22,Recorded,"Picked from the 6am count, without the Ferry Terminal",10,3,9.0
+2025-09-22,Recorded,"Earlier, not more",10,1,10.0
+2025-09-22,"Filled in, nothing removed",What the operator did,0,0,111.2
+2025-09-22,"Filled in, nothing removed","10 more bikes, picked from the 6am count",10,3,108.6
+2025-09-22,"Filled in, nothing removed","10 more bikes, picked at 9pm",10,3,108.6
+2025-09-22,"Filled in, nothing removed","20 more bikes, picked at 9pm",20,3,108.4
+2025-09-22,"Filled in, nothing removed","10 more bikes, same order every night",8,6,107.5
+2025-09-22,"Filled in, nothing removed","Picked from the 6am count, without the Ferry Terminal",10,3,108.6
+2025-09-22,"Filled in, nothing removed","Earlier, not more",10,1,109.6
+2025-09-22,"Filled in, moved from nearby",What the operator did,0,0,121.7
+2025-09-22,"Filled in, moved from nearby","10 more bikes, picked from the 6am count",10,3,120.4
+2025-09-22,"Filled in, moved from nearby","10 more bikes, picked at 9pm",10,3,120.4
+2025-09-22,"Filled in, moved from nearby","20 more bikes, picked at 9pm",20,3,120.8
+2025-09-22,"Filled in, moved from nearby","10 more bikes, same order every night",8,6,117.5
+2025-09-22,"Filled in, moved from nearby","Picked from the 6am count, without the Ferry Terminal",10,3,120.4
+2025-09-22,"Filled in, moved from nearby","Earlier, not more",10,1,120.8
+2025-09-23,Recorded,What the operator did,0,0,14.0
+2025-09-23,Recorded,"10 more bikes, picked from the 6am count",10,4,14.0
+2025-09-23,Recorded,"10 more bikes, picked at 9pm",10,3,14.0
+2025-09-23,Recorded,"20 more bikes, picked at 9pm",20,4,14.0
+2025-09-23,Recorded,"10 more bikes, same order every night",10,7,13.0
+2025-09-23,Recorded,"Picked from the 6am count, without the Ferry Terminal",10,4,14.0
+2025-09-23,Recorded,"Earlier, not more",10,1,13.0
+2025-09-23,"Filled in, nothing removed",What the operator did,0,0,264.6
+2025-09-23,"Filled in, nothing removed","10 more bikes, picked from the 6am count",10,4,245.6
+2025-09-23,"Filled in, nothing removed","10 more bikes, picked at 9pm",10,3,249.6
+2025-09-23,"Filled in, nothing removed","20 more bikes, picked at 9pm",20,4,240.5
+2025-09-23,"Filled in, nothing removed","10 more bikes, same order every night",10,7,250.4
+2025-09-23,"Filled in, nothing removed","Picked from the 6am count, without the Ferry Terminal",10,4,245.6
+2025-09-23,"Filled in, nothing removed","Earlier, not more",10,1,254.6
+2025-09-23,"Filled in, moved from nearby",What the operator did,0,0,246.0
+2025-09-23,"Filled in, moved from nearby","10 more bikes, picked from the 6am count",10,4,228.0
+2025-09-23,"Filled in, moved from nearby","10 more bikes, picked at 9pm",10,3,231.8
+2025-09-23,"Filled in, moved from nearby","20 more bikes, picked at 9pm",20,4,226.7
+2025-09-23,"Filled in, moved from nearby","10 more bikes, same order every night",10,7,230.4
+2025-09-23,"Filled in, moved from nearby","Picked from the 6am count, without the Ferry Terminal",10,4,228.0
+2025-09-23,"Filled in, moved from nearby","Earlier, not more",10,1,236.8
+2025-09-24,Recorded,What the operator did,0,0,12.0
+2025-09-24,Recorded,"10 more bikes, picked from the 6am count",10,4,11.0
+2025-09-24,Recorded,"10 more bikes, picked at 9pm",10,3,12.0
+2025-09-24,Recorded,"20 more bikes, picked at 9pm",15,4,12.0
+2025-09-24,Recorded,"10 more bikes, same order every night",10,7,11.0
+2025-09-24,Recorded,"Picked from the 6am count, without the Ferry Terminal",10,4,11.0
+2025-09-24,Recorded,"Earlier, not more",10,1,12.0
+2025-09-24,"Filled in, nothing removed",What the operator did,0,0,281.6
+2025-09-24,"Filled in, nothing removed","10 more bikes, picked from the 6am count",10,4,262.9
+2025-09-24,"Filled in, nothing removed","10 more bikes, picked at 9pm",10,3,263.5
+2025-09-24,"Filled in, nothing removed","20 more bikes, picked at 9pm",15,4,258.1
+2025-09-24,"Filled in, nothing removed","10 more bikes, same order every night",10,7,265.6
+2025-09-24,"Filled in, nothing removed","Picked from the 6am count, without the Ferry Terminal",10,4,262.9
+2025-09-24,"Filled in, nothing removed","Earlier, not more",10,1,273.5
+2025-09-24,"Filled in, moved from nearby",What the operator did,0,0,246.3
+2025-09-24,"Filled in, moved from nearby","10 more bikes, picked from the 6am count",10,4,233.2
+2025-09-24,"Filled in, moved from nearby","10 more bikes, picked at 9pm",10,3,233.5
+2025-09-24,"Filled in, moved from nearby","20 more bikes, picked at 9pm",15,4,229.3
+2025-09-24,"Filled in, moved from nearby","10 more bikes, same order every night",10,7,236.4
+2025-09-24,"Filled in, moved from nearby","Picked from the 6am count, without the Ferry Terminal",10,4,233.2
+2025-09-24,"Filled in, moved from nearby","Earlier, not more",10,1,243.5
+2025-09-25,Recorded,What the operator did,0,0,12.0
+2025-09-25,Recorded,"10 more bikes, picked from the 6am count",10,3,11.0
+2025-09-25,Recorded,"10 more bikes, picked at 9pm",10,3,11.0
+2025-09-25,Recorded,"20 more bikes, picked at 9pm",20,5,12.0
+2025-09-25,Recorded,"10 more bikes, same order every night",9,7,11.0
+2025-09-25,Recorded,"Picked from the 6am count, without the Ferry Terminal",10,3,11.0
+2025-09-25,Recorded,"Earlier, not more",10,1,12.0
+2025-09-25,"Filled in, nothing removed",What the operator did,0,0,87.0
+2025-09-25,"Filled in, nothing removed","10 more bikes, picked from the 6am count",10,3,71.0
+2025-09-25,"Filled in, nothing removed","10 more bikes, picked at 9pm",10,3,71.5
+2025-09-25,"Filled in, nothing removed","20 more bikes, picked at 9pm",20,5,67.6
+2025-09-25,"Filled in, nothing removed","10 more bikes, same order every night",9,7,76.7
+2025-09-25,"Filled in, nothing removed","Picked from the 6am count, without the Ferry Terminal",10,3,71.0
+2025-09-25,"Filled in, nothing removed","Earlier, not more",10,1,87.0
+2025-09-25,"Filled in, moved from nearby",What the operator did,0,0,78.6
+2025-09-25,"Filled in, moved from nearby","10 more bikes, picked from the 6am count",10,3,65.4
+2025-09-25,"Filled in, moved from nearby","10 more bikes, picked at 9pm",10,3,65.5
+2025-09-25,"Filled in, moved from nearby","20 more bikes, picked at 9pm",20,5,65.2
+2025-09-25,"Filled in, moved from nearby","10 more bikes, same order every night",9,7,68.7
+2025-09-25,"Filled in, moved from nearby","Picked from the 6am count, without the Ferry Terminal",10,3,65.4
+2025-09-25,"Filled in, moved from nearby","Earlier, not more",10,1,78.3
+2025-09-26,Recorded,What the operator did,0,0,10.0
+2025-09-26,Recorded,"10 more bikes, picked from the 6am count",10,3,9.0
+2025-09-26,Recorded,"10 more bikes, picked at 9pm",10,3,9.0
+2025-09-26,Recorded,"20 more bikes, picked at 9pm",20,4,9.0
+2025-09-26,Recorded,"10 more bikes, same order every night",7,6,8.0
+2025-09-26,Recorded,"Picked from the 6am count, without the Ferry Terminal",10,3,9.0
+2025-09-26,Recorded,"Earlier, not more",10,1,10.0
+2025-09-26,"Filled in, nothing removed",What the operator did,0,0,173.1
+2025-09-26,"Filled in, nothing removed","10 more bikes, picked from the 6am count",10,3,159.5
+2025-09-26,"Filled in, nothing removed","10 more bikes, picked at 9pm",10,3,159.2
+2025-09-26,"Filled in, nothing removed","20 more bikes, picked at 9pm",20,4,157.8
+2025-09-26,"Filled in, nothing removed","10 more bikes, same order every night",7,6,165.2
+2025-09-26,"Filled in, nothing removed","Picked from the 6am count, without the Ferry Terminal",10,3,159.5
+2025-09-26,"Filled in, nothing removed","Earlier, not more",10,1,164.0
+2025-09-26,"Filled in, moved from nearby",What the operator did,0,0,117.1
+2025-09-26,"Filled in, moved from nearby","10 more bikes, picked from the 6am count",10,3,104.3
+2025-09-26,"Filled in, moved from nearby","10 more bikes, picked at 9pm",10,3,104.0
+2025-09-26,"Filled in, moved from nearby","20 more bikes, picked at 9pm",20,4,103.2
+2025-09-26,"Filled in, moved from nearby","10 more bikes, same order every night",7,6,110.0
+2025-09-26,"Filled in, moved from nearby","Picked from the 6am count, without the Ferry Terminal",10,3,104.3
+2025-09-26,"Filled in, moved from nearby","Earlier, not more",10,1,108.8
+2025-09-29,Recorded,What the operator did,0,0,15.0
+2025-09-29,Recorded,"10 more bikes, picked from the 6am count",10,4,13.0
+2025-09-29,Recorded,"10 more bikes, picked at 9pm",10,3,13.0
+2025-09-29,Recorded,"20 more bikes, picked at 9pm",14,5,13.0
+2025-09-29,Recorded,"10 more bikes, same order every night",8,6,13.0
+2025-09-29,Recorded,"Picked from the 6am count, without the Ferry Terminal",10,4,13.0
+2025-09-29,Recorded,"Earlier, not more",10,1,14.0
+2025-09-29,"Filled in, nothing removed",What the operator did,0,0,151.9
+2025-09-29,"Filled in, nothing removed","10 more bikes, picked from the 6am count",10,4,140.9
+2025-09-29,"Filled in, nothing removed","10 more bikes, picked at 9pm",10,3,146.5
+2025-09-29,"Filled in, nothing removed","20 more bikes, picked at 9pm",14,5,146.6
+2025-09-29,"Filled in, nothing removed","10 more bikes, same order every night",8,6,146.4
+2025-09-29,"Filled in, nothing removed","Picked from the 6am count, without the Ferry Terminal",10,4,140.9
+2025-09-29,"Filled in, nothing removed","Earlier, not more",10,1,150.8
+2025-09-29,"Filled in, moved from nearby",What the operator did,0,0,156.2
+2025-09-29,"Filled in, moved from nearby","10 more bikes, picked from the 6am count",10,4,146.2
+2025-09-29,"Filled in, moved from nearby","10 more bikes, picked at 9pm",10,3,148.7
+2025-09-29,"Filled in, moved from nearby","20 more bikes, picked at 9pm",14,5,148.3
+2025-09-29,"Filled in, moved from nearby","10 more bikes, same order every night",8,6,151.2
+2025-09-29,"Filled in, moved from nearby","Picked from the 6am count, without the Ferry Terminal",10,4,146.2
+2025-09-29,"Filled in, moved from nearby","Earlier, not more",10,1,155.5
+2025-09-30,Recorded,What the operator did,0,0,21.0
+2025-09-30,Recorded,"10 more bikes, picked from the 6am count",10,4,22.0
+2025-09-30,Recorded,"10 more bikes, picked at 9pm",10,4,21.0
+2025-09-30,Recorded,"20 more bikes, picked at 9pm",16,5,24.0
+2025-09-30,Recorded,"10 more bikes, same order every night",9,7,23.0
+2025-09-30,Recorded,"Picked from the 6am count, without the Ferry Terminal",10,4,22.0
+2025-09-30,Recorded,"Earlier, not more",10,1,21.0
+2025-09-30,"Filled in, nothing removed",What the operator did,0,0,203.1
+2025-09-30,"Filled in, nothing removed","10 more bikes, picked from the 6am count",10,4,192.4
+2025-09-30,"Filled in, nothing removed","10 more bikes, picked at 9pm",10,4,187.5
+2025-09-30,"Filled in, nothing removed","20 more bikes, picked at 9pm",16,5,188.4
+2025-09-30,"Filled in, nothing removed","10 more bikes, same order every night",9,7,196.1
+2025-09-30,"Filled in, nothing removed","Picked from the 6am count, without the Ferry Terminal",10,4,192.4
+2025-09-30,"Filled in, nothing removed","Earlier, not more",10,1,198.9
+2025-09-30,"Filled in, moved from nearby",What the operator did,0,0,213.7
+2025-09-30,"Filled in, moved from nearby","10 more bikes, picked from the 6am count",10,4,202.7
+2025-09-30,"Filled in, moved from nearby","10 more bikes, picked at 9pm",10,4,198.0
+2025-09-30,"Filled in, moved from nearby","20 more bikes, picked at 9pm",16,5,198.5
+2025-09-30,"Filled in, moved from nearby","10 more bikes, same order every night",9,7,206.1
+2025-09-30,"Filled in, moved from nearby","Picked from the 6am count, without the Ferry Terminal",10,4,202.7
+2025-09-30,"Filled in, moved from nearby","Earlier, not more",10,1,205.7
+2025-10-01,Recorded,What the operator did,0,0,17.0
+2025-10-01,Recorded,"10 more bikes, picked from the 6am count",10,4,13.0
+2025-10-01,Recorded,"10 more bikes, picked at 9pm",10,4,15.0
+2025-10-01,Recorded,"20 more bikes, picked at 9pm",19,5,16.0
+2025-10-01,Recorded,"10 more bikes, same order every night",9,7,13.0
+2025-10-01,Recorded,"Picked from the 6am count, without the Ferry Terminal",10,4,13.0
+2025-10-01,Recorded,"Earlier, not more",8,1,15.0
+2025-10-01,"Filled in, nothing removed",What the operator did,0,0,319.3
+2025-10-01,"Filled in, nothing removed","10 more bikes, picked from the 6am count",10,4,306.3
+2025-10-01,"Filled in, nothing removed","10 more bikes, picked at 9pm",10,4,306.0
+2025-10-01,"Filled in, nothing removed","20 more bikes, picked at 9pm",19,5,299.9
+2025-10-01,"Filled in, nothing removed","10 more bikes, same order every night",9,7,304.4
+2025-10-01,"Filled in, nothing removed","Picked from the 6am count, without the Ferry Terminal",10,4,306.3
+2025-10-01,"Filled in, nothing removed","Earlier, not more",8,1,311.4
+2025-10-01,"Filled in, moved from nearby",What the operator did,0,0,271.6
+2025-10-01,"Filled in, moved from nearby","10 more bikes, picked from the 6am count",10,4,258.7
+2025-10-01,"Filled in, moved from nearby","10 more bikes, picked at 9pm",10,4,259.9
+2025-10-01,"Filled in, moved from nearby","20 more bikes, picked at 9pm",19,5,259.1
+2025-10-01,"Filled in, moved from nearby","10 more bikes, same order every night",9,7,259.6
+2025-10-01,"Filled in, moved from nearby","Picked from the 6am count, without the Ferry Terminal",10,4,258.7
+2025-10-01,"Filled in, moved from nearby","Earlier, not more",8,1,263.7
+2025-10-02,Recorded,What the operator did,0,0,11.0
+2025-10-02,Recorded,"10 more bikes, picked from the 6am count",10,3,9.0
+2025-10-02,Recorded,"10 more bikes, picked at 9pm",10,3,9.0
+2025-10-02,Recorded,"20 more bikes, picked at 9pm",20,4,9.0
+2025-10-02,Recorded,"10 more bikes, same order every night",8,7,10.0
+2025-10-02,Recorded,"Picked from the 6am count, without the Ferry Terminal",10,3,9.0
+2025-10-02,Recorded,"Earlier, not more",10,1,11.0
+2025-10-02,"Filled in, nothing removed",What the operator did,0,0,221.6
+2025-10-02,"Filled in, nothing removed","10 more bikes, picked from the 6am count",10,3,203.9
+2025-10-02,"Filled in, nothing removed","10 more bikes, picked at 9pm",10,3,203.1
+2025-10-02,"Filled in, nothing removed","20 more bikes, picked at 9pm",20,4,189.5
+2025-10-02,"Filled in, nothing removed","10 more bikes, same order every night",8,7,210.9
+2025-10-02,"Filled in, nothing removed","Picked from the 6am count, without the Ferry Terminal",10,3,203.9
+2025-10-02,"Filled in, nothing removed","Earlier, not more",10,1,211.6
+2025-10-02,"Filled in, moved from nearby",What the operator did,0,0,191.5
+2025-10-02,"Filled in, moved from nearby","10 more bikes, picked from the 6am count",10,3,176.4
+2025-10-02,"Filled in, moved from nearby","10 more bikes, picked at 9pm",10,3,175.4
+2025-10-02,"Filled in, moved from nearby","20 more bikes, picked at 9pm",20,4,166.2
+2025-10-02,"Filled in, moved from nearby","10 more bikes, same order every night",8,7,183.0
+2025-10-02,"Filled in, moved from nearby","Picked from the 6am count, without the Ferry Terminal",10,3,176.4
+2025-10-02,"Filled in, moved from nearby","Earlier, not more",10,1,182.0
+2025-10-03,Recorded,What the operator did,0,0,11.0
+2025-10-03,Recorded,"10 more bikes, picked from the 6am count",10,3,11.0
+2025-10-03,Recorded,"10 more bikes, picked at 9pm",10,4,12.0
+2025-10-03,Recorded,"20 more bikes, picked at 9pm",19,5,16.0
+2025-10-03,Recorded,"10 more bikes, same order every night",10,7,10.0
+2025-10-03,Recorded,"Picked from the 6am count, without the Ferry Terminal",10,3,11.0
+2025-10-03,Recorded,"Earlier, not more",10,1,11.0
+2025-10-03,"Filled in, nothing removed",What the operator did,0,0,185.8
+2025-10-03,"Filled in, nothing removed","10 more bikes, picked from the 6am count",10,3,171.2
+2025-10-03,"Filled in, nothing removed","10 more bikes, picked at 9pm",10,4,175.9
+2025-10-03,"Filled in, nothing removed","20 more bikes, picked at 9pm",19,5,171.7
+2025-10-03,"Filled in, nothing removed","10 more bikes, same order every night",10,7,174.8
+2025-10-03,"Filled in, nothing removed","Picked from the 6am count, without the Ferry Terminal",10,3,171.2
+2025-10-03,"Filled in, nothing removed","Earlier, not more",10,1,182.8
+2025-10-03,"Filled in, moved from nearby",What the operator did,0,0,147.3
+2025-10-03,"Filled in, moved from nearby","10 more bikes, picked from the 6am count",10,3,132.9
+2025-10-03,"Filled in, moved from nearby","10 more bikes, picked at 9pm",10,4,139.5
+2025-10-03,"Filled in, moved from nearby","20 more bikes, picked at 9pm",19,5,135.7
+2025-10-03,"Filled in, moved from nearby","10 more bikes, same order every night",10,7,139.8
+2025-10-03,"Filled in, moved from nearby","Picked from the 6am count, without the Ferry Terminal",10,3,132.9
+2025-10-03,"Filled in, moved from nearby","Earlier, not more",10,1,138.8
+2025-10-06,Recorded,What the operator did,0,0,0.0
+2025-10-06,Recorded,"10 more bikes, picked from the 6am count",10,4,0.0
+2025-10-06,Recorded,"10 more bikes, picked at 9pm",10,4,0.0
+2025-10-06,Recorded,"20 more bikes, picked at 9pm",14,5,1.0
+2025-10-06,Recorded,"10 more bikes, same order every night",10,7,0.0
+2025-10-06,Recorded,"Picked from the 6am count, without the Ferry Terminal",10,3,0.0
+2025-10-06,Recorded,"Earlier, not more",10,1,0.0
+2025-10-06,"Filled in, nothing removed",What the operator did,0,0,162.3
+2025-10-06,"Filled in, nothing removed","10 more bikes, picked from the 6am count",10,4,144.3
+2025-10-06,"Filled in, nothing removed","10 more bikes, picked at 9pm",10,4,155.3
+2025-10-06,"Filled in, nothing removed","20 more bikes, picked at 9pm",14,5,154.3
+2025-10-06,"Filled in, nothing removed","10 more bikes, same order every night",10,7,150.3
+2025-10-06,"Filled in, nothing removed","Picked from the 6am count, without the Ferry Terminal",10,3,145.3
+2025-10-06,"Filled in, nothing removed","Earlier, not more",10,1,152.3
+2025-10-06,"Filled in, moved from nearby",What the operator did,0,0,146.3
+2025-10-06,"Filled in, moved from nearby","10 more bikes, picked from the 6am count",10,4,128.4
+2025-10-06,"Filled in, moved from nearby","10 more bikes, picked at 9pm",10,4,144.8
+2025-10-06,"Filled in, moved from nearby","20 more bikes, picked at 9pm",14,5,143.8
+2025-10-06,"Filled in, moved from nearby","10 more bikes, same order every night",10,7,135.9
+2025-10-06,"Filled in, moved from nearby","Picked from the 6am count, without the Ferry Terminal",10,3,129.4
+2025-10-06,"Filled in, moved from nearby","Earlier, not more",10,1,136.4
+2025-10-07,Recorded,What the operator did,0,0,15.0
+2025-10-07,Recorded,"10 more bikes, picked from the 6am count",10,3,14.0
+2025-10-07,Recorded,"10 more bikes, picked at 9pm",10,5,10.0
+2025-10-07,Recorded,"20 more bikes, picked at 9pm",18,5,10.0
+2025-10-07,Recorded,"10 more bikes, same order every night",10,7,12.0
+2025-10-07,Recorded,"Picked from the 6am count, without the Ferry Terminal",10,3,14.0
+2025-10-07,Recorded,"Earlier, not more",0,0,15.0
+2025-10-07,"Filled in, nothing removed",What the operator did,0,0,211.1
+2025-10-07,"Filled in, nothing removed","10 more bikes, picked from the 6am count",10,3,191.8
+2025-10-07,"Filled in, nothing removed","10 more bikes, picked at 9pm",10,5,192.7
+2025-10-07,"Filled in, nothing removed","20 more bikes, picked at 9pm",18,5,179.9
+2025-10-07,"Filled in, nothing removed","10 more bikes, same order every night",10,7,195.3
+2025-10-07,"Filled in, nothing removed","Picked from the 6am count, without the Ferry Terminal",10,3,191.8
+2025-10-07,"Filled in, nothing removed","Earlier, not more",0,0,211.1
+2025-10-07,"Filled in, moved from nearby",What the operator did,0,0,172.1
+2025-10-07,"Filled in, moved from nearby","10 more bikes, picked from the 6am count",10,3,155.1
+2025-10-07,"Filled in, moved from nearby","10 more bikes, picked at 9pm",10,5,154.7
+2025-10-07,"Filled in, moved from nearby","20 more bikes, picked at 9pm",18,5,147.7
+2025-10-07,"Filled in, moved from nearby","10 more bikes, same order every night",10,7,158.9
+2025-10-07,"Filled in, moved from nearby","Picked from the 6am count, without the Ferry Terminal",10,3,155.1
+2025-10-07,"Filled in, moved from nearby","Earlier, not more",0,0,172.1
+2025-10-08,Recorded,What the operator did,0,0,18.0
+2025-10-08,Recorded,"10 more bikes, picked from the 6am count",10,2,16.0
+2025-10-08,Recorded,"10 more bikes, picked at 9pm",10,3,16.0
+2025-10-08,Recorded,"20 more bikes, picked at 9pm",19,3,16.0
+2025-10-08,Recorded,"10 more bikes, same order every night",8,6,13.0
+2025-10-08,Recorded,"Picked from the 6am count, without the Ferry Terminal",10,2,16.0
+2025-10-08,Recorded,"Earlier, not more",10,1,16.0
+2025-10-08,"Filled in, nothing removed",What the operator did,0,0,266.0
+2025-10-08,"Filled in, nothing removed","10 more bikes, picked from the 6am count",10,2,246.0
+2025-10-08,"Filled in, nothing removed","10 more bikes, picked at 9pm",10,3,246.0
+2025-10-08,"Filled in, nothing removed","20 more bikes, picked at 9pm",19,3,231.4
+2025-10-08,"Filled in, nothing removed","10 more bikes, same order every night",8,6,252.0
+2025-10-08,"Filled in, nothing removed","Picked from the 6am count, without the Ferry Terminal",10,2,246.0
+2025-10-08,"Filled in, nothing removed","Earlier, not more",10,1,265.0
+2025-10-08,"Filled in, moved from nearby",What the operator did,0,0,250.9
+2025-10-08,"Filled in, moved from nearby","10 more bikes, picked from the 6am count",10,2,231.5
+2025-10-08,"Filled in, moved from nearby","10 more bikes, picked at 9pm",10,3,231.5
+2025-10-08,"Filled in, moved from nearby","20 more bikes, picked at 9pm",19,3,219.6
+2025-10-08,"Filled in, moved from nearby","10 more bikes, same order every night",8,6,237.8
+2025-10-08,"Filled in, moved from nearby","Picked from the 6am count, without the Ferry Terminal",10,2,231.5
+2025-10-08,"Filled in, moved from nearby","Earlier, not more",10,1,244.0
+2025-10-09,Recorded,What the operator did,0,0,14.0
+2025-10-09,Recorded,"10 more bikes, picked from the 6am count",10,4,14.0
+2025-10-09,Recorded,"10 more bikes, picked at 9pm",10,3,14.0
+2025-10-09,Recorded,"20 more bikes, picked at 9pm",20,4,14.0
+2025-10-09,Recorded,"10 more bikes, same order every night",9,7,14.0
+2025-10-09,Recorded,"Picked from the 6am count, without the Ferry Terminal",10,4,14.0
+2025-10-09,Recorded,"Earlier, not more",10,1,14.0
+2025-10-09,"Filled in, nothing removed",What the operator did,0,0,218.1
+2025-10-09,"Filled in, nothing removed","10 more bikes, picked from the 6am count",10,4,206.0
+2025-10-09,"Filled in, nothing removed","10 more bikes, picked at 9pm",10,3,206.0
+2025-10-09,"Filled in, nothing removed","20 more bikes, picked at 9pm",20,4,196.6
+2025-10-09,"Filled in, nothing removed","10 more bikes, same order every night",9,7,208.0
+2025-10-09,"Filled in, nothing removed","Picked from the 6am count, without the Ferry Terminal",10,4,206.0
+2025-10-09,"Filled in, nothing removed","Earlier, not more",10,1,216.0
+2025-10-09,"Filled in, moved from nearby",What the operator did,0,0,209.5
+2025-10-09,"Filled in, moved from nearby","10 more bikes, picked from the 6am count",10,4,197.2
+2025-10-09,"Filled in, moved from nearby","10 more bikes, picked at 9pm",10,3,197.4
+2025-10-09,"Filled in, moved from nearby","20 more bikes, picked at 9pm",20,4,188.1
+2025-10-09,"Filled in, moved from nearby","10 more bikes, same order every night",9,7,201.0
+2025-10-09,"Filled in, moved from nearby","Picked from the 6am count, without the Ferry Terminal",10,4,197.2
+2025-10-09,"Filled in, moved from nearby","Earlier, not more",10,1,207.4
+2025-10-10,Recorded,What the operator did,0,0,10.0
+2025-10-10,Recorded,"10 more bikes, picked from the 6am count",10,3,9.0
+2025-10-10,Recorded,"10 more bikes, picked at 9pm",10,3,9.0
+2025-10-10,Recorded,"20 more bikes, picked at 9pm",20,3,10.0
+2025-10-10,Recorded,"10 more bikes, same order every night",10,7,11.0
+2025-10-10,Recorded,"Picked from the 6am count, without the Ferry Terminal",10,3,9.0
+2025-10-10,Recorded,"Earlier, not more",10,1,9.0
+2025-10-10,"Filled in, nothing removed",What the operator did,0,0,82.9
+2025-10-10,"Filled in, nothing removed","10 more bikes, picked from the 6am count",10,3,73.7
+2025-10-10,"Filled in, nothing removed","10 more bikes, picked at 9pm",10,3,75.5
+2025-10-10,"Filled in, nothing removed","20 more bikes, picked at 9pm",20,3,72.1
+2025-10-10,"Filled in, nothing removed","10 more bikes, same order every night",10,7,76.1
+2025-10-10,"Filled in, nothing removed","Picked from the 6am count, without the Ferry Terminal",10,3,73.7
+2025-10-10,"Filled in, nothing removed","Earlier, not more",10,1,77.1
+2025-10-10,"Filled in, moved from nearby",What the operator did,0,0,69.6
+2025-10-10,"Filled in, moved from nearby","10 more bikes, picked from the 6am count",10,3,60.7
+2025-10-10,"Filled in, moved from nearby","10 more bikes, picked at 9pm",10,3,62.5
+2025-10-10,"Filled in, moved from nearby","20 more bikes, picked at 9pm",20,3,59.7
+2025-10-10,"Filled in, moved from nearby","10 more bikes, same order every night",10,7,63.0
+2025-10-10,"Filled in, moved from nearby","Picked from the 6am count, without the Ferry Terminal",10,3,60.7
+2025-10-10,"Filled in, moved from nearby","Earlier, not more",10,1,64.0
+2025-10-14,Recorded,What the operator did,0,0,10.0
+2025-10-14,Recorded,"10 more bikes, picked from the 6am count",10,3,10.0
+2025-10-14,Recorded,"10 more bikes, picked at 9pm",10,5,10.0
+2025-10-14,Recorded,"20 more bikes, picked at 9pm",20,6,10.0
+2025-10-14,Recorded,"10 more bikes, same order every night",10,7,10.0
+2025-10-14,Recorded,"Picked from the 6am count, without the Ferry Terminal",10,3,10.0
+2025-10-14,Recorded,"Earlier, not more",10,1,10.0
+2025-10-14,"Filled in, nothing removed",What the operator did,0,0,195.1
+2025-10-14,"Filled in, nothing removed","10 more bikes, picked from the 6am count",10,3,194.9
+2025-10-14,"Filled in, nothing removed","10 more bikes, picked at 9pm",10,5,191.9
+2025-10-14,"Filled in, nothing removed","20 more bikes, picked at 9pm",20,6,188.9
+2025-10-14,"Filled in, nothing removed","10 more bikes, same order every night",10,7,186.9
+2025-10-14,"Filled in, nothing removed","Picked from the 6am count, without the Ferry Terminal",10,3,194.9
+2025-10-14,"Filled in, nothing removed","Earlier, not more",10,1,195.1
+2025-10-14,"Filled in, moved from nearby",What the operator did,0,0,156.0
+2025-10-14,"Filled in, moved from nearby","10 more bikes, picked from the 6am count",10,3,156.0
+2025-10-14,"Filled in, moved from nearby","10 more bikes, picked at 9pm",10,5,154.0
+2025-10-14,"Filled in, moved from nearby","20 more bikes, picked at 9pm",20,6,154.2
+2025-10-14,"Filled in, moved from nearby","10 more bikes, same order every night",10,7,149.3
+2025-10-14,"Filled in, moved from nearby","Picked from the 6am count, without the Ferry Terminal",10,3,156.0
+2025-10-14,"Filled in, moved from nearby","Earlier, not more",10,1,156.0
+2025-10-15,Recorded,What the operator did,0,0,13.0
+2025-10-15,Recorded,"10 more bikes, picked from the 6am count",10,4,11.0
+2025-10-15,Recorded,"10 more bikes, picked at 9pm",9,5,12.0
+2025-10-15,Recorded,"20 more bikes, picked at 9pm",12,6,13.0
+2025-10-15,Recorded,"10 more bikes, same order every night",8,7,13.0
+2025-10-15,Recorded,"Picked from the 6am count, without the Ferry Terminal",10,4,11.0
+2025-10-15,Recorded,"Earlier, not more",5,1,13.0
+2025-10-15,"Filled in, nothing removed",What the operator did,0,0,194.4
+2025-10-15,"Filled in, nothing removed","10 more bikes, picked from the 6am count",10,4,185.0
+2025-10-15,"Filled in, nothing removed","10 more bikes, picked at 9pm",9,5,186.4
+2025-10-15,"Filled in, nothing removed","20 more bikes, picked at 9pm",12,6,183.9
+2025-10-15,"Filled in, nothing removed","10 more bikes, same order every night",8,7,189.0
+2025-10-15,"Filled in, nothing removed","Picked from the 6am count, without the Ferry Terminal",10,4,185.0
+2025-10-15,"Filled in, nothing removed","Earlier, not more",5,1,194.0
+2025-10-15,"Filled in, moved from nearby",What the operator did,0,0,180.7
+2025-10-15,"Filled in, moved from nearby","10 more bikes, picked from the 6am count",10,4,170.7
+2025-10-15,"Filled in, moved from nearby","10 more bikes, picked at 9pm",9,5,170.6
+2025-10-15,"Filled in, moved from nearby","20 more bikes, picked at 9pm",12,6,169.1
+2025-10-15,"Filled in, moved from nearby","10 more bikes, same order every night",8,7,172.9
+2025-10-15,"Filled in, moved from nearby","Picked from the 6am count, without the Ferry Terminal",10,4,170.7
+2025-10-15,"Filled in, moved from nearby","Earlier, not more",5,1,177.7
+2025-10-16,Recorded,What the operator did,0,0,13.0
+2025-10-16,Recorded,"10 more bikes, picked from the 6am count",10,2,13.0
+2025-10-16,Recorded,"10 more bikes, picked at 9pm",6,4,13.0
+2025-10-16,Recorded,"20 more bikes, picked at 9pm",10,5,13.0
+2025-10-16,Recorded,"10 more bikes, same order every night",9,7,15.0
+2025-10-16,Recorded,"Picked from the 6am count, without the Ferry Terminal",10,2,13.0
+2025-10-16,Recorded,"Earlier, not more",10,1,13.0
+2025-10-16,"Filled in, nothing removed",What the operator did,0,0,151.2
+2025-10-16,"Filled in, nothing removed","10 more bikes, picked from the 6am count",10,2,135.5
+2025-10-16,"Filled in, nothing removed","10 more bikes, picked at 9pm",6,4,141.1
+2025-10-16,"Filled in, nothing removed","20 more bikes, picked at 9pm",10,5,135.1
+2025-10-16,"Filled in, nothing removed","10 more bikes, same order every night",9,7,141.5
+2025-10-16,"Filled in, nothing removed","Picked from the 6am count, without the Ferry Terminal",10,2,135.5
+2025-10-16,"Filled in, nothing removed","Earlier, not more",10,1,150.5
+2025-10-16,"Filled in, moved from nearby",What the operator did,0,0,155.6
+2025-10-16,"Filled in, moved from nearby","10 more bikes, picked from the 6am count",10,2,140.5
+2025-10-16,"Filled in, moved from nearby","10 more bikes, picked at 9pm",6,4,146.7
+2025-10-16,"Filled in, moved from nearby","20 more bikes, picked at 9pm",10,5,142.4
+2025-10-16,"Filled in, moved from nearby","10 more bikes, same order every night",9,7,148.7
+2025-10-16,"Filled in, moved from nearby","Picked from the 6am count, without the Ferry Terminal",10,2,140.5
+2025-10-16,"Filled in, moved from nearby","Earlier, not more",10,1,151.6
+2025-10-17,Recorded,What the operator did,0,0,3.0
+2025-10-17,Recorded,"10 more bikes, picked from the 6am count",10,4,3.0
+2025-10-17,Recorded,"10 more bikes, picked at 9pm",10,6,3.0
+2025-10-17,Recorded,"20 more bikes, picked at 9pm",15,6,3.0
+2025-10-17,Recorded,"10 more bikes, same order every night",9,7,3.0
+2025-10-17,Recorded,"Picked from the 6am count, without the Ferry Terminal",10,4,3.0
+2025-10-17,Recorded,"Earlier, not more",10,1,3.0
+2025-10-17,"Filled in, nothing removed",What the operator did,0,0,88.0
+2025-10-17,"Filled in, nothing removed","10 more bikes, picked from the 6am count",10,4,79.3
+2025-10-17,"Filled in, nothing removed","10 more bikes, picked at 9pm",10,6,79.3
+2025-10-17,"Filled in, nothing removed","20 more bikes, picked at 9pm",15,6,75.5
+2025-10-17,"Filled in, nothing removed","10 more bikes, same order every night",9,7,79.5
+2025-10-17,"Filled in, nothing removed","Picked from the 6am count, without the Ferry Terminal",10,4,79.3
+2025-10-17,"Filled in, nothing removed","Earlier, not more",10,1,87.1
+2025-10-17,"Filled in, moved from nearby",What the operator did,0,0,76.9
+2025-10-17,"Filled in, moved from nearby","10 more bikes, picked from the 6am count",10,4,69.0
+2025-10-17,"Filled in, moved from nearby","10 more bikes, picked at 9pm",10,6,68.7
+2025-10-17,"Filled in, moved from nearby","20 more bikes, picked at 9pm",15,6,66.5
+2025-10-17,"Filled in, moved from nearby","10 more bikes, same order every night",9,7,70.1
+2025-10-17,"Filled in, moved from nearby","Picked from the 6am count, without the Ferry Terminal",10,4,69.0
+2025-10-17,"Filled in, moved from nearby","Earlier, not more",10,1,76.2
+2025-10-20,Recorded,What the operator did,0,0,10.0
+2025-10-20,Recorded,"10 more bikes, picked from the 6am count",10,5,10.0
+2025-10-20,Recorded,"10 more bikes, picked at 9pm",10,5,10.0
+2025-10-20,Recorded,"20 more bikes, picked at 9pm",20,7,10.0
+2025-10-20,Recorded,"10 more bikes, same order every night",10,7,9.0
+2025-10-20,Recorded,"Picked from the 6am count, without the Ferry Terminal",10,5,9.0
+2025-10-20,Recorded,"Earlier, not more",0,0,10.0
+2025-10-20,"Filled in, nothing removed",What the operator did,0,0,132.2
+2025-10-20,"Filled in, nothing removed","10 more bikes, picked from the 6am count",10,5,121.0
+2025-10-20,"Filled in, nothing removed","10 more bikes, picked at 9pm",10,5,121.2
+2025-10-20,"Filled in, nothing removed","20 more bikes, picked at 9pm",20,7,113.9
+2025-10-20,"Filled in, nothing removed","10 more bikes, same order every night",10,7,120.5
+2025-10-20,"Filled in, nothing removed","Picked from the 6am count, without the Ferry Terminal",10,5,122.1
+2025-10-20,"Filled in, nothing removed","Earlier, not more",0,0,132.2
+2025-10-20,"Filled in, moved from nearby",What the operator did,0,0,107.2
+2025-10-20,"Filled in, moved from nearby","10 more bikes, picked from the 6am count",10,5,97.0
+2025-10-20,"Filled in, moved from nearby","10 more bikes, picked at 9pm",10,5,98.3
+2025-10-20,"Filled in, moved from nearby","20 more bikes, picked at 9pm",20,7,98.5
+2025-10-20,"Filled in, moved from nearby","10 more bikes, same order every night",10,7,97.7
+2025-10-20,"Filled in, moved from nearby","Picked from the 6am count, without the Ferry Terminal",10,5,99.4
+2025-10-20,"Filled in, moved from nearby","Earlier, not more",0,0,107.2
+2025-10-21,Recorded,What the operator did,0,0,17.0
+2025-10-21,Recorded,"10 more bikes, picked from the 6am count",10,4,15.0
+2025-10-21,Recorded,"10 more bikes, picked at 9pm",10,4,14.0
+2025-10-21,Recorded,"20 more bikes, picked at 9pm",11,4,14.0
+2025-10-21,Recorded,"10 more bikes, same order every night",10,7,15.0
+2025-10-21,Recorded,"Picked from the 6am count, without the Ferry Terminal",10,4,15.0
+2025-10-21,Recorded,"Earlier, not more",10,1,17.0
+2025-10-21,"Filled in, nothing removed",What the operator did,0,0,271.4
+2025-10-21,"Filled in, nothing removed","10 more bikes, picked from the 6am count",10,4,261.4
+2025-10-21,"Filled in, nothing removed","10 more bikes, picked at 9pm",10,4,258.4
+2025-10-21,"Filled in, nothing removed","20 more bikes, picked at 9pm",11,4,256.9
+2025-10-21,"Filled in, nothing removed","10 more bikes, same order every night",10,7,257.9
+2025-10-21,"Filled in, nothing removed","Picked from the 6am count, without the Ferry Terminal",10,4,261.4
+2025-10-21,"Filled in, nothing removed","Earlier, not more",10,1,271.4
+2025-10-21,"Filled in, moved from nearby",What the operator did,0,0,236.2
+2025-10-21,"Filled in, moved from nearby","10 more bikes, picked from the 6am count",10,4,227.1
+2025-10-21,"Filled in, moved from nearby","10 more bikes, picked at 9pm",10,4,226.8
+2025-10-21,"Filled in, moved from nearby","20 more bikes, picked at 9pm",11,4,225.8
+2025-10-21,"Filled in, moved from nearby","10 more bikes, same order every night",10,7,231.0
+2025-10-21,"Filled in, moved from nearby","Picked from the 6am count, without the Ferry Terminal",10,4,227.1
+2025-10-21,"Filled in, moved from nearby","Earlier, not more",10,1,237.1
+2025-10-22,Recorded,What the operator did,0,0,19.0
+2025-10-22,Recorded,"10 more bikes, picked from the 6am count",10,3,19.0
+2025-10-22,Recorded,"10 more bikes, picked at 9pm",10,3,19.0
+2025-10-22,Recorded,"20 more bikes, picked at 9pm",20,4,20.0
+2025-10-22,Recorded,"10 more bikes, same order every night",10,7,15.0
+2025-10-22,Recorded,"Picked from the 6am count, without the Ferry Terminal",10,3,19.0
+2025-10-22,Recorded,"Earlier, not more",10,1,19.0
+2025-10-22,"Filled in, nothing removed",What the operator did,0,0,258.0
+2025-10-22,"Filled in, nothing removed","10 more bikes, picked from the 6am count",10,3,238.1
+2025-10-22,"Filled in, nothing removed","10 more bikes, picked at 9pm",10,3,238.2
+2025-10-22,"Filled in, nothing removed","20 more bikes, picked at 9pm",20,4,222.0
+2025-10-22,"Filled in, nothing removed","10 more bikes, same order every night",10,7,240.4
+2025-10-22,"Filled in, nothing removed","Picked from the 6am count, without the Ferry Terminal",10,3,238.4
+2025-10-22,"Filled in, nothing removed","Earlier, not more",10,1,248.1
+2025-10-22,"Filled in, moved from nearby",What the operator did,0,0,235.9
+2025-10-22,"Filled in, moved from nearby","10 more bikes, picked from the 6am count",10,3,216.4
+2025-10-22,"Filled in, moved from nearby","10 more bikes, picked at 9pm",10,3,217.6
+2025-10-22,"Filled in, moved from nearby","20 more bikes, picked at 9pm",20,4,208.0
+2025-10-22,"Filled in, moved from nearby","10 more bikes, same order every night",10,7,221.3
+2025-10-22,"Filled in, moved from nearby","Picked from the 6am count, without the Ferry Terminal",10,3,217.4
+2025-10-22,"Filled in, moved from nearby","Earlier, not more",10,1,226.4
+2025-10-23,Recorded,What the operator did,0,0,22.0
+2025-10-23,Recorded,"10 more bikes, picked from the 6am count",10,4,19.0
+2025-10-23,Recorded,"10 more bikes, picked at 9pm",10,4,20.0
+2025-10-23,Recorded,"20 more bikes, picked at 9pm",19,6,21.0
+2025-10-23,Recorded,"10 more bikes, same order every night",10,7,18.0
+2025-10-23,Recorded,"Picked from the 6am count, without the Ferry Terminal",10,4,19.0
+2025-10-23,Recorded,"Earlier, not more",10,1,21.0
+2025-10-23,"Filled in, nothing removed",What the operator did,0,0,205.9
+2025-10-23,"Filled in, nothing removed","10 more bikes, picked from the 6am count",10,4,188.3
+2025-10-23,"Filled in, nothing removed","10 more bikes, picked at 9pm",10,4,191.7
+2025-10-23,"Filled in, nothing removed","20 more bikes, picked at 9pm",19,6,183.3
+2025-10-23,"Filled in, nothing removed","10 more bikes, same order every night",10,7,188.1
+2025-10-23,"Filled in, nothing removed","Picked from the 6am count, without the Ferry Terminal",10,4,188.3
+2025-10-23,"Filled in, nothing removed","Earlier, not more",10,1,201.7
+2025-10-23,"Filled in, moved from nearby",What the operator did,0,0,194.2
+2025-10-23,"Filled in, moved from nearby","10 more bikes, picked from the 6am count",10,4,187.2
+2025-10-23,"Filled in, moved from nearby","10 more bikes, picked at 9pm",10,4,186.1
+2025-10-23,"Filled in, moved from nearby","20 more bikes, picked at 9pm",19,6,185.4
+2025-10-23,"Filled in, moved from nearby","10 more bikes, same order every night",10,7,181.7
+2025-10-23,"Filled in, moved from nearby","Picked from the 6am count, without the Ferry Terminal",10,4,187.2
+2025-10-23,"Filled in, moved from nearby","Earlier, not more",10,1,193.3
+2025-10-24,Recorded,What the operator did,0,0,9.0
+2025-10-24,Recorded,"10 more bikes, picked from the 6am count",10,5,5.0
+2025-10-24,Recorded,"10 more bikes, picked at 9pm",10,5,7.0
+2025-10-24,Recorded,"20 more bikes, picked at 9pm",20,5,7.0
+2025-10-24,Recorded,"10 more bikes, same order every night",9,7,7.0
+2025-10-24,Recorded,"Picked from the 6am count, without the Ferry Terminal",10,4,5.0
+2025-10-24,Recorded,"Earlier, not more",10,1,9.0
+2025-10-24,"Filled in, nothing removed",What the operator did,0,0,86.7
+2025-10-24,"Filled in, nothing removed","10 more bikes, picked from the 6am count",10,5,67.4
+2025-10-24,"Filled in, nothing removed","10 more bikes, picked at 9pm",10,5,69.5
+2025-10-24,"Filled in, nothing removed","20 more bikes, picked at 9pm",20,5,57.5
+2025-10-24,"Filled in, nothing removed","10 more bikes, same order every night",9,7,70.5
+2025-10-24,"Filled in, nothing removed","Picked from the 6am count, without the Ferry Terminal",10,4,67.9
+2025-10-24,"Filled in, nothing removed","Earlier, not more",10,1,78.8
+2025-10-24,"Filled in, moved from nearby",What the operator did,0,0,73.9
+2025-10-24,"Filled in, moved from nearby","10 more bikes, picked from the 6am count",10,5,57.5
+2025-10-24,"Filled in, moved from nearby","10 more bikes, picked at 9pm",10,5,60.5
+2025-10-24,"Filled in, moved from nearby","20 more bikes, picked at 9pm",20,5,50.8
+2025-10-24,"Filled in, moved from nearby","10 more bikes, same order every night",9,7,59.4
+2025-10-24,"Filled in, moved from nearby","Picked from the 6am count, without the Ferry Terminal",10,4,58.7
+2025-10-24,"Filled in, moved from nearby","Earlier, not more",10,1,66.0
+2025-10-27,Recorded,What the operator did,0,0,12.0
+2025-10-27,Recorded,"10 more bikes, picked from the 6am count",10,4,12.0
+2025-10-27,Recorded,"10 more bikes, picked at 9pm",10,4,12.0
+2025-10-27,Recorded,"20 more bikes, picked at 9pm",20,6,14.0
+2025-10-27,Recorded,"10 more bikes, same order every night",10,7,13.0
+2025-10-27,Recorded,"Picked from the 6am count, without the Ferry Terminal",10,3,12.0
+2025-10-27,Recorded,"Earlier, not more",10,1,12.0
+2025-10-27,"Filled in, nothing removed",What the operator did,0,0,216.8
+2025-10-27,"Filled in, nothing removed","10 more bikes, picked from the 6am count",10,4,207.8
+2025-10-27,"Filled in, nothing removed","10 more bikes, picked at 9pm",10,4,207.8
+2025-10-27,"Filled in, nothing removed","20 more bikes, picked at 9pm",20,6,199.9
+2025-10-27,"Filled in, nothing removed","10 more bikes, same order every night",10,7,208.9
+2025-10-27,"Filled in, nothing removed","Picked from the 6am count, without the Ferry Terminal",10,3,207.8
+2025-10-27,"Filled in, nothing removed","Earlier, not more",10,1,216.8
+2025-10-27,"Filled in, moved from nearby",What the operator did,0,0,170.8
+2025-10-27,"Filled in, moved from nearby","10 more bikes, picked from the 6am count",10,4,161.9
+2025-10-27,"Filled in, moved from nearby","10 more bikes, picked at 9pm",10,4,161.9
+2025-10-27,"Filled in, moved from nearby","20 more bikes, picked at 9pm",20,6,155.1
+2025-10-27,"Filled in, moved from nearby","10 more bikes, same order every night",10,7,163.5
+2025-10-27,"Filled in, moved from nearby","Picked from the 6am count, without the Ferry Terminal",10,3,162.1
+2025-10-27,"Filled in, moved from nearby","Earlier, not more",10,1,170.8
+2025-10-28,Recorded,What the operator did,0,0,12.0
+2025-10-28,Recorded,"10 more bikes, picked from the 6am count",10,3,12.0
+2025-10-28,Recorded,"10 more bikes, picked at 9pm",10,4,11.0
+2025-10-28,Recorded,"20 more bikes, picked at 9pm",20,5,11.0
+2025-10-28,Recorded,"10 more bikes, same order every night",10,7,13.0
+2025-10-28,Recorded,"Picked from the 6am count, without the Ferry Terminal",10,2,12.0
+2025-10-28,Recorded,"Earlier, not more",10,1,12.0
+2025-10-28,"Filled in, nothing removed",What the operator did,0,0,159.1
+2025-10-28,"Filled in, nothing removed","10 more bikes, picked from the 6am count",10,3,152.8
+2025-10-28,"Filled in, nothing removed","10 more bikes, picked at 9pm",10,4,152.8
+2025-10-28,"Filled in, nothing removed","20 more bikes, picked at 9pm",20,5,145.8
+2025-10-28,"Filled in, nothing removed","10 more bikes, same order every night",10,7,153.8
+2025-10-28,"Filled in, nothing removed","Picked from the 6am count, without the Ferry Terminal",10,2,153.8
+2025-10-28,"Filled in, nothing removed","Earlier, not more",10,1,159.1
+2025-10-28,"Filled in, moved from nearby",What the operator did,0,0,150.9
+2025-10-28,"Filled in, moved from nearby","10 more bikes, picked from the 6am count",10,3,147.6
+2025-10-28,"Filled in, moved from nearby","10 more bikes, picked at 9pm",10,4,147.6
+2025-10-28,"Filled in, moved from nearby","20 more bikes, picked at 9pm",20,5,140.7
+2025-10-28,"Filled in, moved from nearby","10 more bikes, same order every night",10,7,144.8
+2025-10-28,"Filled in, moved from nearby","Picked from the 6am count, without the Ferry Terminal",10,2,148.6
+2025-10-28,"Filled in, moved from nearby","Earlier, not more",10,1,150.9
+2025-10-29,Recorded,What the operator did,0,0,12.0
+2025-10-29,Recorded,"10 more bikes, picked from the 6am count",10,4,14.0
+2025-10-29,Recorded,"10 more bikes, picked at 9pm",7,4,12.0
+2025-10-29,Recorded,"20 more bikes, picked at 9pm",8,6,13.0
+2025-10-29,Recorded,"10 more bikes, same order every night",10,7,13.0
+2025-10-29,Recorded,"Picked from the 6am count, without the Ferry Terminal",10,3,14.0
+2025-10-29,Recorded,"Earlier, not more",7,1,12.0
+2025-10-29,"Filled in, nothing removed",What the operator did,0,0,170.5
+2025-10-29,"Filled in, nothing removed","10 more bikes, picked from the 6am count",10,4,161.4
+2025-10-29,"Filled in, nothing removed","10 more bikes, picked at 9pm",7,4,162.4
+2025-10-29,"Filled in, nothing removed","20 more bikes, picked at 9pm",8,6,164.1
+2025-10-29,"Filled in, nothing removed","10 more bikes, same order every night",10,7,161.1
+2025-10-29,"Filled in, nothing removed","Picked from the 6am count, without the Ferry Terminal",10,3,161.4
+2025-10-29,"Filled in, nothing removed","Earlier, not more",7,1,169.4
+2025-10-29,"Filled in, moved from nearby",What the operator did,0,0,163.4
+2025-10-29,"Filled in, moved from nearby","10 more bikes, picked from the 6am count",10,4,156.4
+2025-10-29,"Filled in, moved from nearby","10 more bikes, picked at 9pm",7,4,157.7
+2025-10-29,"Filled in, moved from nearby","20 more bikes, picked at 9pm",8,6,159.3
+2025-10-29,"Filled in, moved from nearby","10 more bikes, same order every night",10,7,156.8
+2025-10-29,"Filled in, moved from nearby","Picked from the 6am count, without the Ferry Terminal",10,3,156.3
+2025-10-29,"Filled in, moved from nearby","Earlier, not more",7,1,164.7
+2025-10-30,Recorded,What the operator did,0,0,8.0
+2025-10-30,Recorded,"10 more bikes, picked from the 6am count",10,3,8.0
+2025-10-30,Recorded,"10 more bikes, picked at 9pm",10,3,8.0
+2025-10-30,Recorded,"20 more bikes, picked at 9pm",20,4,8.0
+2025-10-30,Recorded,"10 more bikes, same order every night",8,6,8.0
+2025-10-30,Recorded,"Picked from the 6am count, without the Ferry Terminal",10,3,8.0
+2025-10-30,Recorded,"Earlier, not more",0,0,8.0
+2025-10-30,"Filled in, nothing removed",What the operator did,0,0,116.7
+2025-10-30,"Filled in, nothing removed","10 more bikes, picked from the 6am count",10,3,100.0
+2025-10-30,"Filled in, nothing removed","10 more bikes, picked at 9pm",10,3,100.0
+2025-10-30,"Filled in, nothing removed","20 more bikes, picked at 9pm",20,4,97.9
+2025-10-30,"Filled in, nothing removed","10 more bikes, same order every night",8,6,103.9
+2025-10-30,"Filled in, nothing removed","Picked from the 6am count, without the Ferry Terminal",10,3,100.0
+2025-10-30,"Filled in, nothing removed","Earlier, not more",0,0,116.7
+2025-10-30,"Filled in, moved from nearby",What the operator did,0,0,108.3
+2025-10-30,"Filled in, moved from nearby","10 more bikes, picked from the 6am count",10,3,94.4
+2025-10-30,"Filled in, moved from nearby","10 more bikes, picked at 9pm",10,3,94.4
+2025-10-30,"Filled in, moved from nearby","20 more bikes, picked at 9pm",20,4,92.4
+2025-10-30,"Filled in, moved from nearby","10 more bikes, same order every night",8,6,97.1
+2025-10-30,"Filled in, moved from nearby","Picked from the 6am count, without the Ferry Terminal",10,3,94.4
+2025-10-30,"Filled in, moved from nearby","Earlier, not more",0,0,108.3
+2025-10-31,Recorded,What the operator did,0,0,1.0
+2025-10-31,Recorded,"10 more bikes, picked from the 6am count",10,4,1.0
+2025-10-31,Recorded,"10 more bikes, picked at 9pm",10,4,1.0
+2025-10-31,Recorded,"20 more bikes, picked at 9pm",20,5,3.0
+2025-10-31,Recorded,"10 more bikes, same order every night",8,6,1.0
+2025-10-31,Recorded,"Picked from the 6am count, without the Ferry Terminal",10,3,1.0
+2025-10-31,Recorded,"Earlier, not more",0,0,1.0
+2025-10-31,"Filled in, nothing removed",What the operator did,0,0,28.2
+2025-10-31,"Filled in, nothing removed","10 more bikes, picked from the 6am count",10,4,18.5
+2025-10-31,"Filled in, nothing removed","10 more bikes, picked at 9pm",10,4,18.3
+2025-10-31,"Filled in, nothing removed","20 more bikes, picked at 9pm",20,5,14.3
+2025-10-31,"Filled in, nothing removed","10 more bikes, same order every night",8,6,21.3
+2025-10-31,"Filled in, nothing removed","Picked from the 6am count, without the Ferry Terminal",10,3,21.5
+2025-10-31,"Filled in, nothing removed","Earlier, not more",0,0,28.2
+2025-10-31,"Filled in, moved from nearby",What the operator did,0,0,24.5
+2025-10-31,"Filled in, moved from nearby","10 more bikes, picked from the 6am count",10,4,15.9
+2025-10-31,"Filled in, moved from nearby","10 more bikes, picked at 9pm",10,4,15.1
+2025-10-31,"Filled in, moved from nearby","20 more bikes, picked at 9pm",20,5,13.1
+2025-10-31,"Filled in, moved from nearby","10 more bikes, same order every night",8,6,17.6
+2025-10-31,"Filled in, moved from nearby","Picked from the 6am count, without the Ferry Terminal",10,3,19.3
+2025-10-31,"Filled in, moved from nearby","Earlier, not more",0,0,24.5

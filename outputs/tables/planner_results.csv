@@ -1,0 +1,55 @@
+version,replay,policy,budget,moved,stops,failures,vs_operator,vs_low,vs_high,vs_operator_pct,mornings_better
+Recorded,no morning moves,No overnight moves,0,0.0,0.0,60.28,22.35,18.26,26.6,58.92,1
+Recorded,with the operator's morning moves,No overnight moves,0,0.0,0.0,35.58,23.02,18.95,27.4,183.33,1
+Recorded,no morning moves,What the operator did,operator,31.14,3.95,37.93,0.0,0.0,0.0,0.0,0
+Recorded,with the operator's morning moves,What the operator did,operator,31.14,3.95,12.56,0.0,0.0,0.0,0.0,0
+Recorded,no morning moves,Plan with hindsight,operator,31.14,12.14,37.93,0.0,-2.56,2.65,0.0,19
+Recorded,with the operator's morning moves,Plan with hindsight,operator,31.14,12.14,20.72,8.16,5.79,10.67,65.0,6
+Recorded,no morning moves,Plan known at 9pm,operator,26.95,12.81,42.53,4.6,1.37,7.63,12.14,11
+Recorded,with the operator's morning moves,Plan known at 9pm,operator,26.95,12.81,24.28,11.72,8.65,15.02,93.33,4
+Recorded,no morning moves,"Plan known at 9pm, last 40 mornings",operator,26.35,12.33,41.77,3.84,0.6,7.0,10.12,16
+Recorded,with the operator's morning moves,"Plan known at 9pm, last 40 mornings",operator,26.35,12.33,22.98,10.42,7.35,13.79,82.96,6
+Recorded,no morning moves,Plan with hindsight,50,50.0,17.67,29.98,-7.95,-10.91,-5.0,-20.97,33
+Recorded,with the operator's morning moves,Plan with hindsight,50,50.0,17.67,18.19,5.63,3.12,8.26,44.81,8
+Recorded,no morning moves,Plan known at 9pm,50,43.67,18.02,37.02,-0.91,-4.6,2.67,-2.39,21
+Recorded,with the operator's morning moves,Plan known at 9pm,50,43.67,18.02,23.28,10.72,7.65,14.07,85.37,4
+Recorded,no morning moves,"Plan known at 9pm, last 40 mornings",50,42.4,17.05,36.09,-1.84,-5.42,1.77,-4.84,24
+Recorded,with the operator's morning moves,"Plan known at 9pm, last 40 mornings",50,42.4,17.05,21.65,9.09,5.98,12.47,72.41,5
+Recorded,no morning moves,"Plan known at 9pm, operator's stops",operator,23.02,3.84,42.88,4.95,1.84,7.91,13.06,11
+Recorded,with the operator's morning moves,"Plan known at 9pm, operator's stops",operator,23.02,3.84,23.74,11.19,8.33,14.33,89.07,3
+"Filled in, nothing removed",no morning moves,No overnight moves,0,0.0,0.0,228.78,12.48,7.97,17.34,5.77,9
+"Filled in, nothing removed",with the operator's morning moves,No overnight moves,0,0.0,0.0,201.71,13.36,8.88,18.23,7.09,7
+"Filled in, nothing removed",no morning moves,What the operator did,operator,31.14,3.95,216.3,0.0,0.0,0.0,0.0,0
+"Filled in, nothing removed",with the operator's morning moves,What the operator did,operator,31.14,3.95,188.35,0.0,0.0,0.0,0.0,0
+"Filled in, nothing removed",no morning moves,Plan with hindsight,operator,31.14,13.09,182.33,-33.96,-41.84,-27.33,-15.7,43
+"Filled in, nothing removed",with the operator's morning moves,Plan with hindsight,operator,31.14,13.09,159.2,-29.15,-36.23,-23.39,-15.48,43
+"Filled in, nothing removed",no morning moves,Plan known at 9pm,operator,26.58,13.0,192.67,-23.63,-29.72,-18.16,-10.92,41
+"Filled in, nothing removed",with the operator's morning moves,Plan known at 9pm,operator,26.58,13.0,168.72,-19.63,-25.33,-14.71,-10.42,39
+"Filled in, nothing removed",no morning moves,"Plan known at 9pm, last 40 mornings",operator,26.26,11.19,190.74,-25.56,-32.35,-19.6,-11.82,41
+"Filled in, nothing removed",with the operator's morning moves,"Plan known at 9pm, last 40 mornings",operator,26.26,11.19,167.03,-21.32,-27.56,-15.65,-11.32,38
+"Filled in, nothing removed",no morning moves,Plan with hindsight,50,50.0,18.05,159.94,-56.35,-62.17,-50.76,-26.05,43
+"Filled in, nothing removed",with the operator's morning moves,Plan with hindsight,50,50.0,18.05,139.91,-48.44,-53.79,-43.31,-25.72,43
+"Filled in, nothing removed",no morning moves,Plan known at 9pm,50,43.02,17.49,175.34,-40.96,-46.52,-35.55,-18.94,43
+"Filled in, nothing removed",with the operator's morning moves,Plan known at 9pm,50,43.02,17.49,154.0,-34.36,-39.62,-29.16,-18.24,42
+"Filled in, nothing removed",no morning moves,"Plan known at 9pm, last 40 mornings",50,43.14,15.53,171.37,-44.93,-50.97,-39.01,-20.77,43
+"Filled in, nothing removed",with the operator's morning moves,"Plan known at 9pm, last 40 mornings",50,43.14,15.53,150.75,-37.6,-43.21,-31.95,-19.96,42
+"Filled in, nothing removed",no morning moves,"Plan known at 9pm, operator's stops",operator,23.0,3.84,198.08,-18.21,-23.75,-12.87,-8.42,38
+"Filled in, nothing removed",with the operator's morning moves,"Plan known at 9pm, operator's stops",operator,23.0,3.84,174.78,-13.57,-18.72,-8.83,-7.21,34
+"Filled in, moved from nearby",no morning moves,No overnight moves,0,0.0,0.0,203.95,11.89,7.69,16.01,6.19,9
+"Filled in, moved from nearby",with the operator's morning moves,No overnight moves,0,0.0,0.0,180.94,12.27,8.21,16.48,7.27,7
+"Filled in, moved from nearby",no morning moves,What the operator did,operator,31.14,3.95,192.06,0.0,0.0,0.0,0.0,0
+"Filled in, moved from nearby",with the operator's morning moves,What the operator did,operator,31.14,3.95,168.67,0.0,0.0,0.0,0.0,0
+"Filled in, moved from nearby",no morning moves,Plan with hindsight,operator,31.14,13.23,161.18,-30.88,-37.66,-24.99,-16.08,43
+"Filled in, moved from nearby",with the operator's morning moves,Plan with hindsight,operator,31.14,13.23,142.66,-26.02,-31.84,-21.17,-15.42,43
+"Filled in, moved from nearby",no morning moves,Plan known at 9pm,operator,26.23,12.84,171.45,-20.61,-25.78,-15.97,-10.73,41
+"Filled in, moved from nearby",with the operator's morning moves,Plan known at 9pm,operator,26.23,12.84,152.0,-16.67,-21.32,-12.4,-9.89,39
+"Filled in, moved from nearby",no morning moves,"Plan known at 9pm, last 40 mornings",operator,25.93,11.77,169.69,-22.37,-28.17,-17.3,-11.65,42
+"Filled in, moved from nearby",with the operator's morning moves,"Plan known at 9pm, last 40 mornings",operator,25.93,11.77,150.41,-18.26,-23.82,-13.33,-10.83,38
+"Filled in, moved from nearby",no morning moves,Plan with hindsight,50,50.0,18.42,142.24,-49.82,-54.88,-44.87,-25.94,43
+"Filled in, moved from nearby",with the operator's morning moves,Plan with hindsight,50,50.0,18.42,126.93,-41.74,-46.31,-37.3,-24.74,43
+"Filled in, moved from nearby",no morning moves,Plan known at 9pm,50,42.6,18.26,156.21,-35.85,-41.0,-30.69,-18.66,43
+"Filled in, moved from nearby",with the operator's morning moves,Plan known at 9pm,50,42.6,18.26,139.86,-28.81,-33.74,-23.98,-17.08,42
+"Filled in, moved from nearby",no morning moves,"Plan known at 9pm, last 40 mornings",50,42.56,16.7,153.71,-38.35,-44.09,-32.76,-19.97,43
+"Filled in, moved from nearby",with the operator's morning moves,"Plan known at 9pm, last 40 mornings",50,42.56,16.7,137.65,-31.03,-36.25,-25.85,-18.39,42
+"Filled in, moved from nearby",no morning moves,"Plan known at 9pm, operator's stops",operator,22.47,3.84,176.36,-15.7,-20.63,-11.12,-8.18,37
+"Filled in, moved from nearby",with the operator's morning moves,"Plan known at 9pm, operator's stops",operator,22.47,3.84,157.37,-11.3,-15.99,-6.86,-6.7,33

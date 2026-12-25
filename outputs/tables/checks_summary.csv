@@ -12,7 +12,7 @@ no_change_within_1_bike_hour2,0.407
 no_change_within_1_bike_hour3,0.232
 no_change_within_1_bike_hour4,0.179
 revenue_per_trip,2.187
-failures_avoided_low,11.7
-failures_avoided_high,13.8
-value_per_morning_low,25.584
-value_per_morning_high,30.176
+failures_avoided_low,10.1
+failures_avoided_high,11.95
+value_per_morning_low,22.085
+value_per_morning_high,26.131
