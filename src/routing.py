@@ -17,8 +17,6 @@ import config
 import solver as S
 from eda import BLUE, ORANGE, INK, INK2, MUTED, SURFACE, save
 
-PENALTY_KM = 5.0  # cost (km-equivalent) of each planned bike move left undone
-
 
 def distances(lat, lon):
     """Road distance estimate: straight-line (haversine) km x circuity factor."""
@@ -41,7 +39,7 @@ def solve_route(r, D, Q, solver=None):
     d = {k: m.add_variable(f"d_{k}", min(0, r[k]), max(0, r[k])) for k in stations}  # bikes moved
     u = {k: m.add_variable(f"u_{k}", 1, n - 1) for k in stations}  # visit order (MTZ)
     undone = pulp.lpSum(abs(r[k]) - (d[k] if r[k] > 0 else -d[k]) for k in stations)
-    m += pulp.lpSum(float(D[i, j]) * x[i, j] for i, j in arcs) + PENALTY_KM * undone
+    m += pulp.lpSum(float(D[i, j]) * x[i, j] for i, j in arcs) + config.ROUTE_PENALTY_KM * undone
     for k in range(n):
         m += pulp.lpSum(x[k, j] for j in range(n) if j != k) == 1       # leave every node once
         m += pulp.lpSum(x[j, k] for j in range(n) if j != k) == 1       # enter every node once
@@ -65,6 +63,15 @@ def solve_route(r, D, Q, solver=None):
     n_undone = sum(abs(r[k]) - abs(moved[k]) for k in stations)
     return (order, moved, km, n_undone, (stats.num_variables, stats.num_constraints),
             S.gap(stats), stats.objective)
+
+
+def largest_moves(plan, n):
+    """The n stations with the largest moves in a plan. Four stations tie for the last places
+    in the example plan, and an ordinary sort breaks ties differently from one computer to
+    another, which changed the route. So ties go to drops first, then to table order."""
+    moves = plan[plan.change != 0]
+    size = moves.assign(size=moves.change.abs())
+    return moves.loc[size.sort_values(["size", "change"], ascending=False, kind="stable").index[:n]]
 
 
 def nearest_neighbour(r, D, Q):
@@ -127,7 +134,7 @@ def plot_routes(nodes, routes, Q):
 def main():
     plan = pd.read_csv(config.TABLES / "plan_example.csv", index_col="station_id")
     moves = plan[plan.change != 0]
-    cluster = moves.loc[moves.change.abs().sort_values(ascending=False).index[:config.ROUTE_STATIONS]]
+    cluster = largest_moves(plan, config.ROUTE_STATIONS)
     print(f"plan moves {moves.change.clip(lower=0).sum()} bikes at {len(moves)} stations; "
           f"cluster covers {cluster.change.abs().sum()} of {moves.change.abs().sum()} "
           "pickups+drops")

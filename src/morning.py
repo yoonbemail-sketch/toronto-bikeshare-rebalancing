@@ -149,7 +149,7 @@ def failure_curves(ev, stations, days):
     return curves
 
 
-def overnight_inventory(ev, stations, day, start_fill=0.5):
+def overnight_inventory(ev, stations, day, start_fill=config.START_FILL):
     """No-rebalancing estimate of each station's bikes at 6am on `day`:
     start at `start_fill` of capacity at 6am the previous day, replay 24h of trips."""
     lo = config.MORNING_WINDOW[0]
