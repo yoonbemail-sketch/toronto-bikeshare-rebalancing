@@ -27,13 +27,15 @@ from eda import BLUE, ORANGE, INK2, MUTED, SURFACE, AXIS, save  # shared chart s
 # Bikes moved per night to test, per scope; None = no limit
 BUDGETS = {"downtown": [0, 25, 50, 75, 100, 150, 200, 300, 400, None],
            "wide": [0, 50, 100, 200, 300, 400, 600, 800, 1000, None]}
-MOVE_COST = 1e-3  # tiny cost per bike moved: never move a bike for zero benefit
 
 
 # --- Policies ----------------------------------------------------------------
-def solve_plan(st, g, b, budget, solver=None):
+def solve_plan(st, g, b, budget, solver=None, stop_cost=config.STOP_COST, max_stops=None):
     """Formulation 1: choose each station's 6am level y_i to minimise expected
     morning failures, moving at most `budget` bikes between stations.
+    stop_cost: failures-equivalent charged once per station the van visits.
+    max_stops: visit at most this many stations. Without either, the model is the
+    original one and has no stop variables.
     Returns (levels y, (variables, constraints), optimal objective)."""
     m = pulp.LpProblem("overnight", pulp.LpMinimize)
     ids = list(st.index)
@@ -42,8 +44,11 @@ def solve_plan(st, g, b, budget, solver=None):
          for i in ids for y in range(st.capacity[i] + 1)}
     p = {i: m.add_variable(f"p_{i}", 0, int(b[i]), "Integer") for i in ids}               # picked up
     q = {i: m.add_variable(f"q_{i}", 0, int(st.capacity[i]), "Integer") for i in ids}    # dropped
+    v = ({i: m.add_variable(f"v_{i}", cat="Binary") for i in ids}                         # 1 = van stops here
+         if stop_cost > 0 or max_stops is not None else {})
     m += (pulp.lpSum(float(g[i][y]) * z[i, y] for (i, y) in z)
-          + MOVE_COST * pulp.lpSum(p.values()))                                          # objective
+          + config.MOVE_COST * pulp.lpSum(p.values())
+          + stop_cost * pulp.lpSum(v.values()))                                          # objective
     for i in ids:
         levels = range(st.capacity[i] + 1)
         m += pulp.lpSum(z[i, y] for y in levels) == 1                                   # one level
@@ -51,10 +56,41 @@ def solve_plan(st, g, b, budget, solver=None):
     m += pulp.lpSum(p.values()) == pulp.lpSum(q.values())   # vans only move bikes
     if budget is not None:
         m += pulp.lpSum(p.values()) <= budget                # overnight budget
+    for i in v:
+        m += p[i] <= int(b[i]) * v[i]                        # bikes move only where the van stops
+        m += q[i] <= int(st.capacity[i]) * v[i]
+    if max_stops is not None:
+        m += pulp.lpSum(v.values()) <= max_stops
     stats = S.solve(m, solver)
     assert stats.status == pulp.LpSolveStatus.Optimal, stats.status
     y = pd.Series({i: round(int(b[i]) - p[i].value() + q[i].value()) for i in ids})
     return y, (stats.num_variables, stats.num_constraints), stats.objective
+
+
+def greedy_plan(st, g, b, budget):
+    """The same plan without a solver: move one bike at a time, always the move that
+    lowers expected failures the most, until the budget runs out or nothing helps.
+
+    This is optimal, not a shortcut, as long as each failure curve is convex (every
+    extra bike helps less than the one before). Curves replayed from riders alone are:
+    Raviv & Kolka (2013) prove it, and tests/test_plan.py checks it. Then no swap of
+    two moves can beat taking the best one first. A cost per stop breaks this, because
+    the first bike at a station costs more than the second. That is the case that
+    needs the integer program."""
+    y = b.copy()
+    left = math.inf if budget is None else budget
+    while left > 0:
+        out = {i: g[i][y[i] - 1] - g[i][y[i]] for i in st.index if y[i] > 0}
+        into = {j: g[j][y[j] + 1] - g[j][y[j]] for j in st.index if y[j] < st.capacity[j]}
+        if not out or not into:
+            break
+        i, j = min(out, key=out.get), min(into, key=into.get)
+        if i == j or out[i] + into[j] + config.MOVE_COST >= 0:
+            break
+        y[i] -= 1
+        y[j] += 1
+        left -= 1
+    return y
 
 
 def rule_fill_half(st, b, budget):

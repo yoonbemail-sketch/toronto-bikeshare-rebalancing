@@ -76,15 +76,19 @@ class Trips:
         return tt[a:b], np.diff(self.cum[sid])[a:b]
 
 
+def nearest(snap, when):
+    """The snapshot of each station nearest to `when`, within SNAPSHOT_MAX_AGE."""
+    w = snap[(snap.t >= when - MAX_AGE) & (snap.t <= when + MAX_AGE)]
+    return w.loc[(w.t - when).abs().groupby(w.station_id).idxmin()]
+
+
 def state_at(snap, trips, when):
     """Each station's observed state at `when`: the nearest snapshot within
     SNAPSHOT_MAX_AGE, moved to `when` with the recorded trips in between.
     Returns DataFrame [bikes, usable] indexed by station; stations with no
     snapshot that close are left out."""
-    w = snap[(snap.t >= when - MAX_AGE) & (snap.t <= when + MAX_AGE)]
-    w = w.loc[(w.t - when).abs().groupby(w.station_id).idxmin()]
     rows = {}
-    for r in w.itertuples():
+    for r in nearest(snap, when).itertuples():
         adj = trips.net(r.station_id, r.t, when) if r.t <= when else -trips.net(r.station_id, when, r.t)
         rows[r.station_id] = (int(np.clip(r.bikes + adj, 0, r.usable)), int(r.usable))
     return pd.DataFrame.from_dict(rows, orient="index", columns=["bikes", "usable"])
@@ -258,9 +262,10 @@ def evaluate(st, ev, snap, trips, train, test, b_sim, train_mornings=None, test_
         def score(policy, budget, y, moved=None):
             f = np.array([R.morning_failures(st_d, e, y) for e in draws])
             fp, fr = f.mean(axis=0) if len(draws) > 1 else f[0].tolist()
+            stops = int((b_none != y).sum()) if moved is None else len(net)
             moved = int((b_none - y).clip(lower=0).sum()) if moved is None else moved
             row = dict(day=day, policy=policy, budget=budget, stations=len(ids),
-                       moved=moved, fail_pick=fp, fail_ret=fr)
+                       moved=moved, stops=stops, fail_pick=fp, fail_ret=fr)
             if len(draws) > 1:
                 row["by_draw"] = f.sum(axis=1)
             rows.append(row)
@@ -282,7 +287,7 @@ def policy_summary(df):
     actual = df[df.policy == "Actual 2025 operation"].set_index("day").failures
     df = df.assign(beats_actual=df.failures.values < actual.reindex(df.day).values)
     return (df.groupby(["policy", "budget"], sort=False)
-            .agg(moved=("moved", "mean"), fail_pick=("fail_pick", "mean"),
+            .agg(moved=("moved", "mean"), stops=("stops", "mean"), fail_pick=("fail_pick", "mean"),
                  fail_ret=("fail_ret", "mean"), failures=("failures", "mean"),
                  mornings_better_than_actual=("beats_actual", "sum"))
             .reset_index())
