@@ -20,6 +20,7 @@ fall 2026.
 | Bikes at 6am | Fall 2024 | Fall 2025 | Fall 2026 |
 | --- | ---: | ---: | ---: |
 | 0–2 | 21% | 48% | 49% |
+| 3–9 | 8% | 7% | 29% |
 | 10 or more | 4% | 8% | 18% |
 
 The chart and the table are measured from station counts, with no model.

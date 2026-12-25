@@ -115,14 +115,14 @@ def month_chart(months, falls, lang):
     """The monthly line as a plain SVG, in the site's own greys, light and dark. The bands
     mark each September-October; the figure on a band is that fall's average."""
     text = CHART_TEXT[lang]
-    W, HT, left, right, top, bottom, ymax = 560, 320, 40, 14, 74, 30, 0.5
+    W, HT, left, right, top, bottom, ymax = 480, 310, 44, 16, 78, 32, 0.5
     n = len(months)
     x = lambda i: left + (W - left - right) * i / (n - 1)      # noqa: E731
     y = lambda v: HT - bottom - (HT - top - bottom) * v / ymax  # noqa: E731
     o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {HT}" role="img" aria-label="{text["title"]}">',
          "<style>text{font-family:'IBM Plex Sans KR','Helvetica Neue',Arial,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;"
-         "font-size:13px;fill:#525252}.bg{fill:#fafafa}.band{fill:#ededed}.grid{stroke:#e5e5e5}.line{fill:none;stroke:#171717;"
-         "stroke-width:2;stroke-linejoin:round;stroke-linecap:round}.t{font-size:14px;fill:#171717}.b{font-size:20px;"
+         "font-size:14px;fill:#525252}.bg{fill:#fafafa}.band{fill:#ededed}.grid{stroke:#e5e5e5}.line{fill:none;stroke:#171717;"
+         "stroke-width:2;stroke-linejoin:round;stroke-linecap:round}.t{font-size:15px;fill:#171717}.b{font-size:22px;"
          "font-weight:600;fill:#171717}@media(prefers-color-scheme:dark){text{fill:#a3a3a3}.bg{fill:#0a0a0a}.band{fill:#1f1f1f}"
          ".grid{stroke:#262626}.line{stroke:#f5f5f5}.t,.b{fill:#f5f5f5}}</style>",
          f'<rect class="bg" width="{W}" height="{HT}"/>',
@@ -133,8 +133,8 @@ def month_chart(months, falls, lang):
         a, z = max(x(i) - step / 2, left), x(i + 1) + step / 2
         o.append(f'<rect class="band" x="{a:.1f}" y="{top}" width="{z - a:.1f}" height="{HT - top - bottom}"/>')
         anchor, at = ("start", a) if i == 0 else ("middle", (a + z) / 2)
-        o.append(f'<text x="{at:.1f}" y="44" text-anchor="{anchor}">{text["fall"].format(year)}</text>')
-        o.append(f'<text class="b" x="{at:.1f}" y="66" text-anchor="{anchor}">{share:.0%}</text>')
+        o.append(f'<text x="{at:.1f}" y="46" text-anchor="{anchor}">{text["fall"].format(year)}</text>')
+        o.append(f'<text class="b" x="{at:.1f}" y="70" text-anchor="{anchor}">{share:.0%}</text>')
     for v in (0, 0.1, 0.2, 0.3, 0.4, 0.5):
         o.append(f'<line class="grid" x1="{left}" x2="{W - right}" y1="{y(v):.1f}" y2="{y(v):.1f}"/>')
         o.append(f'<text x="{left - 8}" y="{y(v) + 4:.1f}" text-anchor="end">{v:.0%}</text>')
