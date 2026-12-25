@@ -1,9 +1,13 @@
-# Python 3.15 (.venv). Install with: .venv/bin/pip install -r requirements.txt
-pandas>=3.1
-numpy>=2.5
-pyarrow>=26.0      # parquet for the cleaned trip table (millions of rows)
-matplotlib>=3.11
-requests>=2.34
-pulp>=4.3          # modelling layer: the same model code runs on either solver
-highspy>=1.16      # HiGHS: default solver, open source, no licence or size limit
+# Python 3.12 or newer. Install with: .venv/bin/pip install -r requirements.txt
+# Exact versions, so a rerun gives the same tables. They are the releases that were
+# current when the station list was taken (24 November 2026).
+pandas==3.1.1
+numpy==2.5.5
+pyarrow==26.0.1     # parquet for the cleaned trip table (millions of rows)
+matplotlib==3.11.2
+requests==2.34.2
+pulp==4.3.1         # modelling layer: the same model code runs on either solver
+highspy==1.16.0     # HiGHS: default solver, open source, no licence or size limit
+duckdb==2.0.1       # queries the 1.3 GB station-count archive without loading it
+pytest==9.2.0       # tests/
 # Optional: gurobipy>=14.0  -> SOLVER=gurobi ./run_all.sh (free licence: <= 2000 vars/constraints)

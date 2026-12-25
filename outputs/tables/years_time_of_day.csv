@@ -1,0 +1,26 @@
+station_id,name,hours,days,no_bike,no_dock
+7016,Bay St / Queens Quay W (Ferry Terminal),6-10am,43,0.026,0.183
+7016,Bay St / Queens Quay W (Ferry Terminal),10am-1pm,43,0.0,0.429
+7016,Bay St / Queens Quay W (Ferry Terminal),1-4pm,43,0.0,0.259
+7016,Bay St / Queens Quay W (Ferry Terminal),4-7pm,43,0.068,0.019
+7016,Bay St / Queens Quay W (Ferry Terminal),7pm-midnight,43,0.125,0.008
+7030,Bay St / Wellesley St W,6-10am,43,0.244,0.0
+7030,Bay St / Wellesley St W,10am-1pm,43,0.169,0.0
+7030,Bay St / Wellesley St W,1-4pm,43,0.138,0.0
+7030,Bay St / Wellesley St W,4-7pm,43,0.184,0.0
+7030,Bay St / Wellesley St W,7pm-midnight,43,0.243,0.0
+7076,York St / Queens Quay W,6-10am,43,0.0,0.045
+7076,York St / Queens Quay W,10am-1pm,43,0.0,0.041
+7076,York St / Queens Quay W,1-4pm,43,0.0,0.044
+7076,York St / Queens Quay W,4-7pm,43,0.004,0.0
+7076,York St / Queens Quay W,7pm-midnight,43,0.009,0.008
+7168,Queens Quay / Yonge St,6-10am,43,0.0,0.27
+7168,Queens Quay / Yonge St,10am-1pm,43,0.0,0.402
+7168,Queens Quay / Yonge St,1-4pm,43,0.0,0.298
+7168,Queens Quay / Yonge St,4-7pm,43,0.008,0.083
+7168,Queens Quay / Yonge St,7pm-midnight,43,0.014,0.136
+7788,Queens Quay E / Lower Jarvis St,6-10am,43,0.002,0.528
+7788,Queens Quay E / Lower Jarvis St,10am-1pm,43,0.0,0.436
+7788,Queens Quay E / Lower Jarvis St,1-4pm,43,0.0,0.336
+7788,Queens Quay E / Lower Jarvis St,4-7pm,43,0.008,0.114
+7788,Queens Quay E / Lower Jarvis St,7pm-midnight,43,0.009,0.351

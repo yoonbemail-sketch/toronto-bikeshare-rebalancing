@@ -1,0 +1,263 @@
+station_id,name,neighbourhood,dock_count,mornings,no_bike,no_dock,in_study,emptier_than_focus
+7026,Bay St / St. Joseph St,Bay-Cloverhill,15,43,0.697,0.003,False,True
+7241,519 Church St,Church-Wellesley,11,43,0.619,0.0,False,True
+8118,Clover Hill Park - SMART,Bay-Cloverhill,20,43,0.586,0.002,False,True
+7195,Ulster St / Bathurst St,University,11,43,0.524,0.002,False,True
+7546,Ross St / Cecil St - SMART,Kensington-Chinatown,18,43,0.498,0.003,False,True
+7272,Yonge St / Dundonald St,Church-Wellesley,26,43,0.479,0.0,False,True
+7273,Bay St / Charles St W - SMART,Bay-Cloverhill,20,43,0.451,0.005,False,True
+7023,College St / Borden St,University,11,43,0.449,0.0,False,True
+7280,Charles St E / Jarvis St - SMART,Church-Wellesley,20,30,0.436,0.0,False,True
+7191,Central Tech  (Harbord St),University,9,43,0.422,0.028,False,True
+7335,Bay St / Bloor St W (West Side),Bay-Cloverhill,19,43,0.411,0.0,False,True
+7250,Ursula Franklin St / St. George St - SMART,University,16,43,0.409,0.185,False,True
+7281,Charles St W / Balmuto St - SMART,Bay-Cloverhill,24,43,0.409,0.008,False,True
+7054,Navy Wharf Crt / Bremner Blvd,Harbourfront-CityPlace,11,43,0.408,0.003,False,True
+7271,Yonge St / Alexander St - SMART,Church-Wellesley,18,43,0.396,0.002,False,True
+7276,Bloor St W / Balmuto St,Bay-Cloverhill,11,43,0.376,0.002,False,True
+7955,Wellesley St E / Jarvis St,Church-Wellesley,23,43,0.37,0.0,False,True
+8051,Homewood Ave / Wellesley St E - SMART,North St.James Town,12,43,0.37,0.0,False,True
+8084,Grenville St / Yonge St,Bay-Cloverhill,15,43,0.365,0.0,False,True
+7410,Howard St / Rose Ave,North St.James Town,19,43,0.361,0.017,False,True
+7155,Bathurst St / Lennox St,University,19,43,0.357,0.0,False,True
+7311,Sherbourne St / Isabella St,North St.James Town,19,43,0.339,0.005,False,True
+7864,Sussex Ave / St George St,University,15,43,0.333,0.065,False,True
+7409,Isabella St / Church St,Church-Wellesley,27,43,0.327,0.003,False,True
+7248,Baldwin St / Spadina Ave - SMART,Kensington-Chinatown,20,43,0.322,0.0,False,True
+7667,Spadina Ave / Sussex Ave,University,31,43,0.314,0.0,False,True
+7724,Wellesley St E / Parliament St,North St.James Town,15,43,0.312,0.0,False,True
+7116,Bloor St E / Parliament St,North St.James Town,19,43,0.31,0.0,False,True
+7452,Bleecker St / St James Ave,North St.James Town,23,43,0.309,0.003,False,True
+7041,Edward St / Yonge St,Yonge-Bay Corridor,23,43,0.307,0.0,False,True
+7170,Spadina Ave / Willcocks St,University,15,43,0.305,0.031,False,True
+7235,Bay St / College St (West Side) - SMART,Yonge-Bay Corridor,16,43,0.293,0.006,False,True
+7386,D'Arcy St / McCaul St - SMART,Kensington-Chinatown,16,43,0.29,0.003,False,True
+7721,Widmer St / King St W,Wellington Place,11,43,0.287,0.043,False,True
+7924,Duncan St / Adelaide St W - SMART,Wellington Place,12,43,0.285,0.084,False,True
+7252,Robert St / Bloor St W - SMART,University,18,43,0.279,0.0,False,True
+7161,Beverley St / College St,Kensington-Chinatown,23,43,0.278,0.033,False,True
+7039,Simcoe St / Michael Sweet Ave,Kensington-Chinatown,19,43,0.272,0.006,False,True
+7453,Jarvis St / Maitland Pl,Cabbagetown-South St.James Town,17,43,0.265,0.0,False,True
+7029,Bay St / Bloor St W (East Side),Bay-Cloverhill,15,43,0.264,0.0,False,True
+7006,Bay St / College St (East Side),Yonge-Bay Corridor,31,32,0.262,0.0,True,True
+7115,Howard St / Sherbourne St,North St.James Town,31,43,0.261,0.0,False,True
+7017,Widmer St / Adelaide St W,Wellington Place,12,43,0.261,0.002,True,True
+7264,Bloor St E / Huntley St - SMART,North St.James Town,20,43,0.258,0.0,False,True
+7071,161 Bleecker St (South of Wellesley),Cabbagetown-South St.James Town,23,43,0.258,0.0,False,True
+7027,Beverley St / Dundas St W,Kensington-Chinatown,31,43,0.256,0.0,False,True
+7024,Dundonald St / Church St,Church-Wellesley,39,43,0.253,0.0,False,True
+7389,College Park - Gerrard Entrance,Yonge-Bay Corridor,25,43,0.248,0.0,False,True
+7312,Amelia St / Sumach St,Cabbagetown-South St.James Town,11,43,0.245,0.017,False,True
+7030,Bay St / Wellesley St W,Bay-Cloverhill,35,43,0.244,0.0,True,False
+7757,The Well,Wellington Place,19,43,0.24,0.268,False,False
+7089,Church St  / Wood St,Church-Wellesley,27,43,0.239,0.005,False,False
+7042,Sherbourne St / Wellesley St E,North St.James Town,31,43,0.235,0.0,False,False
+7078,College St / Major St,University,15,43,0.232,0.002,True,False
+7058,Huron St / Harbord St,University,39,31,0.228,0.0,False,False
+7798,Shuter St/River St,Regent Park,15,43,0.228,0.018,False,False
+7906,Princess St / Front St E,St Lawrence-East Bayfront-The Islands,14,43,0.225,0.034,False,False
+7762,College St / Henry St,University,13,43,0.224,0.125,False,False
+7113,Parliament St / Aberdeen Ave,Cabbagetown-South St.James Town,15,43,0.224,0.016,False,False
+7914,York St / Wellington St W (2),Yonge-Bay Corridor,27,43,0.223,0.159,False,False
+7001,Wellesley Station Green P,Church-Wellesley,23,43,0.22,0.015,True,False
+7545,Baldwin St / Henry St,Kensington-Chinatown,15,43,0.216,0.005,False,False
+7079,McGill St / Church St,Downtown Yonge East,19,43,0.216,0.002,False,False
+7044,Church St / Alexander St,Church-Wellesley,35,43,0.216,0.002,False,False
+7334,Simcoe St / Wellington St W (North),Yonge-Bay Corridor,15,43,0.216,0.233,False,False
+7693,Mutual St / Shuter St,Downtown Yonge East,23,43,0.215,0.002,False,False
+8015,Spadina Ave / Dundas St W - SMART,Kensington-Chinatown,12,43,0.213,0.0,False,False
+7549,439 Sherbourne St,Cabbagetown-South St.James Town,47,43,0.207,0.0,False,False
+7418,College Park - Yonge St Entrance,Yonge-Bay Corridor,25,43,0.205,0.0,True,False
+7660,285 Victoria St,Downtown Yonge East,39,43,0.205,0.006,False,False
+7936,Adelaide St W / Bay St (South),Yonge-Bay Corridor,15,43,0.203,0.056,False,False
+7014,Sherbourne St / Carlton St (Allan Gardens),Moss Park,17,43,0.201,0.011,False,False
+7031,Jarvis St / Isabella St,North St.James Town,39,43,0.2,0.0,False,False
+7066,Willcocks St / St. George St,University,15,43,0.198,0.065,False,False
+7055,Jarvis St / Carlton St,Moss Park,12,43,0.196,0.005,False,False
+7796,Dundas St E / River St,Regent Park,19,43,0.195,0.019,False,False
+7162,Hayter St / La Plante Ave,Yonge-Bay Corridor,21,43,0.194,0.001,False,False
+7077,College Park South,Yonge-Bay Corridor,19,43,0.189,0.0,False,False
+7008,Wellesley St W / Queen's Park Cres,Bay-Cloverhill,19,43,0.189,0.022,False,False
+7385,20 Charles St E,Church-Wellesley,33,43,0.185,0.011,False,False
+7025,Ted Rogers Way / Bloor St E,Church-Wellesley,27,43,0.179,0.002,False,False
+7256,Vanauley St / Queen St W - SMART,Kensington-Chinatown,12,43,0.177,0.023,False,False
+7916,University Ave / Pearl St,Yonge-Bay Corridor,19,43,0.174,0.086,False,False
+7075,Queens Quay W / Dan Leckie Way,Harbourfront-CityPlace,27,43,0.171,0.242,False,False
+7119,Sumach St / Carlton St (Riverdale Farm),Cabbagetown-South St.James Town,15,43,0.171,0.016,False,False
+7899,Queens Park Cres / College St,University,23,43,0.171,0.119,False,False
+7005,King St W / York St,Yonge-Bay Corridor,26,43,0.163,0.0,False,False
+7717,Niagara St / Portland St,Wellington Place,11,43,0.163,0.079,False,False
+7911,King St W / York St (2),Yonge-Bay Corridor,19,43,0.162,0.221,False,False
+7100,Dundas St E / Regent Park Blvd,Regent Park,27,43,0.162,0.015,True,False
+7063,Queen's Park / Bloor St W,Bay-Cloverhill,23,43,0.159,0.031,False,False
+7007,College St / Huron St,Kensington-Chinatown,19,43,0.157,0.062,True,False
+7898,University Ave / Gerrard St W - SMART(South),Yonge-Bay Corridor,16,43,0.151,0.122,False,False
+7457,Queen's Park Cres W / Hoskin Ave,University,23,43,0.149,0.022,False,False
+7268,111 Bond St (North of Dundas St E)  - SMART,Downtown Yonge East,16,43,0.148,0.051,False,False
+7647,Elm St/ University Ave (East Side),Yonge-Bay Corridor,17,43,0.146,0.091,False,False
+7417,King St W / Jordan St,Yonge-Bay Corridor,11,35,0.145,0.223,False,False
+7913,St. George St / Willcocks St,University,35,43,0.144,0.036,False,False
+7176,Bathurst St / Fort York Blvd,Harbourfront-CityPlace,19,43,0.143,0.033,False,False
+7953,Church St / Shuter St,Downtown Yonge East,14,43,0.141,0.0,False,False
+7190,St. George St / Hoskin Ave,University,15,43,0.138,0.124,False,False
+7253,John St  / Mercer St - SMART,Wellington Place,12,43,0.135,0.088,True,False
+7257,Dundas St W / St. Patrick St,Kensington-Chinatown,19,43,0.135,0.031,False,False
+7943,OCAD University,Kensington-Chinatown,23,43,0.135,0.0,False,False
+7547,Orde St / McCaul St,Kensington-Chinatown,15,43,0.134,0.145,False,False
+7577,Oak St / Sumach St,Regent Park,27,43,0.128,0.133,False,False
+7575,Bayview Ave / Lawren Harris Square,St Lawrence-East Bayfront-The Islands,15,43,0.127,0.053,False,False
+7073,Spadina Ave / Fort York Blvd,Harbourfront-CityPlace,23,43,0.125,0.0,False,False
+7189,Augusta Ave / Denison Sq,Kensington-Chinatown,15,43,0.124,0.063,False,False
+7366,Fort York Blvd / Bathurst St - SMART,Harbourfront-CityPlace,20,43,0.123,0.151,False,False
+7718,St. Andrew's Playground Park,Wellington Place,10,43,0.122,0.078,False,False
+7114,Carlton St / Parliament St,Cabbagetown-South St.James Town,26,43,0.122,0.03,False,False
+7900,Simcoe St / Elm St,Kensington-Chinatown,11,43,0.122,0.13,False,False
+7069,Queen St W / Spadina Ave,Kensington-Chinatown,11,43,0.121,0.063,False,False
+7012,Elizabeth St / Edward St (Bus Terminal),Yonge-Bay Corridor,15,43,0.121,0.101,False,False
+7772,Simcoe St / King St W,Yonge-Bay Corridor,15,43,0.117,0.223,False,False
+7002,St. George St / Bloor St W,University,19,43,0.116,0.042,True,False
+7292,Granby St / Church St - SMART,Downtown Yonge East,24,43,0.115,0.003,False,False
+7104,King St E / River St,Moss Park,15,43,0.113,0.03,False,False
+7121,Jarvis St / Dundas St E,Downtown Yonge East,27,43,0.111,0.007,False,False
+7600,Ursula Franklin St / Huron St - SMART,University,20,43,0.11,0.193,False,False
+7416,Spadina Ave / Blue Jays Way,Harbourfront-CityPlace,30,43,0.109,0.028,False,False
+7267,Dundas St E / Pembroke St,Moss Park,15,43,0.108,0.035,False,False
+7850,Maud St / Adelaide St W - SMART,Wellington Place,16,43,0.107,0.035,True,False
+7468,Front St W / Simcoe St,Wellington Place,27,43,0.105,0.098,False,False
+7646,University Ave / Richmond St W,Yonge-Bay Corridor,15,43,0.104,0.182,False,False
+7320,Front St W / University Ave (1),Harbourfront-CityPlace,19,43,0.104,0.189,False,False
+7164,Gould St / Yonge St (TMU),Downtown Yonge East,23,43,0.103,0.0,False,False
+7682,Bathurst St / Front St W,Wellington Place,35,43,0.102,0.059,True,False
+7285,Spadina Ave / Harbord St - SMART,University,36,43,0.1,0.006,True,False
+7948,Bathurst St / Housey St,Harbourfront-CityPlace,23,43,0.099,0.022,False,False
+7407,University Ave / Queen St W,Yonge-Bay Corridor,19,43,0.098,0.114,False,False
+7358,Gailbraith Rd / King's College Rd,University,17,43,0.097,0.211,False,False
+7284,University Ave / King St W - SMART,Yonge-Bay Corridor,23,43,0.096,0.188,False,False
+7246,Yonge St / Bloor St,Church-Wellesley,19,43,0.096,0.002,True,False
+7217,Soho St / Queen St W,Kensington-Chinatown,15,43,0.095,0.014,True,False
+7719,Wolseley St / Augusta Ave,Kensington-Chinatown,28,43,0.093,0.009,False,False
+7703,Oak St / Sackville St,Regent Park,19,43,0.092,0.077,False,False
+7489,Sumach St  / Queen St E,Moss Park,19,43,0.092,0.158,False,False
+7270,Church St / Dundas St E - SMART,Downtown Yonge East,20,43,0.09,0.006,False,False
+7065,Dundas St E / Parliament St,Regent Park,15,43,0.089,0.162,False,False
+7508,Berkeley St / Dundas St E - SMART,Moss Park,20,43,0.084,0.061,False,False
+7022,Simcoe St / Queen St W,Yonge-Bay Corridor,39,43,0.084,0.017,False,False
+7049,Portland St / Queen St W,Wellington Place,15,43,0.084,0.049,False,False
+7848,Gerrard St E / Nasmith Ave,Regent Park,23,43,0.084,0.031,False,False
+7000,Fort York  Blvd / Capreol Ct,Harbourfront-CityPlace,47,43,0.081,0.0,True,False
+8062,Bay St / King St W,Yonge-Bay Corridor,23,43,0.081,0.0,False,False
+7269,Toronto Eaton Centre (Yonge St) - SMART,Downtown Yonge East,20,43,0.08,0.087,False,False
+7202,York St / Queen St W (City Hall),Yonge-Bay Corridor,26,43,0.08,0.125,False,False
+8026,Jack Layton Ferry Terminal,St Lawrence-East Bayfront-The Islands,23,43,0.078,0.239,False,False
+7928,Simcoe St / Pullan Pl,Kensington-Chinatown,47,43,0.074,0.021,False,False
+7443,Dundas St E / George St,Moss Park,25,43,0.073,0.011,False,False
+7907,365 Lippincott St,University,41,43,0.073,0.038,False,False
+7050,Richmond St E / Jarvis St Green P,Downtown Yonge East,16,43,0.072,0.055,False,False
+7260,Spadina Ave / Adelaide St W,Wellington Place,15,43,0.071,0.07,True,False
+7105,Queen St E / Sackville St,Moss Park,15,43,0.071,0.185,False,False
+7324,King St W / Charlotte St,Wellington Place,23,43,0.069,0.019,True,False
+8025,Front St E / Scott St (2),St Lawrence-East Bayfront-The Islands,11,43,0.069,0.355,False,False
+7639,135 Queens Wharf Rd - SMART,Harbourfront-CityPlace,16,43,0.068,0.123,False,False
+7283,Front St W / Bay St (South Side),St Lawrence-East Bayfront-The Islands,19,43,0.067,0.033,False,False
+7938,Portland St / Wellington St W,Wellington Place,15,43,0.064,0.19,False,False
+7474,Clarence Square,Wellington Place,23,43,0.064,0.019,False,False
+7120,Gerrard St E / River St,Cabbagetown-South St.James Town,10,43,0.064,0.093,False,False
+7492,Cherry St / Lake Shore Blvd E,St Lawrence-East Bayfront-The Islands,15,43,0.063,0.183,False,False
+8014,Wellington St W / Blue Jays Way,Wellington Place,23,43,0.062,0.0,True,False
+7032,Augusta Ave / Dundas St W,Kensington-Chinatown,15,43,0.062,0.057,False,False
+7038,Dundas St W / Yonge St,Yonge-Bay Corridor,31,43,0.061,0.036,True,False
+7102,Nelson St / Duncan St,Wellington Place,31,43,0.061,0.007,True,False
+7169,Front St W / Bay St (North Side),Yonge-Bay Corridor,11,43,0.059,0.242,False,False
+7816,Bay St / Dundas St W,Yonge-Bay Corridor,55,43,0.058,0.009,True,False
+7599,Richmond St W / York St,Yonge-Bay Corridor,17,43,0.058,0.14,False,False
+7761,Moss Park,Moss Park,15,43,0.055,0.032,False,False
+7118,King St W / Bay St (East Side),Yonge-Bay Corridor,18,43,0.054,0.237,False,False
+7917,King St W / University Ave,Yonge-Bay Corridor,39,43,0.054,0.075,False,False
+7542,Queen St W / John St,Kensington-Chinatown,23,43,0.053,0.019,True,False
+7043,Queens Quay W / Lower Simcoe St,Harbourfront-CityPlace,19,43,0.052,0.07,True,False
+7107,Cherry St / Distillery Ln,St Lawrence-East Bayfront-The Islands,15,43,0.049,0.131,False,False
+7070,25 York St – Union Station South,St Lawrence-East Bayfront-The Islands,11,43,0.049,0.11,False,False
+7770,Spadina Ave / Sullivan St,Kensington-Chinatown,23,43,0.048,0.033,False,False
+7937,Adelaide St W / Yonge St,Yonge-Bay Corridor,19,43,0.047,0.293,False,False
+7506,Berkeley St / Adelaide St E - SMART,Moss Park,12,43,0.047,0.164,False,False
+7299,Mill St / Parliament St,St Lawrence-East Bayfront-The Islands,15,43,0.046,0.175,False,False
+7074,King St E / Church St,Downtown Yonge East,35,35,0.046,0.484,False,False
+7419,Bloor St W / Huron St,University,27,43,0.045,0.002,False,False
+7021,Bay St / Albert St,Yonge-Bay Corridor,63,43,0.044,0.019,True,False
+7099,Mill St / Cherry St,St Lawrence-East Bayfront-The Islands,39,30,0.044,0.199,False,False
+7015,King St W / Bay St (West Side),Yonge-Bay Corridor,39,43,0.043,0.013,False,False
+8087,Front St E / Cooperage St,St Lawrence-East Bayfront-The Islands,19,43,0.041,0.203,False,False
+7391,Yonge St / Dundas Sq,Downtown Yonge East,31,43,0.039,0.051,True,False
+7794,York St / Harbour St (Love Park),St Lawrence-East Bayfront-The Islands,16,43,0.039,0.271,False,False
+7533,Housey St / Dan Leckie Way,Harbourfront-CityPlace,27,43,0.038,0.023,False,False
+7009,King St E / Jarvis St,Downtown Yonge East,11,43,0.037,0.104,False,False
+7502,University Ave / College St (East),Yonge-Bay Corridor,20,43,0.037,0.212,False,False
+7657,1 Market St,St Lawrence-East Bayfront-The Islands,20,43,0.037,0.128,False,False
+7010,King St W / Spadina Ave,Wellington Place,19,43,0.037,0.036,False,False
+7685,King St W / Brant St,Wellington Place,23,43,0.034,0.058,False,False
+8001,Union Station (North) - SMART,Yonge-Bay Corridor,16,43,0.033,0.145,False,False
+7321,Front St W / University Ave (2),Yonge-Bay Corridor,18,43,0.031,0.098,False,False
+7576,Front St E / Bayview Avenue,St Lawrence-East Bayfront-The Islands,23,43,0.029,0.132,False,False
+7053,Metro Hall Plaza,Wellington Place,27,43,0.028,0.168,False,False
+7929,Spadina Ave / Bulwer St- SMART,Kensington-Chinatown,12,43,0.028,0.141,False,False
+7047,University Ave / Gerrard St W (East Side),Yonge-Bay Corridor,25,43,0.028,0.03,False,False
+7954,Adelaide St E / Parliament St,Moss Park,23,43,0.027,0.091,False,False
+7016,Bay St / Queens Quay W (Ferry Terminal),St Lawrence-East Bayfront-The Islands,35,43,0.026,0.183,True,False
+7668,Simcoe St / Dundas St W,Kensington-Chinatown,20,43,0.026,0.085,False,False
+7946,Richmond St W / Bathurst St,Wellington Place,15,43,0.025,0.159,False,False
+7984,Lake Shore Blvd W / Bathurst St,Harbourfront-CityPlace,23,43,0.025,0.077,False,False
+7475,Jarvis St / Richmond St E,Moss Park,19,43,0.024,0.008,False,False
+7282,Adelaide St W / Bay St,Yonge-Bay Corridor,23,43,0.024,0.01,False,False
+7467,Lower Simcoe St / Bremner Blvd,Harbourfront-CityPlace,15,43,0.023,0.219,False,False
+7020,Phoebe St / Spadina Ave,Kensington-Chinatown,33,43,0.023,0.005,False,False
+7945,Front St W / Spadina Ave,Harbourfront-CityPlace,31,43,0.022,0.141,False,False
+7768,Armoury St / Chestnut St,Yonge-Bay Corridor,14,43,0.022,0.088,False,False
+7720,King St W / Portland St,Wellington Place,32,43,0.02,0.003,True,False
+7505,Ontario St / Adelaide St E -SMART,Moss Park,19,43,0.019,0.059,False,False
+7057,Simcoe St / Wellington St W South,Yonge-Bay Corridor,27,43,0.019,0.225,False,False
+7106,Mill St / Tannery Rd,St Lawrence-East Bayfront-The Islands,23,43,0.017,0.099,False,False
+7123,420 Wellington St W,Wellington Place,15,43,0.017,0.082,True,False
+7933,Elizabeth St / Elm St,Yonge-Bay Corridor,23,43,0.017,0.024,False,False
+7383,12 Harbour St,St Lawrence-East Bayfront-The Islands,15,43,0.017,0.125,False,False
+7110,Queen St E / Berkeley St,Moss Park,15,43,0.016,0.086,False,False
+7019,Temperance St Station,Yonge-Bay Corridor,55,43,0.014,0.0,False,False
+7543,Nassau St / Bellevue Ave,Kensington-Chinatown,15,43,0.014,0.125,False,False
+7375,Front St E / Scott St,Downtown Yonge East,11,43,0.014,0.488,False,False
+7458,Church St / Lombard St,Downtown Yonge East,17,43,0.014,0.182,False,False
+7018,Bremner Blvd / Rees St,Harbourfront-CityPlace,49,43,0.014,0.057,True,False
+7028,Gould St / Mutual St,Downtown Yonge East,30,43,0.013,0.008,False,False
+7952,Adelaide St W / York St,Yonge-Bay Corridor,4,43,0.011,0.319,False,False
+7101,Lower Sherbourne St / The Esplanade,St Lawrence-East Bayfront-The Islands,27,43,0.01,0.069,False,False
+7048,Front St W / Yonge St (Hockey Hall of Fame),St Lawrence-East Bayfront-The Islands,47,43,0.009,0.162,False,False
+7398,York St / Lake Shore Blvd W,St Lawrence-East Bayfront-The Islands,19,43,0.009,0.144,False,False
+7716,Church St / The Esplanade,St Lawrence-East Bayfront-The Islands,19,43,0.009,0.205,False,False
+7493,Sackville St / Eastern Ave - SMART,Moss Park,12,43,0.008,0.243,False,False
+7684,Bay St / Harbour St,St Lawrence-East Bayfront-The Islands,23,43,0.006,0.257,False,False
+7291,190 Queens Quay E,St Lawrence-East Bayfront-The Islands,15,43,0.006,0.084,False,False
+7036,Trinity St /Front St E,St Lawrence-East Bayfront-The Islands,19,43,0.005,0.316,False,False
+7551,The Esplanade / Hahn Pl,St Lawrence-East Bayfront-The Islands,15,43,0.003,0.228,False,False
+7469,York St / Wellington St W (1),Yonge-Bay Corridor,22,43,0.003,0.163,False,False
+7052,Wellington St W / Bay St,Yonge-Bay Corridor,55,43,0.003,0.0,False,False
+7333,King St E / Victoria St,Downtown Yonge East,19,43,0.003,0.269,False,False
+7013,Scott St / The Esplanade,St Lawrence-East Bayfront-The Islands,19,43,0.003,0.333,False,False
+7175,HTO Park (Queens Quay W),Harbourfront-CityPlace,27,43,0.003,0.137,False,False
+7462,Richmond St E / Yonge St,Downtown Yonge East,17,43,0.002,0.138,True,False
+7788,Queens Quay E / Lower Jarvis St,St Lawrence-East Bayfront-The Islands,23,43,0.002,0.528,True,False
+7045,Bond St / Queen St E,Downtown Yonge East,37,43,0.002,0.064,False,False
+7033,Union Station,St Lawrence-East Bayfront-The Islands,27,43,0.0,0.071,True,False
+7037,Bathurst St / Dundas St W,Kensington-Chinatown,27,43,0.0,0.114,False,False
+7432,Frederick St / King St E,Moss Park,47,43,0.0,0.139,True,False
+7373,George St / King St E,Moss Park,15,31,0.0,0.452,False,False
+7399,Lower Jarvis St / Queens Quay E,St Lawrence-East Bayfront-The Islands,18,43,0.0,0.141,False,False
+7356,King St E / Berkeley St,Moss Park,31,43,0.0,0.421,False,False
+8016,Queens Quay E / Freeland St,St Lawrence-East Bayfront-The Islands,23,43,0.0,0.078,False,False
+7259,Lower Spadina Ave / Lake Shore Blvd W,Harbourfront-CityPlace,19,43,0.0,0.117,False,False
+7261,Queens Quay E / Lower Sherbourne St,St Lawrence-East Bayfront-The Islands,25,43,0.0,0.197,True,False
+8011,33 Queen St E,Downtown Yonge East,31,43,0.0,0.087,False,False
+7374,Frederick St / The Esplanade,St Lawrence-East Bayfront-The Islands,19,43,0.0,0.505,False,False
+7168,Queens Quay / Yonge St,St Lawrence-East Bayfront-The Islands,47,43,0.0,0.27,True,False
+7064,51 Parliament St,Moss Park,19,43,0.0,0.334,False,False
+7076,York St / Queens Quay W,Harbourfront-CityPlace,57,43,0.0,0.045,True,False
+7787,HTO Park West,Harbourfront-CityPlace,31,43,0.0,0.142,False,False
+7881,Queens Quay E / Merchants' Wharf,St Lawrence-East Bayfront-The Islands,27,43,0.0,0.196,False,False
+8146,George St S / The Esplanade,St Lawrence-East Bayfront-The Islands,11,32,0.0,0.561,False,False

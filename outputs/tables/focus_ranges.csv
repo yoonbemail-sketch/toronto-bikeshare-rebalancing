@@ -1,0 +1,223 @@
+station_id,name,version,replay,usable,best_low,best_high,failures_at_best,usual_start,failures_at_usual
+7076,York St / Queens Quay W,Recorded,without morning moves,53,2,11,0.02,26,3.56
+7076,York St / Queens Quay W,Recorded,with morning moves,53,2,11,0.02,26,3.23
+7076,York St / Queens Quay W,"Filled in, nothing removed",without morning moves,53,2,9,0.04,26,5.05
+7076,York St / Queens Quay W,"Filled in, nothing removed",with morning moves,53,2,10,0.03,26,4.29
+7076,York St / Queens Quay W,"Filled in, moved from nearby",without morning moves,53,3,13,0.31,26,4.03
+7076,York St / Queens Quay W,"Filled in, moved from nearby",with morning moves,53,3,14,0.29,26,3.56
+7017,Widmer St / Adelaide St W,Recorded,without morning moves,11,5,8,1.33,4,1.84
+7017,Widmer St / Adelaide St W,Recorded,with morning moves,11,5,8,1.28,4,1.72
+7017,Widmer St / Adelaide St W,"Filled in, nothing removed",without morning moves,11,10,11,7.5,4,11.82
+7017,Widmer St / Adelaide St W,"Filled in, nothing removed",with morning moves,11,10,11,7.38,4,11.68
+7017,Widmer St / Adelaide St W,"Filled in, moved from nearby",without morning moves,11,9,11,8.6,4,11.61
+7017,Widmer St / Adelaide St W,"Filled in, moved from nearby",with morning moves,11,9,11,8.48,4,11.45
+7432,Frederick St / King St E,Recorded,without morning moves,46,23,39,0.14,44,1.16
+7432,Frederick St / King St E,Recorded,with morning moves,46,25,39,0.14,44,1.12
+7432,Frederick St / King St E,"Filled in, nothing removed",without morning moves,46,22,32,0.17,44,4.7
+7432,Frederick St / King St E,"Filled in, nothing removed",with morning moves,46,23,32,0.23,44,4.65
+7432,Frederick St / King St E,"Filled in, moved from nearby",without morning moves,46,22,32,0.17,44,4.48
+7432,Frederick St / King St E,"Filled in, moved from nearby",with morning moves,46,24,33,0.23,44,4.44
+7720,King St W / Portland St,Recorded,without morning moves,30,18,23,0.84,17,1.23
+7720,King St W / Portland St,Recorded,with morning moves,30,18,23,0.91,17,1.21
+7720,King St W / Portland St,"Filled in, nothing removed",without morning moves,30,19,25,0.98,17,1.56
+7720,King St W / Portland St,"Filled in, nothing removed",with morning moves,30,19,25,1.06,17,1.55
+7720,King St W / Portland St,"Filled in, moved from nearby",without morning moves,30,15,20,1.28,17,1.28
+7720,King St W / Portland St,"Filled in, moved from nearby",with morning moves,30,15,20,1.33,17,1.33
+7542,Queen St W / John St,Recorded,without morning moves,21,5,9,0.67,6,0.67
+7542,Queen St W / John St,Recorded,with morning moves,21,5,9,0.67,6,0.67
+7542,Queen St W / John St,"Filled in, nothing removed",without morning moves,21,5,9,1.1,6,1.16
+7542,Queen St W / John St,"Filled in, nothing removed",with morning moves,21,5,9,1.13,6,1.19
+7542,Queen St W / John St,"Filled in, moved from nearby",without morning moves,21,4,7,1.5,6,1.5
+7542,Queen St W / John St,"Filled in, moved from nearby",with morning moves,21,4,7,1.56,6,1.56
+7078,College St / Major St,Recorded,without morning moves,13,4,7,0.79,2,1.56
+7078,College St / Major St,Recorded,with morning moves,13,4,7,0.79,2,1.58
+7078,College St / Major St,"Filled in, nothing removed",without morning moves,13,9,11,2.84,2,6.93
+7078,College St / Major St,"Filled in, nothing removed",with morning moves,13,9,11,2.8,2,6.98
+7078,College St / Major St,"Filled in, moved from nearby",without morning moves,13,9,11,2.87,2,7.38
+7078,College St / Major St,"Filled in, moved from nearby",with morning moves,13,9,11,2.86,2,7.44
+7006,Bay St / College St (East Side),Recorded,without morning moves,28,3,12,0.26,1,0.93
+7006,Bay St / College St (East Side),Recorded,with morning moves,28,2,10,0.3,1,0.86
+7006,Bay St / College St (East Side),"Filled in, nothing removed",without morning moves,28,12,17,1.23,1,6.0
+7006,Bay St / College St (East Side),"Filled in, nothing removed",with morning moves,28,11,17,1.39,1,5.92
+7006,Bay St / College St (East Side),"Filled in, moved from nearby",without morning moves,28,7,13,2.71,1,5.51
+7006,Bay St / College St (East Side),"Filled in, moved from nearby",with morning moves,28,7,13,2.85,1,5.48
+7016,Bay St / Queens Quay W (Ferry Terminal),Recorded,without morning moves,33,1,3,0.4,8,2.21
+7016,Bay St / Queens Quay W (Ferry Terminal),Recorded,with morning moves,33,1,3,0.4,8,2.21
+7016,Bay St / Queens Quay W (Ferry Terminal),"Filled in, nothing removed",without morning moves,33,0,2,4.97,8,9.01
+7016,Bay St / Queens Quay W (Ferry Terminal),"Filled in, nothing removed",with morning moves,33,1,2,5.03,8,9.01
+7016,Bay St / Queens Quay W (Ferry Terminal),"Filled in, moved from nearby",without morning moves,33,1,2,3.35,8,6.1
+7016,Bay St / Queens Quay W (Ferry Terminal),"Filled in, moved from nearby",with morning moves,33,1,2,3.41,8,6.1
+7324,King St W / Charlotte St,Recorded,without morning moves,20,16,19,0.81,15,1.26
+7324,King St W / Charlotte St,Recorded,with morning moves,20,16,19,0.81,15,1.26
+7324,King St W / Charlotte St,"Filled in, nothing removed",without morning moves,20,18,19,1.57,15,2.9
+7324,King St W / Charlotte St,"Filled in, nothing removed",with morning moves,20,18,19,1.57,15,2.9
+7324,King St W / Charlotte St,"Filled in, moved from nearby",without morning moves,20,16,19,1.87,15,2.22
+7324,King St W / Charlotte St,"Filled in, moved from nearby",with morning moves,20,16,19,1.87,15,2.23
+7102,Nelson St / Duncan St,Recorded,without morning moves,28,7,12,1.09,14,1.58
+7102,Nelson St / Duncan St,Recorded,with morning moves,28,7,12,1.09,14,1.53
+7102,Nelson St / Duncan St,"Filled in, nothing removed",without morning moves,28,9,13,1.1,14,1.53
+7102,Nelson St / Duncan St,"Filled in, nothing removed",with morning moves,28,9,13,1.11,14,1.52
+7102,Nelson St / Duncan St,"Filled in, moved from nearby",without morning moves,28,3,7,1.81,14,4.7
+7102,Nelson St / Duncan St,"Filled in, moved from nearby",with morning moves,28,4,7,1.77,14,4.5
+7000,Fort York  Blvd / Capreol Ct,Recorded,without morning moves,45,42,45,0.44,39,1.35
+7000,Fort York  Blvd / Capreol Ct,Recorded,with morning moves,45,42,45,0.16,39,1.0
+7000,Fort York  Blvd / Capreol Ct,"Filled in, nothing removed",without morning moves,45,44,45,1.22,39,3.02
+7000,Fort York  Blvd / Capreol Ct,"Filled in, nothing removed",with morning moves,45,44,45,0.81,39,2.54
+7000,Fort York  Blvd / Capreol Ct,"Filled in, moved from nearby",without morning moves,45,44,45,1.15,39,2.76
+7000,Fort York  Blvd / Capreol Ct,"Filled in, moved from nearby",with morning moves,45,44,45,0.75,39,2.29
+7253,John St  / Mercer St - SMART,Recorded,without morning moves,11,3,6,2.3,4,2.3
+7253,John St  / Mercer St - SMART,Recorded,with morning moves,11,3,6,2.26,4,2.26
+7253,John St  / Mercer St - SMART,"Filled in, nothing removed",without morning moves,11,7,9,7.59,4,9.09
+7253,John St  / Mercer St - SMART,"Filled in, nothing removed",with morning moves,11,7,10,7.51,4,9.01
+7253,John St  / Mercer St - SMART,"Filled in, moved from nearby",without morning moves,11,6,8,9.11,4,9.83
+7253,John St  / Mercer St - SMART,"Filled in, moved from nearby",with morning moves,11,6,8,8.97,4,9.69
+7462,Richmond St E / Yonge St,Recorded,without morning moves,14,0,2,0.26,4,1.14
+7462,Richmond St E / Yonge St,Recorded,with morning moves,14,0,2,0.26,4,1.12
+7462,Richmond St E / Yonge St,"Filled in, nothing removed",without morning moves,14,0,0,4.59,4,6.89
+7462,Richmond St E / Yonge St,"Filled in, nothing removed",with morning moves,14,0,0,4.52,4,6.78
+7462,Richmond St E / Yonge St,"Filled in, moved from nearby",without morning moves,14,0,0,4.35,4,6.58
+7462,Richmond St E / Yonge St,"Filled in, moved from nearby",with morning moves,14,0,0,4.28,4,6.51
+7217,Soho St / Queen St W,Recorded,without morning moves,12,8,10,1.14,8,1.26
+7217,Soho St / Queen St W,Recorded,with morning moves,12,8,10,1.05,8,1.19
+7217,Soho St / Queen St W,"Filled in, nothing removed",without morning moves,12,9,11,2.18,8,2.83
+7217,Soho St / Queen St W,"Filled in, nothing removed",with morning moves,12,10,11,2.11,8,2.79
+7217,Soho St / Queen St W,"Filled in, moved from nearby",without morning moves,12,9,11,1.84,8,2.48
+7217,Soho St / Queen St W,"Filled in, moved from nearby",with morning moves,12,9,11,1.78,8,2.43
+7260,Spadina Ave / Adelaide St W,Recorded,without morning moves,14,3,6,1.19,3,1.35
+7260,Spadina Ave / Adelaide St W,Recorded,with morning moves,14,3,6,1.3,3,1.47
+7260,Spadina Ave / Adelaide St W,"Filled in, nothing removed",without morning moves,14,6,8,4.02,3,5.29
+7260,Spadina Ave / Adelaide St W,"Filled in, nothing removed",with morning moves,14,6,8,3.93,3,5.23
+7260,Spadina Ave / Adelaide St W,"Filled in, moved from nearby",without morning moves,14,5,7,4.69,3,5.38
+7260,Spadina Ave / Adelaide St W,"Filled in, moved from nearby",with morning moves,14,5,8,4.6,3,5.32
+7033,Union Station,Recorded,without morning moves,24,0,1,1.98,5,4.07
+7033,Union Station,Recorded,with morning moves,24,0,2,0.28,5,1.79
+7033,Union Station,"Filled in, nothing removed",without morning moves,24,0,1,6.23,5,9.22
+7033,Union Station,"Filled in, nothing removed",with morning moves,24,0,1,3.83,5,6.33
+7033,Union Station,"Filled in, moved from nearby",without morning moves,24,0,1,5.75,5,8.56
+7033,Union Station,"Filled in, moved from nearby",with morning moves,24,0,1,3.44,5,5.77
+7038,Dundas St W / Yonge St,Recorded,without morning moves,29,0,3,0.02,1,0.02
+7038,Dundas St W / Yonge St,Recorded,with morning moves,29,0,2,0.02,1,0.02
+7038,Dundas St W / Yonge St,"Filled in, nothing removed",without morning moves,29,0,2,0.59,1,0.59
+7038,Dundas St W / Yonge St,"Filled in, nothing removed",with morning moves,29,0,2,0.59,1,0.59
+7038,Dundas St W / Yonge St,"Filled in, moved from nearby",without morning moves,29,0,2,0.33,1,0.33
+7038,Dundas St W / Yonge St,"Filled in, moved from nearby",with morning moves,29,0,2,0.35,1,0.35
+7418,College Park - Yonge St Entrance,Recorded,without morning moves,23,7,17,0.0,2,1.09
+7418,College Park - Yonge St Entrance,Recorded,with morning moves,23,6,17,0.0,2,0.84
+7418,College Park - Yonge St Entrance,"Filled in, nothing removed",without morning moves,23,15,18,0.6,2,8.02
+7418,College Park - Yonge St Entrance,"Filled in, nothing removed",with morning moves,23,15,18,0.61,2,7.77
+7418,College Park - Yonge St Entrance,"Filled in, moved from nearby",without morning moves,23,13,17,0.5,2,5.49
+7418,College Park - Yonge St Entrance,"Filled in, moved from nearby",with morning moves,23,13,17,0.5,2,5.25
+7100,Dundas St E / Regent Park Blvd,Recorded,without morning moves,26,23,25,0.09,22,0.37
+7100,Dundas St E / Regent Park Blvd,Recorded,with morning moves,26,22,25,0.14,22,0.37
+7100,Dundas St E / Regent Park Blvd,"Filled in, nothing removed",without morning moves,26,25,25,4.9,22,6.52
+7100,Dundas St E / Regent Park Blvd,"Filled in, nothing removed",with morning moves,26,25,25,4.92,22,6.53
+7100,Dundas St E / Regent Park Blvd,"Filled in, moved from nearby",without morning moves,26,25,25,4.93,22,6.55
+7100,Dundas St E / Regent Park Blvd,"Filled in, moved from nearby",with morning moves,26,25,25,4.95,22,6.56
+7682,Bathurst St / Front St W,Recorded,without morning moves,33,31,32,0.37,30,0.7
+7682,Bathurst St / Front St W,Recorded,with morning moves,33,31,32,0.33,30,0.63
+7682,Bathurst St / Front St W,"Filled in, nothing removed",without morning moves,33,31,32,3.65,30,4.18
+7682,Bathurst St / Front St W,"Filled in, nothing removed",with morning moves,33,31,32,3.59,30,4.11
+7682,Bathurst St / Front St W,"Filled in, moved from nearby",without morning moves,33,31,32,3.32,30,3.78
+7682,Bathurst St / Front St W,"Filled in, moved from nearby",with morning moves,33,31,32,3.26,30,3.71
+7816,Bay St / Dundas St W,Recorded,without morning moves,53,1,24,0.0,2,0.05
+7816,Bay St / Dundas St W,Recorded,with morning moves,53,1,19,0.0,2,0.05
+7816,Bay St / Dundas St W,"Filled in, nothing removed",without morning moves,53,3,23,0.0,2,0.28
+7816,Bay St / Dundas St W,"Filled in, nothing removed",with morning moves,53,2,18,0.03,2,0.28
+7816,Bay St / Dundas St W,"Filled in, moved from nearby",without morning moves,53,3,27,0.0,2,0.28
+7816,Bay St / Dundas St W,"Filled in, moved from nearby",with morning moves,53,3,20,0.02,2,0.28
+7007,College St / Huron St,Recorded,without morning moves,17,1,2,0.88,1,0.88
+7007,College St / Huron St,Recorded,with morning moves,17,1,2,0.86,1,0.86
+7007,College St / Huron St,"Filled in, nothing removed",without morning moves,17,1,2,4.26,1,4.35
+7007,College St / Huron St,"Filled in, nothing removed",with morning moves,17,1,2,4.21,1,4.3
+7007,College St / Huron St,"Filled in, moved from nearby",without morning moves,17,1,2,7.1,1,7.1
+7007,College St / Huron St,"Filled in, moved from nearby",with morning moves,17,1,2,7.04,1,7.04
+7168,Queens Quay / Yonge St,Recorded,without morning moves,45,2,19,0.0,40,5.95
+7168,Queens Quay / Yonge St,Recorded,with morning moves,45,2,19,0.0,40,5.07
+7168,Queens Quay / Yonge St,"Filled in, nothing removed",without morning moves,45,1,13,0.01,40,12.63
+7168,Queens Quay / Yonge St,"Filled in, nothing removed",with morning moves,45,1,13,0.01,40,11.51
+7168,Queens Quay / Yonge St,"Filled in, moved from nearby",without morning moves,45,2,18,0.0,40,9.46
+7168,Queens Quay / Yonge St,"Filled in, moved from nearby",with morning moves,45,2,18,0.0,40,8.89
+7246,Yonge St / Bloor St,Recorded,without morning moves,17,5,10,0.35,4,0.81
+7246,Yonge St / Bloor St,Recorded,with morning moves,17,5,10,0.35,4,0.79
+7246,Yonge St / Bloor St,"Filled in, nothing removed",without morning moves,17,10,13,1.53,4,4.7
+7246,Yonge St / Bloor St,"Filled in, nothing removed",with morning moves,17,10,12,1.49,4,4.66
+7246,Yonge St / Bloor St,"Filled in, moved from nearby",without morning moves,17,10,13,1.55,4,4.85
+7246,Yonge St / Bloor St,"Filled in, moved from nearby",with morning moves,17,10,13,1.51,4,4.8
+7002,St. George St / Bloor St W,Recorded,without morning moves,17,1,2,2.95,2,3.12
+7002,St. George St / Bloor St W,Recorded,with morning moves,17,1,2,0.86,2,0.93
+7002,St. George St / Bloor St W,"Filled in, nothing removed",without morning moves,17,1,2,6.45,2,6.45
+7002,St. George St / Bloor St W,"Filled in, nothing removed",with morning moves,17,1,3,3.97,2,3.97
+7002,St. George St / Bloor St W,"Filled in, moved from nearby",without morning moves,17,1,3,5.95,2,5.95
+7002,St. George St / Bloor St W,"Filled in, moved from nearby",with morning moves,17,1,3,3.51,2,3.51
+8014,Wellington St W / Blue Jays Way,Recorded,without morning moves,20,11,15,1.35,12,1.4
+8014,Wellington St W / Blue Jays Way,Recorded,with morning moves,20,11,15,1.4,12,1.44
+8014,Wellington St W / Blue Jays Way,"Filled in, nothing removed",without morning moves,20,13,17,1.69,12,2.05
+8014,Wellington St W / Blue Jays Way,"Filled in, nothing removed",with morning moves,20,13,17,1.71,12,2.08
+8014,Wellington St W / Blue Jays Way,"Filled in, moved from nearby",without morning moves,20,11,15,2.44,12,2.5
+8014,Wellington St W / Blue Jays Way,"Filled in, moved from nearby",with morning moves,20,12,15,2.47,12,2.53
+7030,Bay St / Wellesley St W,Recorded,without morning moves,31,27,30,0.91,5,13.67
+7030,Bay St / Wellesley St W,Recorded,with morning moves,31,18,28,0.58,5,4.16
+7030,Bay St / Wellesley St W,"Filled in, nothing removed",without morning moves,31,30,31,3.7,5,23.77
+7030,Bay St / Wellesley St W,"Filled in, nothing removed",with morning moves,31,28,31,1.35,5,12.53
+7030,Bay St / Wellesley St W,"Filled in, moved from nearby",without morning moves,31,29,31,1.5,5,18.04
+7030,Bay St / Wellesley St W,"Filled in, moved from nearby",with morning moves,31,26,31,0.9,5,9.53
+7018,Bremner Blvd / Rees St,Recorded,without morning moves,46,1,11,0.02,13,0.37
+7018,Bremner Blvd / Rees St,Recorded,with morning moves,46,1,10,0.05,13,0.49
+7018,Bremner Blvd / Rees St,"Filled in, nothing removed",without morning moves,46,1,10,0.04,13,0.61
+7018,Bremner Blvd / Rees St,"Filled in, nothing removed",with morning moves,46,1,9,0.06,13,0.66
+7018,Bremner Blvd / Rees St,"Filled in, moved from nearby",without morning moves,46,1,10,0.02,13,0.44
+7018,Bremner Blvd / Rees St,"Filled in, moved from nearby",with morning moves,46,1,10,0.04,13,0.49
+7850,Maud St / Adelaide St W - SMART,Recorded,without morning moves,15,11,13,0.65,9,1.35
+7850,Maud St / Adelaide St W - SMART,Recorded,with morning moves,15,11,13,0.6,9,1.28
+7850,Maud St / Adelaide St W - SMART,"Filled in, nothing removed",without morning moves,15,12,14,3.5,9,5.08
+7850,Maud St / Adelaide St W - SMART,"Filled in, nothing removed",with morning moves,15,12,14,3.46,9,4.97
+7850,Maud St / Adelaide St W - SMART,"Filled in, moved from nearby",without morning moves,15,12,14,3.3,9,4.84
+7850,Maud St / Adelaide St W - SMART,"Filled in, moved from nearby",with morning moves,15,12,14,3.24,9,4.72
+7123,420 Wellington St W,Recorded,without morning moves,13,5,7,1.88,7,2.05
+7123,420 Wellington St W,Recorded,with morning moves,13,5,7,1.67,7,1.81
+7123,420 Wellington St W,"Filled in, nothing removed",without morning moves,13,4,6,3.31,7,3.69
+7123,420 Wellington St W,"Filled in, nothing removed",with morning moves,13,4,6,3.01,7,3.39
+7123,420 Wellington St W,"Filled in, moved from nearby",without morning moves,13,3,6,3.76,7,4.3
+7123,420 Wellington St W,"Filled in, moved from nearby",with morning moves,13,3,6,3.47,7,3.99
+7043,Queens Quay W / Lower Simcoe St,Recorded,without morning moves,17,5,9,0.86,10,1.4
+7043,Queens Quay W / Lower Simcoe St,Recorded,with morning moves,17,5,8,0.88,10,1.51
+7043,Queens Quay W / Lower Simcoe St,"Filled in, nothing removed",without morning moves,17,5,8,2.46,10,3.21
+7043,Queens Quay W / Lower Simcoe St,"Filled in, nothing removed",with morning moves,17,5,8,2.44,10,3.22
+7043,Queens Quay W / Lower Simcoe St,"Filled in, moved from nearby",without morning moves,17,7,9,1.55,10,1.87
+7043,Queens Quay W / Lower Simcoe St,"Filled in, moved from nearby",with morning moves,17,7,9,1.58,10,1.9
+7391,Yonge St / Dundas Sq,Recorded,without morning moves,30,1,5,0.12,2,0.14
+7391,Yonge St / Dundas Sq,Recorded,with morning moves,30,1,6,0.12,2,0.14
+7391,Yonge St / Dundas Sq,"Filled in, nothing removed",without morning moves,30,1,5,0.4,2,0.41
+7391,Yonge St / Dundas Sq,"Filled in, nothing removed",with morning moves,30,1,5,0.36,2,0.38
+7391,Yonge St / Dundas Sq,"Filled in, moved from nearby",without morning moves,30,1,5,0.24,2,0.27
+7391,Yonge St / Dundas Sq,"Filled in, moved from nearby",with morning moves,30,1,5,0.23,2,0.27
+7285,Spadina Ave / Harbord St - SMART,Recorded,without morning moves,34,10,19,0.16,1,2.84
+7285,Spadina Ave / Harbord St - SMART,Recorded,with morning moves,34,6,17,0.67,1,1.79
+7285,Spadina Ave / Harbord St - SMART,"Filled in, nothing removed",without morning moves,34,12,20,0.24,1,4.71
+7285,Spadina Ave / Harbord St - SMART,"Filled in, nothing removed",with morning moves,34,8,20,0.93,1,3.7
+7285,Spadina Ave / Harbord St - SMART,"Filled in, moved from nearby",without morning moves,34,12,20,0.24,1,4.84
+7285,Spadina Ave / Harbord St - SMART,"Filled in, moved from nearby",with morning moves,34,9,20,0.91,1,3.8
+7788,Queens Quay E / Lower Jarvis St,Recorded,without morning moves,21,2,8,0.16,20,2.19
+7788,Queens Quay E / Lower Jarvis St,Recorded,with morning moves,21,2,11,0.0,20,0.95
+7788,Queens Quay E / Lower Jarvis St,"Filled in, nothing removed",without morning moves,21,0,3,0.51,20,11.77
+7788,Queens Quay E / Lower Jarvis St,"Filled in, nothing removed",with morning moves,21,1,3,0.46,20,10.5
+7788,Queens Quay E / Lower Jarvis St,"Filled in, moved from nearby",without morning moves,21,1,3,0.43,20,10.77
+7788,Queens Quay E / Lower Jarvis St,"Filled in, moved from nearby",with morning moves,21,1,4,0.35,20,9.52
+7021,Bay St / Albert St,Recorded,without morning moves,61,0,12,0.0,5,0.0
+7021,Bay St / Albert St,Recorded,with morning moves,61,0,12,0.0,5,0.0
+7021,Bay St / Albert St,"Filled in, nothing removed",without morning moves,61,0,11,0.0,5,0.0
+7021,Bay St / Albert St,"Filled in, nothing removed",with morning moves,61,0,11,0.0,5,0.0
+7021,Bay St / Albert St,"Filled in, moved from nearby",without morning moves,61,0,15,0.0,5,0.0
+7021,Bay St / Albert St,"Filled in, moved from nearby",with morning moves,61,0,15,0.0,5,0.0
+7261,Queens Quay E / Lower Sherbourne St,Recorded,without morning moves,24,8,18,0.0,23,0.95
+7261,Queens Quay E / Lower Sherbourne St,Recorded,with morning moves,24,8,18,0.0,23,0.95
+7261,Queens Quay E / Lower Sherbourne St,"Filled in, nothing removed",without morning moves,24,7,12,0.3,23,5.0
+7261,Queens Quay E / Lower Sherbourne St,"Filled in, nothing removed",with morning moves,24,7,12,0.3,23,5.0
+7261,Queens Quay E / Lower Sherbourne St,"Filled in, moved from nearby",without morning moves,24,11,17,0.21,23,2.22
+7261,Queens Quay E / Lower Sherbourne St,"Filled in, moved from nearby",with morning moves,24,10,16,0.19,23,2.22
+7001,Wellesley Station Green P,Recorded,without morning moves,19,17,19,2.84,12,5.58
+7001,Wellesley Station Green P,Recorded,with morning moves,19,16,18,0.74,12,2.56
+7001,Wellesley Station Green P,"Filled in, nothing removed",without morning moves,19,18,19,9.28,12,14.26
+7001,Wellesley Station Green P,"Filled in, nothing removed",with morning moves,19,18,19,6.4,12,10.57
+7001,Wellesley Station Green P,"Filled in, moved from nearby",without morning moves,19,18,19,4.89,12,8.81
+7001,Wellesley Station Green P,"Filled in, moved from nearby",with morning moves,19,17,19,3.03,12,5.97

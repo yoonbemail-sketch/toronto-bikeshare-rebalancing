@@ -1,9 +1,9 @@
 """Phase 2: exploratory analysis. Answers the EDA questions in docs/PLAN.md.
 
 Outputs:
-  outputs/figures/*.png                         charts used in the README
+  outputs/figures/*.png                         charts used in docs/RESULTS.md
   outputs/tables/station_morning_profile.csv    per-station morning stats (Phase 3 input)
-  outputs/tables/eda_summary.csv                headline numbers quoted in the README
+  outputs/tables/eda_summary.csv                headline numbers quoted in docs/RESULTS.md
   outputs/tables/swing_vs_capacity.csv          morning vs 24h swing check, 37 modelled stations
 """
 import matplotlib.pyplot as plt
@@ -32,7 +32,7 @@ plt.rcParams.update({
     "lines.linewidth": 2, "legend.frameon": False,
 })
 
-summary = {}  # headline numbers for the README
+summary = {}  # headline numbers for docs/RESULTS.md
 
 
 def save(fig, name):

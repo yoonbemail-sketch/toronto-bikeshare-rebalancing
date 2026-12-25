@@ -76,18 +76,47 @@ class Trips:
         return tt[a:b], np.diff(self.cum[sid])[a:b]
 
 
+def nearest(snap, when):
+    """The snapshot of each station nearest to `when`, within SNAPSHOT_MAX_AGE."""
+    w = snap[(snap.t >= when - MAX_AGE) & (snap.t <= when + MAX_AGE)]
+    return w.loc[(w.t - when).abs().groupby(w.station_id).idxmin()]
+
+
 def state_at(snap, trips, when):
     """Each station's observed state at `when`: the nearest snapshot within
     SNAPSHOT_MAX_AGE, moved to `when` with the recorded trips in between.
     Returns DataFrame [bikes, usable] indexed by station; stations with no
     snapshot that close are left out."""
-    w = snap[(snap.t >= when - MAX_AGE) & (snap.t <= when + MAX_AGE)]
-    w = w.loc[(w.t - when).abs().groupby(w.station_id).idxmin()]
     rows = {}
-    for r in w.itertuples():
+    for r in nearest(snap, when).itertuples():
         adj = trips.net(r.station_id, r.t, when) if r.t <= when else -trips.net(r.station_id, when, r.t)
         rows[r.station_id] = (int(np.clip(r.bikes + adj, 0, r.usable)), int(r.usable))
     return pd.DataFrame.from_dict(rows, orient="index", columns=["bikes", "usable"])
+
+
+def overnight(st, snap, trips, day):
+    """One night: counts and usable docks at 9pm and 6am, and the 6am count with no vans."""
+    six, nine_pm = day + 6 * H, day - 24 * H + config.NIGHT_START * H
+    s6, s21 = state_at(snap, trips, six), state_at(snap, trips, nine_pm)
+    ids = st.index.intersection(s6.index).intersection(s21.index)
+    cap = s6.usable[ids].astype(int)
+    none = pd.Series({i: int(M.replay(trips.events(i, nine_pm, six)[1], int(cap[i]),
+                                      min(int(s21.bikes[i]), int(cap[i])))[2]) for i in ids})
+    return pd.DataFrame({"bikes_9pm": s21.bikes[ids].astype(int), "usable_9pm": s21.usable[ids].astype(int),
+                         "usable_6am": cap, "no_moves_6am": none,
+                         "observed_6am": np.minimum(s6.bikes[ids].astype(int), cap)})
+
+
+def forecast(nights, day, end="no_moves_6am"):
+    """Expected 6am count from what is known at 9pm the evening before `day`: the 9pm count
+    plus the average overnight change of the last FORECAST_NIGHTS nights. nights: {day:
+    overnight()}. end: "no_moves_6am", if no van came, or "observed_6am", with the
+    operator's usual night in it."""
+    past = [d for d in nights if d < day][-config.FORECAST_NIGHTS:]
+    change = pd.DataFrame({d: nights[d][end] - nights[d].bikes_9pm for d in past}).mean(axis=1)
+    now = nights[day]
+    guess = now.bikes_9pm + change.reindex(now.index).fillna(0)
+    return guess.round().clip(lower=0).astype(int).clip(upper=now.usable_9pm)
 
 
 def replay_path(times, deltas, capacity, start, at):
@@ -258,9 +287,10 @@ def evaluate(st, ev, snap, trips, train, test, b_sim, train_mornings=None, test_
         def score(policy, budget, y, moved=None):
             f = np.array([R.morning_failures(st_d, e, y) for e in draws])
             fp, fr = f.mean(axis=0) if len(draws) > 1 else f[0].tolist()
+            stops = int((b_none != y).sum()) if moved is None else len(net)
             moved = int((b_none - y).clip(lower=0).sum()) if moved is None else moved
             row = dict(day=day, policy=policy, budget=budget, stations=len(ids),
-                       moved=moved, fail_pick=fp, fail_ret=fr)
+                       moved=moved, stops=stops, fail_pick=fp, fail_ret=fr)
             if len(draws) > 1:
                 row["by_draw"] = f.sum(axis=1)
             rows.append(row)
@@ -282,7 +312,7 @@ def policy_summary(df):
     actual = df[df.policy == "Actual 2025 operation"].set_index("day").failures
     df = df.assign(beats_actual=df.failures.values < actual.reindex(df.day).values)
     return (df.groupby(["policy", "budget"], sort=False)
-            .agg(moved=("moved", "mean"), fail_pick=("fail_pick", "mean"),
+            .agg(moved=("moved", "mean"), stops=("stops", "mean"), fail_pick=("fail_pick", "mean"),
                  fail_ret=("fail_ret", "mean"), failures=("failures", "mean"),
                  mornings_better_than_actual=("beats_actual", "sum"))
             .reset_index())

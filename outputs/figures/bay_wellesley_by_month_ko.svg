@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 310" role="img" aria-label="Bay / Wellesley: 평일 오전 6–10시 중 탈 자전거가 없던 시간">
+<style>text{font-family:'IBM Plex Sans KR','Helvetica Neue',Arial,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;font-size:14px;fill:#525252}.bg{fill:#fafafa}.band{fill:#ededed}.grid{stroke:#e5e5e5}.line{fill:none;stroke:#171717;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}.t{font-size:15px;fill:#171717}.b{font-size:22px;font-weight:600;fill:#171717}@media(prefers-color-scheme:dark){text{fill:#a3a3a3}.bg{fill:#0a0a0a}.band{fill:#1f1f1f}.grid{stroke:#262626}.line{stroke:#f5f5f5}.t,.b{fill:#f5f5f5}}</style>
+<rect class="bg" width="480" height="310"/>
+<text class="t" x="0" y="16">Bay / Wellesley: 평일 오전 6–10시 중 탈 자전거가 없던 시간</text>
+<rect class="band" x="44.0" y="78" width="24.2" height="200"/>
+<text x="44.0" y="46" text-anchor="start">2024년 가을</text>
+<text class="b" x="44.0" y="70" text-anchor="start">10%</text>
+<rect class="band" x="229.8" y="78" width="32.3" height="200"/>
+<text x="245.9" y="46" text-anchor="middle">2025년 가을</text>
+<text class="b" x="245.9" y="70" text-anchor="middle">24%</text>
+<rect class="band" x="423.6" y="78" width="32.3" height="200"/>
+<text x="439.8" y="46" text-anchor="middle">2026년 가을</text>
+<text class="b" x="439.8" y="70" text-anchor="middle">37%</text>
+<line class="grid" x1="44" x2="464" y1="278.0" y2="278.0"/>
+<text x="36" y="282.0" text-anchor="end">0%</text>
+<line class="grid" x1="44" x2="464" y1="238.0" y2="238.0"/>
+<text x="36" y="242.0" text-anchor="end">10%</text>
+<line class="grid" x1="44" x2="464" y1="198.0" y2="198.0"/>
+<text x="36" y="202.0" text-anchor="end">20%</text>
+<line class="grid" x1="44" x2="464" y1="158.0" y2="158.0"/>
+<text x="36" y="162.0" text-anchor="end">30%</text>
+<line class="grid" x1="44" x2="464" y1="118.0" y2="118.0"/>
+<text x="36" y="122.0" text-anchor="end">40%</text>
+<line class="grid" x1="44" x2="464" y1="78.0" y2="78.0"/>
+<text x="36" y="82.0" text-anchor="end">50%</text>
+<text x="108.6" y="302" text-anchor="middle">2025년 1월</text>
+<text x="205.5" y="302" text-anchor="middle">2025년 7월</text>
+<text x="302.5" y="302" text-anchor="middle">2026년 1월</text>
+<text x="399.4" y="302" text-anchor="middle">2026년 7월</text>
+<path class="line" d="M44.0,248.4 L60.2,227.7 L76.3,251.3 L92.5,246.0 L108.6,268.3 L124.8,278.0 L140.9,220.7 L157.1,256.8 L173.2,271.6 L189.4,254.9 L205.5,215.9 L221.7,200.9 L237.8,163.2 L254.0,196.7 L270.2,196.5 L286.3,186.5 L302.5,269.2 L318.6,278.0 L334.8,208.8 L350.9,215.3 L367.1,240.5 L383.2,197.7 L399.4,214.4 L415.5,205.0 L431.7,110.5 L447.8,143.3 L464.0,141.9"/></svg>

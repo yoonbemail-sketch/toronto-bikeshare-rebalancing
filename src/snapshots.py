@@ -8,7 +8,7 @@ github.com/ThatRandomUser23/toronto-bikeshare-data combines them into one
 Parquet file. The station data is published by Bike Share Toronto under the
 Open Government Licence - Toronto.
 
-Downloads that file once (926 MB, not committed) and keeps 30 Apr - 31 Oct 2025
+Downloads that file once (1.3 GB in December 2026 and growing, not committed) and keeps 30 Apr - 31 Oct 2025
 for the downtown and wide station sets, in local time like the trips.
 Output: data/processed/snapshots_2025.parquet
 """

@@ -1,0 +1,259 @@
+day,version,replay,bikes,failures,without_moves,share
+2025-09-02,Recorded,with the operator's morning moves,27,102.0,104.0,0.68
+2025-09-02,Recorded,no morning moves,27,283.0,284.0,0.68
+2025-09-02,"Filled in, nothing removed",with the operator's morning moves,27,267.6,263.3,0.68
+2025-09-02,"Filled in, nothing removed",no morning moves,27,461.0,455.7,0.68
+2025-09-02,"Filled in, moved from nearby",with the operator's morning moves,27,216.1,213.2,0.68
+2025-09-02,"Filled in, moved from nearby",no morning moves,27,401.4,397.5,0.68
+2025-09-03,Recorded,with the operator's morning moves,8,11.0,10.0,0.68
+2025-09-03,Recorded,no morning moves,8,38.0,37.0,0.68
+2025-09-03,"Filled in, nothing removed",with the operator's morning moves,8,30.3,25.1,0.68
+2025-09-03,"Filled in, nothing removed",no morning moves,8,63.4,58.4,0.68
+2025-09-03,"Filled in, moved from nearby",with the operator's morning moves,8,34.7,31.3,0.68
+2025-09-03,"Filled in, moved from nearby",no morning moves,8,66.2,61.8,0.68
+2025-09-04,Recorded,with the operator's morning moves,40,1.0,5.0,0.68
+2025-09-04,Recorded,no morning moves,40,1.0,4.0,0.68
+2025-09-04,"Filled in, nothing removed",with the operator's morning moves,40,4.8,8.1,0.68
+2025-09-04,"Filled in, nothing removed",no morning moves,40,4.8,7.1,0.68
+2025-09-04,"Filled in, moved from nearby",with the operator's morning moves,40,4.1,7.4,0.68
+2025-09-04,"Filled in, moved from nearby",no morning moves,40,4.1,6.4,0.68
+2025-09-05,Recorded,with the operator's morning moves,32,0.0,1.0,0.68
+2025-09-05,Recorded,no morning moves,32,73.0,75.0,0.68
+2025-09-05,"Filled in, nothing removed",with the operator's morning moves,32,28.4,27.0,0.68
+2025-09-05,"Filled in, nothing removed",no morning moves,32,107.0,106.5,0.68
+2025-09-05,"Filled in, moved from nearby",with the operator's morning moves,32,15.9,13.3,0.68
+2025-09-05,"Filled in, moved from nearby",no morning moves,32,90.6,89.0,0.68
+2025-09-08,Recorded,with the operator's morning moves,60,3.0,22.0,0.68
+2025-09-08,Recorded,no morning moves,60,19.0,38.0,0.68
+2025-09-08,"Filled in, nothing removed",with the operator's morning moves,60,66.6,77.8,0.68
+2025-09-08,"Filled in, nothing removed",no morning moves,60,82.6,93.8,0.68
+2025-09-08,"Filled in, moved from nearby",with the operator's morning moves,60,59.6,71.8,0.68
+2025-09-08,"Filled in, moved from nearby",no morning moves,60,74.7,86.8,0.68
+2025-09-09,Recorded,with the operator's morning moves,40,0.0,8.0,0.68
+2025-09-09,Recorded,no morning moves,40,0.0,8.0,0.68
+2025-09-09,"Filled in, nothing removed",with the operator's morning moves,40,12.9,20.0,0.68
+2025-09-09,"Filled in, nothing removed",no morning moves,40,12.9,20.0,0.68
+2025-09-09,"Filled in, moved from nearby",with the operator's morning moves,40,9.1,12.1,0.68
+2025-09-09,"Filled in, moved from nearby",no morning moves,40,9.1,12.1,0.68
+2025-09-10,Recorded,with the operator's morning moves,14,8.0,6.0,0.68
+2025-09-10,Recorded,no morning moves,14,23.0,22.0,0.68
+2025-09-10,"Filled in, nothing removed",with the operator's morning moves,14,54.6,51.2,0.68
+2025-09-10,"Filled in, nothing removed",no morning moves,14,72.6,69.2,0.68
+2025-09-10,"Filled in, moved from nearby",with the operator's morning moves,14,41.8,36.3,0.68
+2025-09-10,"Filled in, moved from nearby",no morning moves,14,60.3,54.9,0.68
+2025-09-11,Recorded,with the operator's morning moves,28,3.0,6.0,0.68
+2025-09-11,Recorded,no morning moves,28,38.0,37.0,0.68
+2025-09-11,"Filled in, nothing removed",with the operator's morning moves,28,33.7,25.4,0.68
+2025-09-11,"Filled in, nothing removed",no morning moves,28,67.6,55.8,0.68
+2025-09-11,"Filled in, moved from nearby",with the operator's morning moves,28,45.7,37.5,0.68
+2025-09-11,"Filled in, moved from nearby",no morning moves,28,46.0,35.9,0.68
+2025-09-12,Recorded,with the operator's morning moves,28,1.0,7.0,0.68
+2025-09-12,Recorded,no morning moves,28,11.0,16.0,0.68
+2025-09-12,"Filled in, nothing removed",with the operator's morning moves,28,76.4,78.2,0.68
+2025-09-12,"Filled in, nothing removed",no morning moves,28,87.2,88.3,0.68
+2025-09-12,"Filled in, moved from nearby",with the operator's morning moves,28,57.9,56.7,0.68
+2025-09-12,"Filled in, moved from nearby",no morning moves,28,59.4,57.9,0.68
+2025-09-15,Recorded,with the operator's morning moves,22,2.0,3.0,0.68
+2025-09-15,Recorded,no morning moves,22,2.0,2.0,0.68
+2025-09-15,"Filled in, nothing removed",with the operator's morning moves,22,59.5,57.2,0.68
+2025-09-15,"Filled in, nothing removed",no morning moves,22,59.4,55.2,0.68
+2025-09-15,"Filled in, moved from nearby",with the operator's morning moves,22,43.3,38.0,0.68
+2025-09-15,"Filled in, moved from nearby",no morning moves,22,43.3,37.7,0.68
+2025-09-16,Recorded,with the operator's morning moves,46,1.0,7.0,0.68
+2025-09-16,Recorded,no morning moves,46,1.0,7.0,0.68
+2025-09-16,"Filled in, nothing removed",with the operator's morning moves,46,68.2,65.2,0.68
+2025-09-16,"Filled in, nothing removed",no morning moves,46,69.7,65.9,0.68
+2025-09-16,"Filled in, moved from nearby",with the operator's morning moves,46,59.3,60.1,0.68
+2025-09-16,"Filled in, moved from nearby",no morning moves,46,60.9,61.0,0.68
+2025-09-17,Recorded,with the operator's morning moves,27,28.0,33.0,0.68
+2025-09-17,Recorded,no morning moves,27,171.0,174.0,0.68
+2025-09-17,"Filled in, nothing removed",with the operator's morning moves,27,165.0,163.0,0.68
+2025-09-17,"Filled in, nothing removed",no morning moves,27,311.8,308.8,0.68
+2025-09-17,"Filled in, moved from nearby",with the operator's morning moves,27,107.7,105.5,0.68
+2025-09-17,"Filled in, moved from nearby",no morning moves,27,209.9,206.5,0.68
+2025-09-18,Recorded,with the operator's morning moves,11,1.0,6.0,0.68
+2025-09-18,Recorded,no morning moves,11,1.0,6.0,0.68
+2025-09-18,"Filled in, nothing removed",with the operator's morning moves,11,13.0,16.2,0.68
+2025-09-18,"Filled in, nothing removed",no morning moves,11,13.0,16.2,0.68
+2025-09-18,"Filled in, moved from nearby",with the operator's morning moves,11,11.5,14.1,0.68
+2025-09-18,"Filled in, moved from nearby",no morning moves,11,11.5,14.1,0.68
+2025-09-19,Recorded,with the operator's morning moves,9,1.0,4.0,0.68
+2025-09-19,Recorded,no morning moves,9,42.0,43.0,0.68
+2025-09-19,"Filled in, nothing removed",with the operator's morning moves,9,16.0,18.5,0.68
+2025-09-19,"Filled in, nothing removed",no morning moves,9,68.4,69.1,0.68
+2025-09-19,"Filled in, moved from nearby",with the operator's morning moves,9,10.1,11.9,0.68
+2025-09-19,"Filled in, moved from nearby",no morning moves,9,43.6,44.3,0.68
+2025-09-22,Recorded,with the operator's morning moves,12,0.0,3.0,0.68
+2025-09-22,Recorded,no morning moves,12,23.0,26.0,0.68
+2025-09-22,"Filled in, nothing removed",with the operator's morning moves,12,29.9,32.0,0.68
+2025-09-22,"Filled in, nothing removed",no morning moves,12,53.3,55.5,0.68
+2025-09-22,"Filled in, moved from nearby",with the operator's morning moves,12,22.1,23.6,0.68
+2025-09-22,"Filled in, moved from nearby",no morning moves,12,41.6,43.1,0.68
+2025-09-23,Recorded,with the operator's morning moves,20,4.0,11.0,0.68
+2025-09-23,Recorded,no morning moves,20,4.0,11.0,0.68
+2025-09-23,"Filled in, nothing removed",with the operator's morning moves,20,69.9,73.9,0.68
+2025-09-23,"Filled in, nothing removed",no morning moves,20,69.9,73.9,0.68
+2025-09-23,"Filled in, moved from nearby",with the operator's morning moves,20,49.3,51.1,0.68
+2025-09-23,"Filled in, moved from nearby",no morning moves,20,49.3,51.1,0.68
+2025-09-24,Recorded,with the operator's morning moves,22,8.0,8.0,0.68
+2025-09-24,Recorded,no morning moves,22,177.0,175.0,0.68
+2025-09-24,"Filled in, nothing removed",with the operator's morning moves,22,154.2,145.7,0.68
+2025-09-24,"Filled in, nothing removed",no morning moves,22,330.1,320.5,0.68
+2025-09-24,"Filled in, moved from nearby",with the operator's morning moves,22,101.2,95.1,0.68
+2025-09-24,"Filled in, moved from nearby",no morning moves,22,245.7,239.2,0.68
+2025-09-25,Recorded,with the operator's morning moves,1,0.0,0.0,0.68
+2025-09-25,Recorded,no morning moves,1,0.0,0.0,0.68
+2025-09-25,"Filled in, nothing removed",with the operator's morning moves,1,0.0,0.0,0.68
+2025-09-25,"Filled in, nothing removed",no morning moves,1,0.0,0.0,0.68
+2025-09-25,"Filled in, moved from nearby",with the operator's morning moves,1,0.0,0.0,0.68
+2025-09-25,"Filled in, moved from nearby",no morning moves,1,0.0,0.0,0.68
+2025-09-26,Recorded,with the operator's morning moves,13,0.0,0.0,0.68
+2025-09-26,Recorded,no morning moves,13,18.0,17.0,0.68
+2025-09-26,"Filled in, nothing removed",with the operator's morning moves,13,41.3,37.9,0.68
+2025-09-26,"Filled in, nothing removed",no morning moves,13,59.4,55.1,0.68
+2025-09-26,"Filled in, moved from nearby",with the operator's morning moves,13,36.1,32.7,0.68
+2025-09-26,"Filled in, moved from nearby",no morning moves,13,35.4,32.0,0.68
+2025-09-29,Recorded,with the operator's morning moves,26,0.0,2.0,0.68
+2025-09-29,Recorded,no morning moves,26,0.0,2.0,0.68
+2025-09-29,"Filled in, nothing removed",with the operator's morning moves,26,48.3,41.7,0.68
+2025-09-29,"Filled in, nothing removed",no morning moves,26,47.3,40.7,0.68
+2025-09-29,"Filled in, moved from nearby",with the operator's morning moves,26,35.1,28.7,0.68
+2025-09-29,"Filled in, moved from nearby",no morning moves,26,34.4,27.9,0.68
+2025-09-30,Recorded,with the operator's morning moves,18,3.0,11.0,0.68
+2025-09-30,Recorded,no morning moves,18,25.0,33.0,0.68
+2025-09-30,"Filled in, nothing removed",with the operator's morning moves,18,73.5,80.9,0.68
+2025-09-30,"Filled in, nothing removed",no morning moves,18,96.4,103.8,0.68
+2025-09-30,"Filled in, moved from nearby",with the operator's morning moves,18,46.4,52.1,0.68
+2025-09-30,"Filled in, moved from nearby",no morning moves,18,69.2,74.9,0.68
+2025-10-01,Recorded,with the operator's morning moves,14,0.0,2.0,0.68
+2025-10-01,Recorded,no morning moves,14,0.0,2.0,0.68
+2025-10-01,"Filled in, nothing removed",with the operator's morning moves,14,28.4,27.4,0.68
+2025-10-01,"Filled in, nothing removed",no morning moves,14,18.8,17.8,0.68
+2025-10-01,"Filled in, moved from nearby",with the operator's morning moves,14,22.6,19.6,0.68
+2025-10-01,"Filled in, moved from nearby",no morning moves,14,13.5,10.5,0.68
+2025-10-02,Recorded,with the operator's morning moves,8,0.0,4.0,0.68
+2025-10-02,Recorded,no morning moves,8,0.0,4.0,0.68
+2025-10-02,"Filled in, nothing removed",with the operator's morning moves,8,23.8,26.6,0.68
+2025-10-02,"Filled in, nothing removed",no morning moves,8,23.8,26.6,0.68
+2025-10-02,"Filled in, moved from nearby",with the operator's morning moves,8,19.8,19.8,0.68
+2025-10-02,"Filled in, moved from nearby",no morning moves,8,19.8,19.8,0.68
+2025-10-03,Recorded,with the operator's morning moves,8,0.0,0.0,0.68
+2025-10-03,Recorded,no morning moves,8,59.0,61.0,0.68
+2025-10-03,"Filled in, nothing removed",with the operator's morning moves,8,5.2,5.1,0.68
+2025-10-03,"Filled in, nothing removed",no morning moves,8,66.5,68.5,0.68
+2025-10-03,"Filled in, moved from nearby",with the operator's morning moves,8,1.2,2.0,0.68
+2025-10-03,"Filled in, moved from nearby",no morning moves,8,60.5,63.4,0.68
+2025-10-06,Recorded,with the operator's morning moves,13,1.0,1.0,0.68
+2025-10-06,Recorded,no morning moves,13,1.0,1.0,0.68
+2025-10-06,"Filled in, nothing removed",with the operator's morning moves,13,27.5,25.2,0.68
+2025-10-06,"Filled in, nothing removed",no morning moves,13,27.5,25.2,0.68
+2025-10-06,"Filled in, moved from nearby",with the operator's morning moves,13,23.7,20.7,0.68
+2025-10-06,"Filled in, moved from nearby",no morning moves,13,23.7,20.7,0.68
+2025-10-07,Recorded,with the operator's morning moves,9,54.0,53.0,0.68
+2025-10-07,Recorded,no morning moves,9,220.0,219.0,0.68
+2025-10-07,"Filled in, nothing removed",with the operator's morning moves,9,159.2,153.9,0.68
+2025-10-07,"Filled in, nothing removed",no morning moves,9,332.1,326.3,0.68
+2025-10-07,"Filled in, moved from nearby",with the operator's morning moves,9,125.6,120.8,0.68
+2025-10-07,"Filled in, moved from nearby",no morning moves,9,294.5,288.9,0.68
+2025-10-08,Recorded,with the operator's morning moves,24,119.0,121.0,0.68
+2025-10-08,Recorded,no morning moves,24,355.0,364.0,0.68
+2025-10-08,"Filled in, nothing removed",with the operator's morning moves,24,324.6,326.8,0.68
+2025-10-08,"Filled in, nothing removed",no morning moves,24,572.8,577.3,0.68
+2025-10-08,"Filled in, moved from nearby",with the operator's morning moves,24,266.7,265.1,0.68
+2025-10-08,"Filled in, moved from nearby",no morning moves,24,484.0,489.6,0.68
+2025-10-09,Recorded,with the operator's morning moves,26,8.0,17.0,0.68
+2025-10-09,Recorded,no morning moves,26,68.0,78.0,0.68
+2025-10-09,"Filled in, nothing removed",with the operator's morning moves,26,69.1,71.3,0.68
+2025-10-09,"Filled in, nothing removed",no morning moves,26,117.2,121.0,0.68
+2025-10-09,"Filled in, moved from nearby",with the operator's morning moves,26,37.9,36.4,0.68
+2025-10-09,"Filled in, moved from nearby",no morning moves,26,70.8,73.9,0.68
+2025-10-10,Recorded,with the operator's morning moves,2,1.0,2.0,0.68
+2025-10-10,Recorded,no morning moves,2,1.0,2.0,0.68
+2025-10-10,"Filled in, nothing removed",with the operator's morning moves,2,7.1,8.1,0.68
+2025-10-10,"Filled in, nothing removed",no morning moves,2,7.1,8.1,0.68
+2025-10-10,"Filled in, moved from nearby",with the operator's morning moves,2,6.2,7.2,0.68
+2025-10-10,"Filled in, moved from nearby",no morning moves,2,6.2,7.2,0.68
+2025-10-14,Recorded,with the operator's morning moves,22,3.0,9.0,0.68
+2025-10-14,Recorded,no morning moves,22,3.0,9.0,0.68
+2025-10-14,"Filled in, nothing removed",with the operator's morning moves,22,79.2,83.1,0.68
+2025-10-14,"Filled in, nothing removed",no morning moves,22,79.2,83.1,0.68
+2025-10-14,"Filled in, moved from nearby",with the operator's morning moves,22,60.1,61.6,0.68
+2025-10-14,"Filled in, moved from nearby",no morning moves,22,60.1,61.6,0.68
+2025-10-15,Recorded,with the operator's morning moves,50,16.0,17.0,0.68
+2025-10-15,Recorded,no morning moves,50,18.0,18.0,0.68
+2025-10-15,"Filled in, nothing removed",with the operator's morning moves,50,66.2,61.9,0.68
+2025-10-15,"Filled in, nothing removed",no morning moves,50,69.1,63.8,0.68
+2025-10-15,"Filled in, moved from nearby",with the operator's morning moves,50,49.7,45.9,0.68
+2025-10-15,"Filled in, moved from nearby",no morning moves,50,49.3,44.5,0.68
+2025-10-16,Recorded,with the operator's morning moves,13,5.0,9.0,0.68
+2025-10-16,Recorded,no morning moves,13,5.0,9.0,0.68
+2025-10-16,"Filled in, nothing removed",with the operator's morning moves,13,22.0,26.1,0.68
+2025-10-16,"Filled in, nothing removed",no morning moves,13,22.8,26.9,0.68
+2025-10-16,"Filled in, moved from nearby",with the operator's morning moves,13,12.2,14.9,0.68
+2025-10-16,"Filled in, moved from nearby",no morning moves,13,12.2,14.9,0.68
+2025-10-17,Recorded,with the operator's morning moves,31,1.0,3.0,0.68
+2025-10-17,Recorded,no morning moves,31,91.0,96.0,0.68
+2025-10-17,"Filled in, nothing removed",with the operator's morning moves,31,15.1,16.3,0.68
+2025-10-17,"Filled in, nothing removed",no morning moves,31,115.1,118.3,0.68
+2025-10-17,"Filled in, moved from nearby",with the operator's morning moves,31,8.7,8.6,0.68
+2025-10-17,"Filled in, moved from nearby",no morning moves,31,85.7,88.6,0.68
+2025-10-20,Recorded,with the operator's morning moves,40,0.0,4.0,0.68
+2025-10-20,Recorded,no morning moves,40,2.0,6.0,0.68
+2025-10-20,"Filled in, nothing removed",with the operator's morning moves,40,35.4,37.4,0.68
+2025-10-20,"Filled in, nothing removed",no morning moves,40,36.9,38.9,0.68
+2025-10-20,"Filled in, moved from nearby",with the operator's morning moves,40,32.9,35.1,0.68
+2025-10-20,"Filled in, moved from nearby",no morning moves,40,35.1,37.3,0.68
+2025-10-21,Recorded,with the operator's morning moves,2,1.0,0.0,0.68
+2025-10-21,Recorded,no morning moves,2,1.0,0.0,0.68
+2025-10-21,"Filled in, nothing removed",with the operator's morning moves,2,13.4,12.6,0.68
+2025-10-21,"Filled in, nothing removed",no morning moves,2,13.4,12.6,0.68
+2025-10-21,"Filled in, moved from nearby",with the operator's morning moves,2,13.7,12.7,0.68
+2025-10-21,"Filled in, moved from nearby",no morning moves,2,13.7,12.7,0.68
+2025-10-22,Recorded,with the operator's morning moves,24,3.0,8.0,0.68
+2025-10-22,Recorded,no morning moves,24,10.0,14.0,0.68
+2025-10-22,"Filled in, nothing removed",with the operator's morning moves,24,87.6,86.6,0.68
+2025-10-22,"Filled in, nothing removed",no morning moves,24,94.5,92.3,0.68
+2025-10-22,"Filled in, moved from nearby",with the operator's morning moves,24,64.6,62.9,0.68
+2025-10-22,"Filled in, moved from nearby",no morning moves,24,65.9,63.1,0.68
+2025-10-23,Recorded,with the operator's morning moves,11,2.0,6.0,0.68
+2025-10-23,Recorded,no morning moves,11,5.0,9.0,0.68
+2025-10-23,"Filled in, nothing removed",with the operator's morning moves,11,27.7,27.8,0.68
+2025-10-23,"Filled in, nothing removed",no morning moves,11,30.6,30.8,0.68
+2025-10-23,"Filled in, moved from nearby",with the operator's morning moves,11,24.9,25.2,0.68
+2025-10-23,"Filled in, moved from nearby",no morning moves,11,28.4,28.8,0.68
+2025-10-24,Recorded,with the operator's morning moves,38,2.0,5.0,0.68
+2025-10-24,Recorded,no morning moves,38,12.0,15.0,0.68
+2025-10-24,"Filled in, nothing removed",with the operator's morning moves,38,7.6,8.2,0.68
+2025-10-24,"Filled in, nothing removed",no morning moves,38,19.8,21.1,0.68
+2025-10-24,"Filled in, moved from nearby",with the operator's morning moves,38,3.7,3.6,0.68
+2025-10-24,"Filled in, moved from nearby",no morning moves,38,14.4,16.0,0.68
+2025-10-27,Recorded,with the operator's morning moves,8,1.0,5.0,0.68
+2025-10-27,Recorded,no morning moves,8,3.0,7.0,0.68
+2025-10-27,"Filled in, nothing removed",with the operator's morning moves,8,57.1,60.7,0.68
+2025-10-27,"Filled in, nothing removed",no morning moves,8,59.1,62.7,0.68
+2025-10-27,"Filled in, moved from nearby",with the operator's morning moves,8,46.1,49.4,0.68
+2025-10-27,"Filled in, moved from nearby",no morning moves,8,47.3,50.6,0.68
+2025-10-28,Recorded,with the operator's morning moves,17,21.0,37.0,0.68
+2025-10-28,Recorded,no morning moves,17,87.0,104.0,0.68
+2025-10-28,"Filled in, nothing removed",with the operator's morning moves,17,46.7,56.1,0.68
+2025-10-28,"Filled in, nothing removed",no morning moves,17,111.1,122.5,0.68
+2025-10-28,"Filled in, moved from nearby",with the operator's morning moves,17,31.2,35.2,0.68
+2025-10-28,"Filled in, moved from nearby",no morning moves,17,83.5,94.9,0.68
+2025-10-29,Recorded,with the operator's morning moves,40,109.0,141.0,0.68
+2025-10-29,Recorded,no morning moves,40,323.0,355.0,0.68
+2025-10-29,"Filled in, nothing removed",with the operator's morning moves,40,205.9,236.8,0.68
+2025-10-29,"Filled in, nothing removed",no morning moves,40,425.7,456.7,0.68
+2025-10-29,"Filled in, moved from nearby",with the operator's morning moves,40,152.9,183.9,0.68
+2025-10-29,"Filled in, moved from nearby",no morning moves,40,352.3,383.3,0.68
+2025-10-30,Recorded,with the operator's morning moves,4,3.0,1.0,0.68
+2025-10-30,Recorded,no morning moves,4,3.0,1.0,0.68
+2025-10-30,"Filled in, nothing removed",with the operator's morning moves,4,18.8,15.8,0.68
+2025-10-30,"Filled in, nothing removed",no morning moves,4,18.8,15.8,0.68
+2025-10-30,"Filled in, moved from nearby",with the operator's morning moves,4,18.1,15.1,0.68
+2025-10-30,"Filled in, moved from nearby",no morning moves,4,18.1,15.1,0.68
+2025-10-31,Recorded,with the operator's morning moves,14,0.0,3.0,0.68
+2025-10-31,Recorded,no morning moves,14,26.0,35.0,0.68
+2025-10-31,"Filled in, nothing removed",with the operator's morning moves,14,4.5,5.7,0.68
+2025-10-31,"Filled in, nothing removed",no morning moves,14,29.2,36.7,0.68
+2025-10-31,"Filled in, moved from nearby",with the operator's morning moves,14,4.1,4.9,0.68
+2025-10-31,"Filled in, moved from nearby",no morning moves,14,20.1,28.0,0.68

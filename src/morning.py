@@ -62,7 +62,7 @@ def swing_exceeds_capacity(ev, stations, days, hours=None):
 
 def load_study(scope="downtown"):
     """Stations overnight repositioning can help: candidates minus valet-type
-    stations (swing > capacity on most mornings; see README, Phase 2 finding 6)."""
+    stations (swing > capacity on most mornings; see docs/RESULTS.md, finding 6)."""
     cand = candidates(scope)
     share = swing_exceeds_capacity(load_events(cand.index), cand, working_days())
     valet = share > 0.5
@@ -149,7 +149,7 @@ def failure_curves(ev, stations, days):
     return curves
 
 
-def overnight_inventory(ev, stations, day, start_fill=0.5):
+def overnight_inventory(ev, stations, day, start_fill=config.START_FILL):
     """No-rebalancing estimate of each station's bikes at 6am on `day`:
     start at `start_fill` of capacity at 6am the previous day, replay 24h of trips."""
     lo = config.MORNING_WINDOW[0]

@@ -1,0 +1,13 @@
+station_id,name,year,mornings,no_bike,no_bike_low,no_bike_high,no_dock,no_dock_low,no_dock_high,bikes_6am_median,docks
+7030,Bay St / Wellesley St W,2024,42,0.101,0.066,0.139,0.0,0.0,0.0,10.0,35.0
+7030,Bay St / Wellesley St W,2025,43,0.244,0.171,0.323,0.0,0.0,0.0,5.0,35.0
+7030,Bay St / Wellesley St W,2026,38,0.373,0.295,0.455,0.0,0.0,0.0,2.0,35.0
+7076,York St / Queens Quay W,2024,42,0.003,0.0,0.008,0.038,0.013,0.067,24.0,57.0
+7076,York St / Queens Quay W,2025,43,0.0,0.0,0.0,0.045,0.015,0.084,25.0,57.0
+7076,York St / Queens Quay W,2026,38,0.0,0.0,0.0,0.054,0.029,0.081,24.0,57.0
+7168,Queens Quay / Yonge St,2024,42,0.0,0.0,0.0,0.057,0.031,0.087,28.5,47.0
+7168,Queens Quay / Yonge St,2025,43,0.0,0.0,0.0,0.27,0.186,0.357,40.0,47.0
+7168,Queens Quay / Yonge St,2026,38,0.0,0.0,0.0,0.106,0.054,0.166,33.0,47.0
+7788,Queens Quay E / Lower Jarvis St,2024,42,0.0,0.0,0.0,0.163,0.098,0.24,14.0,23.0
+7788,Queens Quay E / Lower Jarvis St,2025,43,0.002,0.0,0.005,0.528,0.448,0.608,20.0,22.0
+7788,Queens Quay E / Lower Jarvis St,2026,38,0.0,0.0,0.0,0.294,0.201,0.39,44.0,49.0

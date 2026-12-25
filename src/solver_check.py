@@ -13,7 +13,7 @@ import config
 import morning as M
 import solver as S
 from rebalance import solve_plan
-from routing import distances, solve_route
+from routing import distances, largest_moves, solve_route
 
 
 def timed(fn, *args):
@@ -45,8 +45,7 @@ def main():
                              obj_highs=oh, obj_gurobi=og, sec_highs=th, sec_gurobi=tg))
 
     plan = pd.read_csv(config.TABLES / "plan_example.csv", index_col="station_id")
-    moves = plan[plan.change != 0]
-    cl = moves.loc[moves.change.abs().sort_values(ascending=False).index[:config.ROUTE_STATIONS]]
+    cl = largest_moves(plan, config.ROUTE_STATIONS)
     D = distances(np.r_[config.DEPOT_LATLON[0], cl.lat], np.r_[config.DEPOT_LATLON[1], cl.lon])
     r = [0] + cl.change.astype(int).tolist()
     for Q in config.VAN_CAPACITIES:
