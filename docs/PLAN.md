@@ -15,12 +15,17 @@ How much better is that than doing nothing, or than a simple rule of thumb?
 | Phase | Script | Output |
 |---|---|---|
 | 1 Data | `src/download.py`, `src/clean.py` | `data/processed/trips.parquet`, `stations.csv`, data-issues log |
-| 2 EDA | `src/eda.py` | charts in `outputs/figures/`, findings in README |
+| 2 EDA | `src/eda.py` | charts in `outputs/figures/`, findings in RESULTS.md |
 | 3a Overnight plan + evaluation | `src/morning.py`, `src/rebalance.py` | target inventory per station, failures on held-out days |
 | 3b Van route | `src/routing.py` | stop sequence and load for one cluster |
 | 3c Whole-night routing | `src/multivan.py` | balanced van tours for the full plan |
 | 3d Wider network | `src/rebalance.py wide`, `src/multivan.py wide` | same models on the 145 busiest stations |
 | 4 Check against observed counts | `src/snapshots.py`, `src/observed.py` | replay validated against 2025 station counts; policies, including the operator's actual practice, scored from observed starting states |
+| 4b Missing demand | `src/censored.py` | time at the cap; Phase 4 rerun with missing riders added back |
+| 5 Where bikes go | `src/moves.py`, `src/moves_web.py` | operator moves from bike IDs; interactive map |
+| 6 Stations to fix first | `src/focus.py`, `src/natural.py` | 10 to 20 extra bikes a night; do more bikes mean more riders |
+| 7 Other years, other stations | `src/years.py` | fall 2024 to 2026 and every downtown station, measured only |
+| 8 No hindsight | `src/planner.py` | the plan with only what is known at 9pm, morning moves replayed, stops counted |
 
 `run_all.sh` runs the pipeline end to end.
 
@@ -71,7 +76,7 @@ Each question feeds a later decision.
   *Update (Phase 4b):* the station-count archive shows when each station was
   empty or full, so the missing pickups and returns are filled in from each
   station's demand rate in the minutes it was not, and Phase 4 is rerun on the
-  filled-in demand (src/censored.py; results in the README).
+  filled-in demand (src/censored.py; results in RESULTS.md).
 - **Limitation 2: no inventory history.** The open data has no historical count
   of bikes per station, so the overnight starting inventory b_i must be
   estimated. Options are listed under "Decisions for review" below.
@@ -87,9 +92,14 @@ Each question feeds a later decision.
 **Decision:** how many bikes each station should hold at 6am, and how many to
 pick up or drop off overnight to get there.
 
+With no cost per stop, a greedy rule gives the same answer, because each g_i is convex
+(RESULTS.md, Overnight repositioning). The integer program earns its place once stops cost
+something.
+
 Sets and data
 
-- S: the 40 study stations. C_i: usable capacity, the GBFS dock count minus
+- S: the 37 modelled stations (the 40 study stations minus three that fill several times over
+  each morning; RESULTS.md, finding 6). C_i: usable capacity, the GBFS dock count minus
   `CAPACITY_BUFFER` unusable docks (0 by default; 1 and 2 as a sensitivity).
 - b_i: estimated inventory at the start of the night.
 - g_i(y): expected morning failures if station i starts at y bikes (from data).
@@ -113,8 +123,12 @@ s.t.  Σ_y z_{i,y} = 1                        ∀ i     (one starting level per 
       Σ_i p_i ≤ B                                    (overnight crew/van budget)
 ```
 
-Size: about Σ_i (C_i + 1) + 2|S| variables, roughly 1,000 to 1,700 for 40
-stations depending on dock counts, and about 2|S| + 2 constraints. This fits
+Optional, for the work of stopping: v_i ∈ {0,1} is 1 if the van stops at i, with
+p_i ≤ b_i · v_i and q_i ≤ C_i · v_i. Then add κ · Σ_i v_i to the objective (a cost per stop),
+or Σ_i v_i ≤ K (at most K stops).
+
+Size: about Σ_i (C_i + 1) + 2|S| variables, 1,225 for the 37
+stations, and about 2|S| + 2 constraints. This fits
 the 2,000-variable limit of Gurobi's free licence (HiGHS, the default solver, has no limit). If the large downtown stations push it over,
 the fallback is to group levels in steps of 2 bikes, or, if g_i is convex, to
 replace z with Gurobi's piecewise-linear objective (about 120 variables).
@@ -210,7 +224,7 @@ How the operator works today, and what is not publicly known, is summarised in
    trip starts plus ends). "Downtown" means 13 City neighbourhoods that approximate the
    Downtown Plan area, since the Plan boundary is not published as open data.
    Stations must still exist today (capacity is needed) and have 2025 history.
-   Toronto Island stations are excluded (ferry access only). See README, Data.
+   Toronto Island stations are excluded (ferry access only). See METHODS.md, Data.
 4. **Van capacity:** no public source gives a figure. It is treated as a
    scenario: Q ∈ {10, 20, 30} bikes, with 20 as the central case.
 5. **Depot:** 25 Booth Ave, the depot used in the prior Toronto study.

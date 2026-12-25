@@ -62,7 +62,7 @@ def swing_exceeds_capacity(ev, stations, days, hours=None):
 
 def load_study(scope="downtown"):
     """Stations overnight repositioning can help: candidates minus valet-type
-    stations (swing > capacity on most mornings; see README, Phase 2 finding 6)."""
+    stations (swing > capacity on most mornings; see docs/RESULTS.md, finding 6)."""
     cand = candidates(scope)
     share = swing_exceeds_capacity(load_events(cand.index), cand, working_days())
     valet = share > 0.5

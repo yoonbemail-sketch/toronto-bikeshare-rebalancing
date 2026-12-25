@@ -82,7 +82,8 @@ the 37 modelled downtown stations, on May–Oct 2025 working days:
   That matches staffed valet clearing.
 - Scored like any other policy, the operator's overnight result cut replayed
   morning failures from 60.3 (no overnight moves) to 37.9. The optimised plan at
-  the same effort reaches 37.3, and at 50 bikes 29.7 (README, Phase 4).
+  the same number of bikes reaches 37.3, and at 50 bikes 29.7 (RESULTS.md, Phase 4). That
+  plan had hindsight, so its lead is an upper estimate.
 
 The decisions (where, how many, when) are now visible in data. Van routes,
 van capacity and crew numbers still are not.
@@ -121,7 +122,7 @@ looks like a move, so "taken away" includes repair collection.
 Caveats: the time of a move is only known to lie between two rides (snapshots
 narrow it for 42% of origins and 30% of destinations); several moves of one bike
 collapse into one; bikes moved but not ridden before 10am are missed. Details in
-the README, "Where moved bikes go (bike IDs)".
+RESULTS.md, "Where moved bikes go (bike IDs)".
 
 ## What this means for this project
 

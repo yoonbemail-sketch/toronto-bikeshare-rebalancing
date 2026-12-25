@@ -25,7 +25,8 @@ Neighbourhoods use the City boundaries saved with the map (outputs/web), which a
 rounded to about 40 m. They give the same answer as the full boundaries at all 40 study
 stations.
 
-Usage: python years.py      (about a minute; needs the archive from snapshots.py)
+Usage: python years.py      (about a minute; downloads the 1.3 GB archive if it isn't there yet.
+                             Needs none of the City's trip files.)
 """
 import json
 
@@ -34,6 +35,7 @@ import numpy as np
 import pandas as pd
 
 import config
+from download import download
 
 ARCHIVE = config.RAW / "station_snapshots" / "toronto_bikeshare_snapshots.parquet"
 KEY = {7030: "Bay St / Wellesley St W", 7168: "Queens Quay / Yonge St",
@@ -188,6 +190,8 @@ def downtown(con, study):
 
 
 def main():
+    ARCHIVE.parent.mkdir(parents=True, exist_ok=True)
+    download(config.SNAPSHOTS_URL, ARCHIVE)
     con = connect()
     rng = np.random.default_rng(config.FILL_SEED)
     fall = f"month(t) in {config.FALL} and year(t) in {config.YEARS}"
