@@ -1,9 +1,11 @@
 """Phase 1b: clean trips, build the station table, pick the study stations.
 
-Inputs  (data/raw/):  trips_<year>/*.csv, station_information.json, neighbourhoods.geojson
+Inputs:
+  data/raw/trips_<year>/*.csv, data/raw/neighbourhoods.geojson
+  data/reference/stations_2026-11-24.csv   the station list every result is based on
 Outputs:
   data/processed/trips_<year>.parquet   cleaned trips, joined to stations by ID
-  data/processed/stations.csv           every station in the GBFS feed + 2025 activity
+  data/processed/stations.csv           every station in the list + 2025 activity
   data/processed/study_stations.csv     the N busiest downtown stations
   outputs/tables/data_issues.csv        every cleaning step and how many rows it touched
   outputs/figures/study_area_map.png    downtown boundary and selected stations
@@ -122,15 +124,8 @@ def neighbourhood_of(lon, lat, shapes):
 
 
 def build_stations(shapes):
-    feed = json.loads((config.RAW / "station_information.json").read_text())
-    s = pd.DataFrame(feed["data"]["stations"])
-    s = pd.DataFrame({
-        "station_id": pd.to_numeric(s.station_id).astype("Int64"),
-        "name": s.name.str.strip(),
-        "lat": s.lat, "lon": s.lon,
-        "capacity": s.capacity,
-        "is_valet": s.get("is_valet_station", False).fillna(False).astype(bool),
-    })
+    s = pd.read_csv(config.STATION_LIST)
+    s["station_id"] = s.station_id.astype("Int64")
     s["neighbourhood"] = neighbourhood_of(s.lon.values, s.lat.values, shapes)
     s["downtown"] = s.neighbourhood.isin(DOWNTOWN_NEIGHBOURHOODS)
     return s

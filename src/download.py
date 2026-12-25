@@ -1,16 +1,23 @@
 """Phase 1a: download raw data.
 
 - Trip data for one year from the City of Toronto Open Data portal (CKAN API).
-- Current station list (location, capacity) from the Bike Share Toronto GBFS feed.
+- Neighbourhood boundaries from the same portal.
+
+The station list is NOT downloaded. The GBFS feed is live: stations open, close
+and gain docks, so a fresh copy would change which stations are studied and how
+many docks they have. The list used for every result is committed instead, in
+data/reference/stations_2026-11-24.csv (see data/reference/README.md).
 
 Files land in data/raw/. Rerunning skips files that are already downloaded.
 Usage: python src/download.py [year]
+       python src/download.py --live-stations   (saves today's list next to the
+                                                 committed one; nothing reads it)
 """
-import json
 import sys
 import zipfile
 from datetime import datetime, timezone
 
+import pandas as pd
 import requests
 
 import config
@@ -42,6 +49,17 @@ def download(url: str, dest) -> None:
         tmp.rename(dest)
 
 
+def live_stations() -> None:
+    """Save today's station list in the same layout as the committed one, to compare them."""
+    feed = requests.get(config.GBFS_STATION_INFO_URL, headers=HEADERS, timeout=60).json()
+    stamp = datetime.fromtimestamp(feed["last_updated"], tz=timezone.utc).strftime("%Y-%m-%d")
+    s = pd.DataFrame(feed["data"]["stations"])[["station_id", "name", "lat", "lon", "capacity"]]
+    dest = config.RAW / f"stations_{stamp}_live.csv"
+    s.assign(station_id=s.station_id.astype(int), name=s.name.str.strip()).to_csv(dest, index=False)
+    print(f"  saved {len(s)} stations to {dest.relative_to(config.ROOT)}; the pipeline still reads "
+          f"{config.STATION_LIST.name}")
+
+
 def main(year: int) -> None:
     config.RAW.mkdir(parents=True, exist_ok=True)
 
@@ -56,18 +74,14 @@ def main(year: int) -> None:
             z.extractall(out_dir)
     print(f"  extracted to {out_dir.relative_to(config.ROOT)}")
 
-    # 2. Stations: GBFS is a live feed, so save a dated snapshot
-    print("GBFS station_information")
-    feed = requests.get(config.GBFS_STATION_INFO_URL, headers=HEADERS, timeout=60).json()
-    stamp = datetime.fromtimestamp(feed["last_updated"], tz=timezone.utc).strftime("%Y-%m-%d")
-    dest = config.RAW / "station_information.json"
-    dest.write_text(json.dumps(feed))
-    print(f"  saved {len(feed['data']['stations'])} stations (feed timestamp {stamp} UTC)")
-
-    # 3. Neighbourhood boundaries (used to define "downtown")
+    # 2. Neighbourhood boundaries (used to define "downtown")
     print("Neighbourhood boundaries")
     download(config.NEIGHBOURHOODS_URL, config.RAW / "neighbourhoods.geojson")
 
 
 if __name__ == "__main__":
-    main(int(sys.argv[1]) if len(sys.argv) > 1 else config.TRIP_YEAR)
+    if "--live-stations" in sys.argv:
+        config.RAW.mkdir(parents=True, exist_ok=True)
+        live_stations()
+    else:
+        main(int(sys.argv[1]) if len(sys.argv) > 1 else config.TRIP_YEAR)
